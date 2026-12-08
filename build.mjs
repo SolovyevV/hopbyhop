@@ -125,6 +125,11 @@ function load(dir, base) {
     };
   })
     .filter((x) => DRAFTS || (!x.draft && x.date <= today))
+    .map((x) => {
+      // A published page must never show an empty screenshot slot: fail the build instead.
+      if (!DRAFTS && x.html.includes('class="shot todo"')) throw new Error(`${dir}/${x.file} still has screenshot placeholders (class="shot todo").`);
+      return x;
+    })
     .sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug));
 }
 
