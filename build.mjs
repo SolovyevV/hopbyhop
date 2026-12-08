@@ -1,0 +1,231 @@
+#!/usr/bin/env node
+// Builds the site: Markdown in content/, static files in static/, HTML out to dist/.
+//
+//   node build.mjs             production build, root-absolute pretty URLs (/articles/foo/)
+//   node build.mjs --preview   relative links ending in index.html, opens straight from disk
+//   node build.mjs --drafts    also include drafts and future-dated posts
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { Marked } from 'marked';
+import { layout, esc } from './lib/layout.mjs';
+import * as P from './lib/pages.mjs';
+import { TOOLS, toolBody } from './lib/tools.mjs';
+
+const ROOT = path.dirname(fileURLToPath(import.meta.url));
+const OUT = path.join(ROOT, 'dist');
+const PREVIEW = process.argv.includes('--preview');
+const DRAFTS = process.argv.includes('--drafts');
+const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'site.config.json'), 'utf8'));
+const SITE = cfg.url.replace(/\/$/, '');
+
+// ---------- dates ----------
+const pad = (n) => String(n).padStart(2, '0');
+const localDate = (d) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+const today = localDate(new Date());
+const utc = (ds) => { const [y, m, d] = ds.split('-').map(Number); return new Date(Date.UTC(y, m - 1, d)); };
+const fmt = (ds, opt) => new Intl.DateTimeFormat(cfg.locale || 'en-GB', { ...opt, timeZone: 'UTC' }).format(utc(ds));
+const dateLong = (ds) => fmt(ds, { day: 'numeric', month: 'long', year: 'numeric' });
+const dateShort = (ds) => fmt(ds, { day: 'numeric', month: 'short', year: 'numeric' });
+function isoWeek(ds) {
+  const t = utc(ds);
+  t.setUTCDate(t.getUTCDate() + 3 - ((t.getUTCDay() + 6) % 7)); // Thursday of this week
+  const y = t.getUTCFullYear();
+  const week = Math.ceil(((t - Date.UTC(y, 0, 1)) / 864e5 + 1) / 7);
+  return { week, year: y, key: `${y}-${week}` };
+}
+const addDays = (ds, n) => { const t = utc(ds); t.setUTCDate(t.getUTCDate() + n); return t.toISOString().slice(0, 10); };
+const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+
+// ---------- markdown ----------
+const slugify = (s) => s.toLowerCase().replace(/<[^>]+>/g, '').replace(/&[#\w]+;/g, '')
+  .replace(/[^\w\s-]/g, '').trim().replace(/[\s_]+/g, '-').replace(/-+/g, '-');
+// A prompt at the start of a line in a ```console block: "$ ", "R1#", "R1(config-if)#", "user@mx1> ", "C:\>".
+const PROMPT = /^(\$ |[\w.-]+@[\w.-]+[>#%] ?|[\w.\-/:\\]{2,}(?:\([\w-]+\))?[#>] ?)(.*)$/;
+const LANG = { console: 'console', sh: 'shell', bash: 'shell', ios: 'IOS-XE', junos: 'Junos', eos: 'EOS', yaml: 'YAML', json: 'JSON', python: 'Python', text: 'text' };
+
+function codeBlock(text, lang) {
+  const src = text.replace(/\n$/, '');
+  let body = esc(src);
+  let copy = src;
+  if (lang === 'console') {
+    const cmds = [];
+    body = src.split('\n').map((line) => {
+      const m = line.match(PROMPT);
+      if (m) { cmds.push(m[2]); return `<span class="pr">${esc(m[1])}</span><span class="cmd">${esc(m[2])}</span>`; }
+      return `<span class="out">${esc(line)}</span>`;
+    }).join('\n');
+    if (cmds.length) copy = cmds.join('\n');
+  }
+  return `<figure class="code"><figcaption><span>${esc(LANG[lang] || lang || 'text')}</span><button class="copy" type="button" data-copy="${esc(copy)}">Copy${lang === 'console' && copy !== src ? ' commands' : ''}</button></figcaption><pre><code>${body}</code></pre></figure>\n`;
+}
+
+let toc = [];
+let ids = new Set();
+const md = new Marked({
+  gfm: true,
+  renderer: {
+    heading({ tokens, depth }) {
+      const text = this.parser.parseInline(tokens);
+      let id = slugify(text) || 'section';
+      for (let i = 2; ids.has(id); i++) id = `${slugify(text)}-${i}`;
+      ids.add(id);
+      if (depth === 2) toc.push({ id, text });
+      return `<h${depth} id="${id}">${text}<a class="anchor" href="#${id}" aria-label="Link to this section">#</a></h${depth}>\n`;
+    },
+    code({ text, lang }) { return codeBlock(text, (lang || '').trim().split(/\s/)[0]); },
+  },
+});
+function render(src) {
+  toc = []; ids = new Set();
+  const html = md.parse(src)
+    .replace(/<table>/g, '<div class="scroll"><table>')
+    .replace(/<\/table>/g, '</table></div>');
+  return { html, toc };
+}
+
+// ---------- content ----------
+function frontMatter(src) {
+  const m = src.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?/);
+  if (!m) return { data: {}, body: src };
+  const unq = (s) => s.replace(/^(["'])(.*)\1$/, '$2');
+  const data = {};
+  for (const line of m[1].split(/\r?\n/)) {
+    const kv = line.match(/^([\w-]+):\s*(.*)$/);
+    if (!kv) continue;
+    let v = kv[2].trim();
+    if (v.startsWith('[') && v.endsWith(']')) v = v.slice(1, -1).split(',').map((s) => unq(s.trim())).filter(Boolean);
+    else if (v === 'true' || v === 'false') v = v === 'true';
+    else v = unq(v);
+    data[kv[1]] = v;
+  }
+  return { data, body: src.slice(m[0].length) };
+}
+
+function load(dir, base) {
+  const full = path.join(ROOT, 'content', dir);
+  if (!fs.existsSync(full)) return [];
+  return fs.readdirSync(full).filter((f) => f.endsWith('.md')).map((f) => {
+    const { data, body } = frontMatter(fs.readFileSync(path.join(full, f), 'utf8'));
+    const m = f.match(/^(\d{4}-\d{2}-\d{2})-(.+)\.md$/);
+    const slug = data.slug || (m ? m[2] : f.replace(/\.md$/, ''));
+    const date = data.date || (m ? m[1] : today);
+    const { html, toc: t } = render(body);
+    const words = body.replace(/```[\s\S]*?```/g, (c) => c.split(/\s+/).slice(0, 40).join(' ')).split(/\s+/).filter(Boolean).length;
+    const w = isoWeek(date);
+    return {
+      ...data, slug, date, html, toc: t, file: f,
+      title: data.title || slug, summary: data.summary || '',
+      tags: Array.isArray(data.tags) ? data.tags : data.tags ? [data.tags] : [],
+      url: base ? `${base}${slug}/` : '',
+      mins: Math.max(1, Math.round(words / 220)),
+      week: w.week, weekYear: w.year, weekKey: w.key,
+      dateLong: dateLong(date), dateShort: dateShort(date),
+      rows: (html.match(/<tr>/g) || []).length - (html.match(/<thead>/g) || []).length,
+    };
+  })
+    .filter((x) => DRAFTS || (!x.draft && x.date <= today))
+    .sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug));
+}
+
+const articles = load('articles', '/articles/');
+const notes = load('notes', '');
+const sheets = load('cheatsheets', '/cheatsheets/').sort((a, b) => (+a.order || 99) - (+b.order || 99));
+const pages = Object.fromEntries(load('pages', '').map((p) => [p.slug, p]));
+
+// When is the next article due?
+const pubDay = Math.max(0, DAYS.indexOf(cfg.publishDay || 'Monday'));
+let nextDue = today;
+while (utc(nextDue).getUTCDay() !== pubDay || articles.some((a) => a.date === nextDue)) nextDue = addDays(nextDue, 1);
+
+// Uptime since the site went live, Cisco style.
+const days = Math.max(0, Math.round((utc(today) - utc(cfg.since || today)) / 864e5));
+const parts = [[Math.floor(days / 365), 'year'], [Math.floor((days % 365) / 7), 'week'], [days % 365 % 7, 'day']]
+  .filter(([n], i) => n || i === 2).map(([n, u]) => `${n} ${u}${n === 1 ? '' : 's'}`);
+const t = utc(today);
+const compiled = `${DAYS[t.getUTCDay()].slice(0, 3)} ${pad(t.getUTCDate())}-${t.toLocaleString('en', { month: 'short', timeZone: 'UTC' })}-${String(t.getUTCFullYear()).slice(2)}`;
+
+const ctx = {
+  cfg, articles, notes, sheets, today,
+  todayWeekKey: isoWeek(today).key,
+  nextDueLong: `${DAYS[pubDay]}, ${dateLong(nextDue)}`,
+  uptime: parts.join(', '), compiled,
+};
+
+// ---------- output ----------
+function href(from, to) {
+  const [p, hash] = to.split('#');
+  const h = hash !== undefined ? `#${hash}` : '';
+  const isDir = p === '' || p.endsWith('/');
+  let r = path.posix.relative(`/${from}`, `/${p}`);
+  if (isDir) r = `${r ? `${r}/` : ''}index.html`;
+  return (r || './') + h;
+}
+const written = [];
+function write(p, html) {
+  const isFile = /\.\w+$/.test(p);
+  const file = isFile ? path.join(OUT, p) : path.join(OUT, p, 'index.html');
+  if (PREVIEW && !isFile) {
+    html = html.replace(/(href|src)="\/(?!\/)([^"]*)"/g, (_, a, target) => `${a}="${href(p, target)}"`);
+  } else if (PREVIEW && p.endsWith('.html')) {
+    html = html.replace(/(href|src)="\/(?!\/)([^"]*)"/g, (_, a, target) => `${a}="${href('', target)}"`);
+  }
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(file, html);
+  if (!isFile || p.endsWith('.html')) written.push(p);
+}
+const page = (p, opts) => write(p, layout(ctx, { path: p, ...opts }));
+
+fs.rmSync(OUT, { recursive: true, force: true });
+fs.cpSync(path.join(ROOT, 'static'), OUT, { recursive: true });
+
+page('', { body: P.home(ctx) });
+page('articles/', { title: 'Articles', active: 'articles', body: P.articleList(ctx) });
+articles.forEach((a, i) => page(`articles/${a.slug}/`, {
+  title: a.title, description: a.summary, active: 'articles', type: 'article',
+  body: P.article(ctx, a, articles[i - 1], articles[i + 1]),
+}));
+page('notes/', { title: 'Field notes', active: 'notes', body: P.notesPage(ctx) });
+page('tools/', { title: 'Tools', active: 'tools', body: P.toolsIndex(ctx) });
+for (const tool of TOOLS) {
+  page(`tools/${tool.slug}/`, { title: tool.name, description: tool.blurb, active: 'tools', body: toolBody[tool.slug](), scripts: [`/assets/${tool.slug}.js`] });
+}
+page('cheatsheets/', { title: 'Cheat sheets', active: 'cheatsheets', body: P.sheetList(ctx) });
+sheets.forEach((s) => page(`cheatsheets/${s.slug}/`, { title: s.title, description: s.summary, active: 'cheatsheets', body: P.sheet(ctx, s) }));
+if (pages.about) page('about/', { title: 'About', description: pages.about.summary, active: 'about', body: P.about(ctx, pages.about) });
+write('404.html', layout(ctx, { path: '404.html', title: 'Page not found', body: P.notFound(ctx) }));
+
+// RSS: full content, absolute links.
+const absolute = (html) => html.replace(/(href|src)="\/(?!\/)/g, `$1="${SITE}/`);
+const cdata = (s) => `<![CDATA[${s.replace(/]]>/g, ']]]]><![CDATA[>')}]]>`;
+const rfc822 = (ds) => utc(ds).toUTCString().replace('GMT', '+0000');
+write('feed.xml', `<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+<title>${esc(cfg.title)}</title>
+<link>${SITE}/</link>
+<description>${esc(cfg.description)}</description>
+<language>${esc(cfg.locale || 'en')}</language>
+<atom:link href="${SITE}/feed.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
+${articles.slice(0, 30).map((a) => `<item>
+<title>${esc(a.title)}</title>
+<link>${SITE}${a.url}</link>
+<guid isPermaLink="true">${SITE}${a.url}</guid>
+<pubDate>${rfc822(a.date)}</pubDate>
+${a.tags.map((tg) => `<category>${esc(tg)}</category>`).join('')}
+<description>${esc(a.summary)}</description>
+<content:encoded>${cdata(absolute(a.html))}</content:encoded>
+</item>`).join('\n')}
+</channel>
+</rss>
+`);
+
+write('sitemap.xml', `<?xml version="1.0" encoding="utf-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${written.filter((p) => p !== '404.html').map((p) => `<url><loc>${SITE}/${p}</loc></url>`).join('\n')}
+</urlset>
+`);
+write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
+
+console.log(`Built ${written.length} pages to dist/ (${articles.length} articles, ${notes.length} notes, ${sheets.length} cheat sheets)${PREVIEW ? ' in preview mode' : ''}. Next article due ${ctx.nextDueLong}.`);

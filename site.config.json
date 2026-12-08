@@ -1,0 +1,15 @@
+{
+  "title": "Hop by Hop",
+  "description": "Routing, switching and network automation, written up by a working network engineer. One deep dive a week, with the commands, captures and configs that go with it.",
+  "url": "https://example.com",
+  "email": "hello@example.com",
+  "locale": "en-GB",
+  "since": "2026-11-16",
+  "publishDay": "Monday",
+  "links": {
+    "GitHub": "",
+    "LinkedIn": "",
+    "Mastodon": ""
+  },
+  "sampleNotice": true
+}

@@ -1,0 +1,17 @@
+{
+  "name": "hopbyhop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A network engineer's site: weekly articles, field notes, tools and cheat sheets.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node build.mjs --preview",
+    "dev": "node scripts/serve.mjs",
+    "new": "node scripts/new.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "marked": "18.4.0"
+  }
+}
