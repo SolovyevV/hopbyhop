@@ -250,6 +250,7 @@ a.pn-a:hover { border-color: var(--ink); }
 .prose figure.shot { margin: 1.8em 0; max-width: none; }
 .prose .compare figure.shot { margin: 0; }
 .prose figure.shot img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); }
+.prose figure.shot.narrow { max-width: 30em; }
 .prose figure.shot figcaption { margin-top: 8px; font-size: 15px; line-height: 1.45; color: var(--muted); }
 .prose figure.shot.todo > div { padding: 32px 20px; border: 2px dashed var(--orange); border-radius: 12px; background: color-mix(in srgb, var(--orange) 7%, var(--bg)); font-size: 16px; font-weight: 600; }
 .prose table { border-collapse: collapse; width: 100%; font-size: 15.5px; line-height: 1.5; }
