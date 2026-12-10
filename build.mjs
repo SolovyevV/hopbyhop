@@ -40,8 +40,9 @@ const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 
 // ---------- markdown ----------
 const slugify = (s) => s.toLowerCase().replace(/<[^>]+>/g, '').replace(/&[#\w]+;/g, '')
   .replace(/[^\w\s-]/g, '').trim().replace(/[\s_]+/g, '-').replace(/-+/g, '-');
-// A prompt at the start of a line in a ```console block: "$ ", "R1#", "R1(config-if)#", "user@mx1> ", "C:\>".
-const PROMPT = /^(\$ |[\w.-]+@[\w.-]+[>#%] ?|[\w.\-/:\\]{2,}(?:\([\w-]+\))?[#>] ?)(.*)$/;
+// A prompt at the start of a line in a ```console block: "$ ", "R1#", "R1(config-if)#", "user@mx1> ", "C:\>",
+// and Linux shells: "root@host:~# ", "root@host [ ~ ]# ".
+const PROMPT = /^(\$ |[\w.-]+@[\w.-]+(?::[~\w/.-]*| \[[^\]]*\])?[>#%$] ?|[\w.\-/:\\]{2,}(?:\([\w-]+\))?[#>] ?)(.*)$/;
 const LANG = { console: 'console', sh: 'shell', bash: 'shell', ios: 'IOS-XE', junos: 'Junos', eos: 'EOS', yaml: 'YAML', json: 'JSON', python: 'Python', text: 'text' };
 
 function codeBlock(text, lang) {
