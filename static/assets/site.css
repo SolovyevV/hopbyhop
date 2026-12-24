@@ -84,6 +84,7 @@ code, kbd, pre { font-family: var(--mono); }
 .hero { background: var(--aqua); color: var(--aqua-ink); padding-top: clamp(20px, 4vw, 48px); }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 64px); align-items: end; }
 .hero h1 { font-size: clamp(56px, 9vw, 112px); line-height: .92; letter-spacing: -.03em; }
+.tagline { margin: 12px 0 0; font: 600 clamp(22px, 2.4vw, 30px)/1.15 var(--display); letter-spacing: -.01em; }
 .lead { font-size: clamp(18px, 1.6vw, 21px); line-height: 1.5; max-width: 32em; margin: 20px 0 0; }
 .cadence { margin: 12px 0 0; font-weight: 600; }
 .week { background: var(--bg); color: var(--ink); border: 2px solid var(--aqua-ink); border-radius: 14px; padding: clamp(18px, 2.4vw, 28px); }

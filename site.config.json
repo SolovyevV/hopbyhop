@@ -1,8 +1,9 @@
 {
-  "title": "Hop by Hop",
+  "title": "ITNetLab",
+  "tagline": "Networks, hop by hop.",
   "description": "Routing, switching and network automation, written up by a working network engineer. One deep dive a week, with the commands, captures and configs that go with it.",
-  "url": "https://networks.solovyev.pro",
-  "email": "networks@solovyev.pro",
+  "url": "https://itnetlab.com",
+  "email": "mail@itnetlab.com",
   "locale": "en-GB",
   "since": "2026-11-16",
   "publishDay": "Monday",

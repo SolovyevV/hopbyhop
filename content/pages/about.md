@@ -4,7 +4,7 @@ summary: A working network engineer's notebook, published once a week.
 ---
 ## What this is
 
-Hop by Hop is where I write up what I learn on the job as a network engineer: the outage that turned out to be an MTU mismatch, the command that saved an hour, the protocol detail that finally made sense. If it was worth figuring out once, it's worth writing down so nobody has to figure it out again, me included.
+ITNetLab is where I write up what I learn on the job as a network engineer: the outage that turned out to be an MTU mismatch, the command that saved an hour, the protocol detail that finally made sense. If it was worth figuring out once, it's worth writing down so nobody has to figure it out again, me included.
 
 ## What you'll find here
 

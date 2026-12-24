@@ -1,4 +1,6 @@
-# Hop by Hop
+# ITNetLab
+
+*Networks, hop by hop.* Published at https://itnetlab.com.
 
 A personal site for a network engineer: a weekly article, short field notes, browser tools and cheat sheets. Markdown in, plain static HTML out. One small build script (`build.mjs`) and one dependency (`marked`).
 
