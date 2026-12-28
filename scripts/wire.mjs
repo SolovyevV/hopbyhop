@@ -188,7 +188,8 @@ for (const r of results) {
     const id = idOf(e.url);
     const old = byId.get(id);
     let when = Number.isFinite(e.when) ? new Date(Math.min(e.when, +now)) : new Date(old?.firstSeen || now);
-    if (when < cutoff || !keep(src, e)) continue;
+    // The feed still lists it but today's rules reject it (a filter changed): drop the stored copy too.
+    if (when < cutoff || !keep(src, e)) { if (old?.source === src.id) byId.delete(id); continue; }
     let title = e.title;
     if (src.titlePrefix && !title.toLowerCase().includes(src.titlePrefix.toLowerCase())) title = `${src.titlePrefix} ${title}`;
     const vendors = [...new Set([...(src.vendor ? [src.vendor] : []), ...vendorsIn(e.match ?? `${e.title} ${e.summary.slice(0, 400)}`)])];

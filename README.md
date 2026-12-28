@@ -51,11 +51,26 @@ draft: true
 2. Set `"sampleNotice": false` once the starter content is replaced.
 3. Rewrite `content/pages/about.md`, and replace or delete the sample articles, notes and cheat sheets.
 
+## On the wire (news)
+
+`/wire/` is network news collected automatically every 6 hours by the deploy workflow.
+
+- **Sources** are in `content/wire/sources.json`: vendor security advisories, CISA's exploited-vulnerabilities list (network vendors only), releases, network blogs, new RFCs. Each source has a `kind` (its label) and a `filter`: `all`, `topic` (only networking items) or `vendor` (only items naming a vendor in the `vendors` list). Add or remove a source there.
+- **Your controls** are in `content/wire/curation.json`: `pin` (shown at the top with your note, optionally `until` a date), `hide` (links never to show) and `add` (items of your own).
+- **Weekly roundups** are Markdown files in `content/wire/`, named `YYYY-MM-DD-roundup.md`, published like articles: future dates stay hidden until the day.
+- **AI summaries** are optional. Add a repository secret `ANTHROPIC_API_KEY` (Settings → Secrets and variables → Actions) and new items get a one-sentence summary, labelled "AI summary", written only from the publisher's own text. A repository variable `WIRE_AI_MODEL` picks the model (default `claude-opus-5-6`). Without the secret the step does nothing.
+- `scripts/wire.mjs` does the collecting and keeps 45 days of items in `data/wire.json`, which the workflow stores on the `wire-data` branch between runs. `node scripts/wire.mjs --only <source id>` tests one source.
+- The wire has its own feed, `/wire/feed.xml`, so article subscribers aren't flooded with headlines.
+
+## Reading list
+
+`/reading/` is curated links to guides, references, labs and Internet data on other sites, kept in `content/reading.json`. Every Monday `scripts/check-links.mjs` checks them; a link that is gone (404, 410, site no longer exists) is left off the page until fixed.
+
 ## Deploying
 
 `npm run build` writes the finished site to `dist/`. Any static host works.
 
-- **GitHub Pages** (free for public repositories): push to a repository, then Settings → Pages → Source: GitHub Actions. The included workflow builds on every push and every Monday.
+- **GitHub Pages** (free for public repositories): push to a repository, then Settings → Pages → Source: GitHub Actions. The included workflow builds on every push, every 6 hours (for On the wire) and every Monday.
   For your own domain, enter it under Settings → Pages → Custom domain (with an Actions workflow a `CNAME` file is ignored), add a DNS record `CNAME <subdomain> → <your-github-username>.github.io`, wait for the certificate, then tick Enforce HTTPS. Set the same address as `url` in `site.config.json`.
   A Pages site has one custom domain. To make a second name an alias, redirect it (301) to the main one at your DNS provider, for example with a Cloudflare redirect rule.
 - **Cloudflare Pages or Netlify**: connect the repository, build command `npm run build`, output directory `dist`. Add a weekly scheduled build (a deploy hook called from a cron) if you want scheduled posts.
@@ -67,10 +82,15 @@ draft: true
 ```
 build.mjs              the whole build: Markdown, pages, RSS, sitemap
 lib/layout.mjs         page shell, header, footer, icons
-lib/pages.mjs          home, lists, article, notes, cheat sheets, about, 404
+lib/pages.mjs          home, lists, article, notes, cheat sheets, reading list, about, 404
+lib/wire.mjs           On the wire: news page, home strip, roundups
 lib/tools.mjs          tool page markup
 static/assets/         site.css, site.js and one script per tool
-content/               articles, notes, cheat sheets, pages
+content/               articles, notes, cheat sheets, pages, reading.json
+content/wire/          news sources, your pins and hides, weekly roundups
+scripts/wire.mjs       collects the news (every 6 hours in CI)
+scripts/wire-ai.mjs    optional AI summaries for new items
+scripts/check-links.mjs  checks the Reading list links
 scripts/new.mjs        scaffolds a post
 scripts/serve.mjs      local preview server
 ```
