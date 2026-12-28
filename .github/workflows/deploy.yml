@@ -1,16 +1,20 @@
-# Builds the site and publishes it to GitHub Pages on every push to main,
-# and again every Monday morning so articles dated "today" go live on schedule.
+# Builds the site and publishes it to GitHub Pages:
+#   - on every push to main,
+#   - every 6 hours, to collect the news for On the wire,
+#   - Monday morning, so articles dated "today" go live on schedule (and the Reading list links are checked).
+# The collected news (data/wire.json) and link checks (data/links.json) are kept on the wire-data branch.
 name: Deploy
 
 on:
   push:
     branches: [main]
   schedule:
+    - cron: "17 */6 * * *"
     - cron: "17 5 * * 1"
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -20,6 +24,7 @@ concurrency:
 
 jobs:
   build:
+    if: github.repository == 'SolovyevV/hopbyhop'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -27,6 +32,46 @@ jobs:
         with:
           node-version: 22
       - run: npm ci
+
+      - name: Load the news collected so far
+        run: |
+          mkdir -p data
+          if git fetch -q --depth=1 origin wire-data; then
+            git show FETCH_HEAD:wire.json > data/wire.json || rm -f data/wire.json
+            git show FETCH_HEAD:links.json > data/links.json || rm -f data/links.json
+          fi
+
+      - name: Collect the news for On the wire
+        run: node scripts/wire.mjs
+        continue-on-error: true
+
+      - name: AI summaries (only if the ANTHROPIC_API_KEY secret exists)
+        run: node scripts/wire-ai.mjs
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          WIRE_AI_MODEL: ${{ vars.WIRE_AI_MODEL }}
+
+      - name: Check the Reading list links (Mondays, by hand, or first run)
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 5 * * 1' || hashFiles('data/links.json') == ''
+        run: node scripts/check-links.mjs
+        continue-on-error: true
+
+      - name: Save the news to the wire-data branch
+        if: hashFiles('data/wire.json') != ''
+        continue-on-error: true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git worktree add -q --detach "$RUNNER_TEMP/wd"
+          cd "$RUNNER_TEMP/wd"
+          git checkout -q --orphan wire-data
+          git rm -rfq .
+          cp "$GITHUB_WORKSPACE"/data/*.json .
+          git add -A
+          git commit -qm "On the wire: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -qf origin wire-data
+
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:

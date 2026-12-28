@@ -110,6 +110,7 @@ const ownName = (src, names) => names.filter((n) => !src.name.toLowerCase().incl
 
 function keep(src, e) {
   if (src.stable && UNSTABLE.test(e.title)) return false;
+  if (src.titleMatch && !new RegExp(src.titleMatch, 'i').test(e.title)) return false;
   const vend = ownName(src, vendorsIn(e.match ?? e.title));
   if (src.filter === 'vendor') return vend.length > 0;
   if (src.filter === 'topic') return vend.length > 0 || topicHits(e.title) > 0 || topicHits(e.summary) >= 2;

@@ -10,6 +10,7 @@ import { fileURLToPath } from 'node:url';
 import { Marked } from 'marked';
 import { layout, esc } from './lib/layout.mjs';
 import * as P from './lib/pages.mjs';
+import * as W from './lib/wire.mjs';
 import { TOOLS, toolBody } from './lib/tools.mjs';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
@@ -139,6 +140,47 @@ const notes = load('notes', '');
 const sheets = load('cheatsheets', '/cheatsheets/').sort((a, b) => (+a.order || 99) - (+b.order || 99));
 const pages = Object.fromEntries(load('pages', '').map((p) => [p.slug, p]));
 
+// ---------- On the wire ----------
+// data/wire.json is written by scripts/wire.mjs (in CI it lives on the wire-data branch).
+// Your pins, hides and own items come from content/wire/curation.json; roundups are content/wire/*.md.
+const readJson = (f, fallback) => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : fallback);
+const store = readJson(process.env.WIRE_STORE || path.join(ROOT, 'data', 'wire.json'), { items: [], health: {}, updated: '' });
+const wireConf = readJson(path.join(ROOT, 'content', 'wire', 'sources.json'), { sources: [] });
+const curation = readJson(path.join(ROOT, 'content', 'wire', 'curation.json'), {});
+const sameUrl = (u) => String(u || '').replace(/#.*$/, '').replace(/\/$/, '').toLowerCase();
+const hidden = new Set((curation.hide || []).map(sameUrl));
+const pins = new Map((curation.pin || []).filter((p) => p.url && (!p.until || p.until >= today)).map((p) => [sameUrl(p.url), p]));
+const dayLong = (iso) => new Intl.DateTimeFormat(cfg.locale || 'en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(iso));
+const own = (a, prefix) => ({ id: `${prefix}-${slugify(a.title || a.url)}`, vendors: [], kind: 'industry', sourceName: a.source || cfg.title, summary: '', ...a, date: new Date(a.date || today).toISOString() });
+const wireRaw = [...store.items, ...(curation.add || []).map((a) => own(a, 'own'))];
+for (const [u, p] of pins) if (p.title && !wireRaw.some((x) => sameUrl(x.url) === u)) wireRaw.push(own(p, 'pin'));
+const wireItems = wireRaw
+  .filter((x) => !hidden.has(sameUrl(x.url)))
+  .map((x) => {
+    const pin = pins.get(sameUrl(x.url));
+    return { ...x, vendors: x.vendors || [], pinned: !!pin, note: pin?.note || '', dateShort: dateShort(x.date.slice(0, 10)), dayLong: dayLong(x.date) };
+  })
+  .sort((a, b) => b.date.localeCompare(a.date));
+const roundups = load('wire', '/wire/').map((r) => ({ ...r, slug: r.date, url: `/wire/${r.date}/` }));
+const weekAgo = new Date(Date.now() - 7 * 864e5).toISOString();
+const wire = {
+  items: wireItems,
+  pinned: wireItems.filter((x) => x.pinned),
+  roundups,
+  sources: wireConf.sources.map((s) => ({ ...s, ok: store.health?.[s.id]?.ok, count: wireItems.filter((x) => x.source === s.id).length })),
+  updated: store.updated,
+  updatedLong: store.updated ? `${dateLong(store.updated.slice(0, 10))}, ${store.updated.slice(11, 16)} UTC` : 'not yet',
+  weekCount: wireItems.filter((x) => x.date >= weekAgo).length,
+};
+
+// ---------- Reading list ----------
+// content/reading.json, minus links the weekly check (data/links.json) found gone.
+const linkHealth = readJson(path.join(ROOT, 'data', 'links.json'), {});
+const readingRaw = readJson(path.join(ROOT, 'content', 'reading.json'), { sections: [] });
+const deadLinks = readingRaw.sections.flatMap((s) => s.links).filter((l) => linkHealth[l.url]?.dead);
+if (deadLinks.length) console.warn(`Reading list: leaving out ${deadLinks.length} broken link(s): ${deadLinks.map((l) => l.url).join(', ')}`);
+const reading = { ...readingRaw, sections: readingRaw.sections.map((s) => ({ ...s, links: s.links.filter((l) => !linkHealth[l.url]?.dead) })).filter((s) => s.links.length) };
+
 // When is the next article due?
 const pubDay = Math.max(0, DAYS.indexOf(cfg.publishDay || 'Monday'));
 let nextDue = today;
@@ -155,7 +197,7 @@ const ctx = {
   cfg, articles, notes, sheets, today,
   todayWeekKey: isoWeek(today).key,
   nextDueLong: `${DAYS[pubDay]}, ${dateLong(nextDue)}`,
-  uptime: parts.join(', '), compiled,
+  uptime: parts.join(', '), compiled, wire, reading,
 };
 
 // ---------- output ----------
@@ -191,6 +233,11 @@ articles.forEach((a, i) => page(`articles/${a.slug}/`, {
   title: a.title, description: a.summary, active: 'articles', type: 'article',
   body: P.article(ctx, a, articles[i - 1], articles[i + 1]),
 }));
+page('wire/', { title: 'On the wire', description: 'Network news collected every 6 hours: security advisories, exploited vulnerabilities, releases, new RFCs and network blogs.', active: 'wire', body: W.wirePage(ctx) });
+roundups.forEach((r, i) => page(`wire/${r.slug}/`, {
+  title: r.title, description: r.summary, active: 'wire', type: 'article',
+  body: W.roundupPage(ctx, r, roundups[i - 1], roundups[i + 1]),
+}));
 page('notes/', { title: 'Field notes', active: 'notes', body: P.notesPage(ctx) });
 page('tools/', { title: 'Tools', active: 'tools', body: P.toolsIndex(ctx) });
 for (const tool of TOOLS) {
@@ -198,6 +245,7 @@ for (const tool of TOOLS) {
 }
 page('cheatsheets/', { title: 'Cheat sheets', active: 'cheatsheets', body: P.sheetList(ctx) });
 sheets.forEach((s) => page(`cheatsheets/${s.slug}/`, { title: s.title, description: s.summary, active: 'cheatsheets', body: P.sheet(ctx, s) }));
+page('reading/', { title: 'Reading list', description: readingRaw.intro, active: 'reading', body: P.readingPage(ctx) });
 if (pages.about) page('about/', { title: 'About', description: pages.about.summary, active: 'about', body: P.about(ctx, pages.about) });
 write('404.html', layout(ctx, { path: '404.html', title: 'Page not found', body: P.notFound(ctx) }));
 
@@ -227,6 +275,39 @@ ${a.tags.map((tg) => `<category>${esc(tg)}</category>`).join('')}
 </rss>
 `);
 
+// The wire has its own feed, so article subscribers are not flooded with headlines.
+write('wire/feed.xml', `<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+<title>${esc(cfg.title)}: On the wire</title>
+<link>${SITE}/wire/</link>
+<description>Network news collected every 6 hours: security advisories, exploited vulnerabilities, releases, new RFCs and network blogs.</description>
+<language>${esc(cfg.locale || 'en')}</language>
+<atom:link href="${SITE}/wire/feed.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
+${[
+    ...roundups.slice(0, 10).map((r) => ({ d: `${r.date}T12:00:00.000Z`, x: `<item>
+<title>${esc(r.title)}</title>
+<link>${SITE}${r.url}</link>
+<guid isPermaLink="true">${SITE}${r.url}</guid>
+<pubDate>${rfc822(r.date)}</pubDate>
+<category>Roundup</category>
+<description>${esc(r.summary)}</description>
+<content:encoded>${cdata(absolute(r.html))}</content:encoded>
+</item>` })),
+    ...wireItems.slice(0, 80).map((x) => ({ d: x.date, x: `<item>
+<title>${esc(`[${W.kindLabel(x.kind)}] ${x.title}`)}</title>
+<link>${esc(x.url)}</link>
+<guid isPermaLink="false">${esc(x.id)}</guid>
+<pubDate>${new Date(x.date).toUTCString().replace('GMT', '+0000')}</pubDate>
+<category>${esc(W.kindLabel(x.kind))}</category>
+<description>${esc([x.summary, `Source: ${x.sourceName}`].filter(Boolean).join(' '))}</description>
+</item>` })),
+  ].sort((a, b) => b.d.localeCompare(a.d)).map((i) => i.x).join('\n')}
+</channel>
+</rss>
+`);
+
 write('sitemap.xml', `<?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${written.filter((p) => p !== '404.html').map((p) => `<url><loc>${SITE}/${p}</loc></url>`).join('\n')}
@@ -234,4 +315,4 @@ ${written.filter((p) => p !== '404.html').map((p) => `<url><loc>${SITE}/${p}</lo
 `);
 write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 
-console.log(`Built ${written.length} pages to dist/ (${articles.length} articles, ${notes.length} notes, ${sheets.length} cheat sheets)${PREVIEW ? ' in preview mode' : ''}. Next article due ${ctx.nextDueLong}.`);
+console.log(`Built ${written.length} pages to dist/ (${articles.length} articles, ${notes.length} notes, ${sheets.length} cheat sheets, ${wireItems.length} wire items, ${roundups.length} roundups)${PREVIEW ? ' in preview mode' : ''}. Next article due ${ctx.nextDueLong}.`);

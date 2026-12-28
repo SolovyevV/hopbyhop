@@ -52,6 +52,58 @@
     addEventListener('hashchange', fromHash);
   }
 
+  // On the wire: label chips plus a text filter, together.
+  const wq = document.getElementById('wq');
+  if (wq) {
+    const kinds = [...document.querySelectorAll('[data-kind].chip')];
+    const items = [...document.querySelectorAll('.wire-days .wi')];
+    const days = [...document.querySelectorAll('.wday')];
+    const out = document.getElementById('wq-count');
+    const none = document.getElementById('wq-none');
+    const more = document.getElementById('wire-more');
+    let kind = '';
+    let all = !more;
+    const run = () => {
+      const terms = wq.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      const filtering = !!kind || terms.length > 0;
+      let n = 0;
+      items.forEach((i) => {
+        const text = i.textContent.toLowerCase();
+        const hit = (!kind || i.dataset.kind === kind) && terms.every((t) => text.includes(t));
+        i.hidden = !hit;
+        if (hit) n++;
+      });
+      days.forEach((d) => { d.hidden = !d.querySelector('.wi:not([hidden])') || (d.hasAttribute('data-old') && !all && !filtering); });
+      if (more) more.parentElement.hidden = all || filtering;
+      out.textContent = `${n} item${n === 1 ? '' : 's'}`;
+      none.hidden = n > 0;
+    };
+    kinds.forEach((c) => c.addEventListener('click', () => {
+      kind = c.dataset.kind;
+      kinds.forEach((k) => k.setAttribute('aria-pressed', String(k === c)));
+      run();
+    }));
+    wq.addEventListener('input', run);
+    if (more) more.addEventListener('click', () => { all = true; run(); });
+  }
+
+  // Reading list: text filter over the link cards.
+  const rq = document.getElementById('rq');
+  if (rq) {
+    const cards = [...document.querySelectorAll('.rcard')];
+    const secs = [...document.querySelectorAll('.rsec')];
+    const out = document.getElementById('rq-count');
+    const none = document.getElementById('rq-none');
+    rq.addEventListener('input', () => {
+      const terms = rq.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      let n = 0;
+      cards.forEach((c) => { const hit = terms.every((t) => c.textContent.toLowerCase().includes(t)); c.hidden = !hit; if (hit) n++; });
+      secs.forEach((s) => { s.hidden = !s.querySelector('.rcard:not([hidden])'); });
+      out.textContent = `${n} link${n === 1 ? '' : 's'}`;
+      none.hidden = n > 0;
+    });
+  }
+
   // Row filter on cheat sheets.
   const q = document.getElementById('filter');
   if (q) {

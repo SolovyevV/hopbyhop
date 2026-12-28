@@ -1,0 +1,6 @@
+{
+  "_about": "Your controls for On the wire. pin: items shown at the top with your note, until the date given (or for good without one); url must match the item's link. hide: links never to show. add: items of your own, for news without a feed. Edit, commit, and the next build applies it.",
+  "pin": [],
+  "hide": [],
+  "add": []
+}

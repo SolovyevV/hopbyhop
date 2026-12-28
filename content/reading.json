@@ -1,0 +1,75 @@
+{
+  "_about": "The Reading list page (/reading/). Add a link by copying an entry: title, url, desc. A weekly link check (scripts/check-links.mjs) leaves broken links off the page until fixed.",
+  "intro": "Guides, references and tools on other sites that are worth your time: the protocol specs, the free books, the places to look up a prefix, and the labs you can run on a laptop. Every link goes to the original.",
+  "sections": [
+    {
+      "id": "learn",
+      "title": "Learn the protocols",
+      "intro": "Free books, and the RFCs worth reading in full rather than quoting second-hand.",
+      "links": [
+        { "title": "Computer Networks: A Systems Approach", "url": "https://book.systemsapproach.org/", "desc": "Peterson and Davie's textbook, free online and kept up to date: from links and switching up to congestion control, explained by people who built the Internet." },
+        { "title": "High Performance Browser Networking", "url": "https://hpbn.co/", "desc": "Ilya Grigorik's free book. The TCP, UDP, TLS and latency chapters are the clearest explanation of why the network makes applications slow." },
+        { "title": "Beej's Guide to Network Programming", "url": "https://beej.us/guide/bgnet/", "desc": "Sockets from the application's side. Worth an afternoon to see what a server actually asks of the network." },
+        { "title": "RFC 4271: BGP-4", "url": "https://www.rfc-editor.org/rfc/rfc4271", "desc": "The base BGP specification: message formats, the finite state machine and the decision process. Section 9 settles most best-path arguments." },
+        { "title": "RFC 7432: BGP MPLS-Based Ethernet VPN", "url": "https://www.rfc-editor.org/rfc/rfc7432", "desc": "The EVPN specification: route types, Ethernet segments, multihoming and MAC mobility. Route type 2 is where the MAC table lives." },
+        { "title": "RFC 8365: EVPN as a Network Virtualization Overlay", "url": "https://www.rfc-editor.org/rfc/rfc8365", "desc": "How EVPN runs over VXLAN in a data center fabric, the setup behind most leaf-spine designs." },
+        { "title": "RFC 7348: VXLAN", "url": "https://www.rfc-editor.org/rfc/rfc7348", "desc": "The VXLAN header and the flood-and-learn behaviour it started with, which EVPN later replaced with a control plane." },
+        { "title": "RFC 9293: Transmission Control Protocol", "url": "https://www.rfc-editor.org/rfc/rfc9293", "desc": "The 2022 consolidated TCP specification, replacing RFC 793 and folding in decades of updates." },
+        { "title": "RFC 1191: Path MTU Discovery", "url": "https://www.rfc-editor.org/rfc/rfc1191", "desc": "Short and readable. Explains why a filtered ICMP message can break large transfers while small ones still work." },
+        { "title": "RFC 6811: BGP Prefix Origin Validation", "url": "https://www.rfc-editor.org/rfc/rfc6811", "desc": "How a router uses RPKI data to mark routes valid, invalid or not found." }
+      ]
+    },
+    {
+      "id": "packets",
+      "title": "Packet walks and captures",
+      "intro": "Seeing it on the wire beats reading about it.",
+      "links": [
+        { "title": "Wireshark sample captures", "url": "https://wiki.wireshark.org/SampleCaptures", "desc": "A large library of real capture files, sorted by protocol. Open one next to the RFC and follow along." },
+        { "title": "Wireshark User's Guide", "url": "https://www.wireshark.org/docs/wsug_html_chunked/", "desc": "The official guide. The chapters on display filters and statistics pay for themselves quickly." },
+        { "title": "Packetlife cheat sheets", "url": "https://packetlife.net/library/cheat-sheets/", "desc": "Jeremy Stretch's classic one-page references for protocols and tools. Old, still printed and pinned next to many desks." },
+        { "title": "What is MTU?", "url": "https://www.cloudflare.com/learning/network-layer/what-is-mtu/", "desc": "Cloudflare's short explainer on MTU and fragmentation, a good link to send someone before the MSS conversation." },
+        { "title": "What is BGP?", "url": "https://www.cloudflare.com/learning/security/glossary/what-is-bgp/", "desc": "A plain-language introduction to BGP and autonomous systems, for colleagues outside networking." },
+        { "title": "Implement DNS in a weekend", "url": "https://implement-dns.wizardzines.com/", "desc": "Julia Evans walks through building a toy DNS resolver, packet by packet. The best way to really learn the wire format." }
+      ]
+    },
+    {
+      "id": "design",
+      "title": "Design guides and documentation",
+      "intro": "Vendor and project documentation that is good enough to learn from.",
+      "links": [
+        { "title": "SR Linux learn", "url": "https://learn.srlinux.dev/", "desc": "Nokia's free tutorials with labs you can run, including a step-by-step EVPN-VXLAN fabric." },
+        { "title": "FRRouting documentation", "url": "https://docs.frrouting.org/en/latest/", "desc": "The reference for FRR's BGP, OSPF, IS-IS and EVPN, which also sits inside several commercial network operating systems." },
+        { "title": "MikroTik documentation", "url": "https://help.mikrotik.com/docs/", "desc": "The official RouterOS manual, with configuration examples for routing, bridging and VLANs." },
+        { "title": "MANRS for network operators", "url": "https://manrs.org/netops/", "desc": "The routing security actions every network should take: filtering, anti-spoofing, coordination and validation." },
+        { "title": "ipSpace.net blog: EVPN", "url": "https://blog.ipspace.net/tag/evpn/", "desc": "Ivan Pepelnjak's posts on EVPN design, sceptical of marketing and specific about what each option costs." }
+      ]
+    },
+    {
+      "id": "labs",
+      "title": "Labs you can run",
+      "intro": "Break it at home before you break it at work.",
+      "links": [
+        { "title": "Containerlab", "url": "https://containerlab.dev/", "desc": "Network labs defined as code: a topology file starts containerised routers from many vendors in seconds." },
+        { "title": "netlab", "url": "https://netlab.tools/", "desc": "Describe the lab you want and netlab builds and configures it, on top of containerlab or virtual machines." },
+        { "title": "GNS3", "url": "https://www.gns3.com/", "desc": "The long-standing graphical network emulator, free, with a large community and appliance library." },
+        { "title": "EVE-NG", "url": "https://www.eve-ng.net/", "desc": "A browser-based emulator for multi-vendor labs, widely used for certification study." },
+        { "title": "Batfish", "url": "https://batfish.org/", "desc": "Analyses device configurations offline and answers questions such as \"can A reach B?\" before you push a change." },
+        { "title": "NetBox", "url": "https://github.com/netbox-community/netbox", "desc": "The open-source source of truth for IP addresses, devices and cabling, and a good base for automation." }
+      ]
+    },
+    {
+      "id": "data",
+      "title": "Look it up: Internet data",
+      "intro": "Who announces that prefix, where it peers, and is something broken right now.",
+      "links": [
+        { "title": "Hurricane Electric BGP Toolkit", "url": "https://bgp.he.net/", "desc": "Look up any AS or prefix: announcements, peers, IRR and RPKI status." },
+        { "title": "bgp.tools", "url": "https://bgp.tools/", "desc": "A fast modern view of the routing table, with upstreams, downstreams and route visibility per prefix." },
+        { "title": "RIPEstat", "url": "https://stat.ripe.net/", "desc": "Everything RIPE NCC knows about a prefix or AS, including routing history going back years." },
+        { "title": "PeeringDB", "url": "https://www.peeringdb.com/", "desc": "Where networks publish their peering details: exchanges, facilities, policies and contacts." },
+        { "title": "RIPE Atlas", "url": "https://atlas.ripe.net/", "desc": "Thousands of probes worldwide. Run your own ping, traceroute and DNS measurements from other people's networks." },
+        { "title": "Cloudflare Radar", "url": "https://radar.cloudflare.com/", "desc": "Traffic trends, outages and route leaks seen from one of the largest networks." },
+        { "title": "Is BGP safe yet?", "url": "https://isbgpsafeyet.com/", "desc": "Which ISPs drop RPKI-invalid routes, with a test you can run from your own connection." }
+      ]
+    }
+  ]
+}
