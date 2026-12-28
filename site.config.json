@@ -1,6 +1,7 @@
 {
   "title": "ITNetLab",
   "tagline": "Networks, hop by hop.",
+  "titleMark": "Lab",
   "description": "Routing, switching and network automation, written up by a working network engineer. One deep dive a week, with the commands, captures and configs that go with it.",
   "url": "https://itnetlab.com",
   "email": "mail@itnetlab.com",
