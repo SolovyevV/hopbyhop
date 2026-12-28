@@ -53,7 +53,7 @@ const clip = (s, n = 280) => (s.length <= n ? s : `${s.slice(0, n).replace(/\s+\
 const normUrl = (u) => {
   try {
     const x = new URL(u);
-    [...x.searchParams.keys()].filter((k) => /^utm_|^(ref|source|mc_cid|mc_eid)$/i.test(k)).forEach((k) => x.searchParams.delete(k));
+    [...x.searchParams.keys()].filter((k) => /^utm_|^vs_|^(ref|source|mc_cid|mc_eid)$/i.test(k)).forEach((k) => x.searchParams.delete(k));
     x.hash = '';
     return x.toString().replace(/\/$/, '');
   } catch { return u; }
