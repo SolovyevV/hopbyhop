@@ -29,7 +29,8 @@ const WORDS = new RegExp(conf.topicWords, 'gi');
 const VENDORS = conf.vendors.map(([name, re]) => ({ name, re: new RegExp(re) }));
 const OUTAGE = /\b(?:outages?|disruptions?|post-?mortem|incident report|went down|cable cuts?|route leaks?|BGP hijack\w*|hijacked)\b/i;
 const SECURITY = /\bCVE-\d{4}-\d{4,}\b|\bvulnerabilit(?:y|ies)\b|\bzero-?day\b|\bexploit(?:ed|s|ation)?\b|\bpatch(?:es|ed)? (?:critical|flaw)/i;
-const UNSTABLE = /(?:^|[-_. ])(?:rc|beta|alpha|dev|pre|preview|snapshot|nightly|test)[-_. ]?\d*\b/i;
+const UNSTABLE = /(?:^|[-_. \d])(?:rc|beta|alpha|dev|pre|preview|snapshot|nightly|test)[-_. ]?\d*\b/i;
+const RELEASE = /\bv?\d+\.\d+(?:\.\d+)?\b.*\b(?:released?|available|is out|LTS|update|fixes)\b|\b(?:release[sd]?|available)\b.*\bv?\d+\.\d+/i;
 
 // ---------- text helpers ----------
 const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ndash: '–', mdash: '—', hellip: '…', lsquo: '‘', rsquo: '’', ldquo: '“', rdquo: '”', bull: '•', middot: '·', copy: '©', reg: '®', trade: '™' };
@@ -104,9 +105,12 @@ function kevEntries(json) {
 const vendorsIn = (s) => VENDORS.filter((v) => v.re.test(s)).map((v) => v.name);
 const topicHits = (s) => new Set([...(s.match(ACRO) || []), ...(s.match(WORDS) || []).map((w) => w.toLowerCase())]).size;
 
+// A blog naming its own company proves nothing: Cloudflare's blog always says "Cloudflare".
+const ownName = (src, names) => names.filter((n) => !src.name.toLowerCase().includes(n.toLowerCase().split(' ')[0]));
+
 function keep(src, e) {
   if (src.stable && UNSTABLE.test(e.title)) return false;
-  const vend = vendorsIn(e.match ?? e.title);
+  const vend = ownName(src, vendorsIn(e.match ?? e.title));
   if (src.filter === 'vendor') return vend.length > 0;
   if (src.filter === 'topic') return vend.length > 0 || topicHits(e.title) > 0 || topicHits(e.summary) >= 2;
   return true;
@@ -116,6 +120,7 @@ function label(src, e) {
   if (src.kind === 'industry' || src.kind === 'security') {
     if (OUTAGE.test(e.title)) return 'outage';
     if (src.kind === 'industry' && SECURITY.test(e.title)) return 'security';
+    if (src.kind === 'industry' && src.vendor && RELEASE.test(e.title)) return 'release';
   }
   return src.kind;
 }
