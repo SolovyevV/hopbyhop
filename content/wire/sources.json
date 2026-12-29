@@ -100,7 +100,7 @@
     {"id": "networktocode", "name": "Network to Code blog", "site": "https://blog.networktocode.com/", "kind": "industry", "filter": "all", "peering": true, "urls": ["https://blog.networktocode.com/feed.xml", "https://blog.networktocode.com/index.xml", "https://blog.networktocode.com/feed/"]},
     {"id": "srlinux-learn", "name": "SR Linux learn: blog", "site": "https://learn.srlinux.dev/blog/", "kind": "industry", "filter": "all", "peering": true, "urls": ["https://learn.srlinux.dev/feed_rss_created.xml", "https://learn.srlinux.dev/feed_rss_updated.xml"]},
     {"id": "jvns", "name": "Julia Evans", "site": "https://jvns.ca/", "kind": "industry", "filter": "topic", "peering": true, "urls": ["https://jvns.ca/atom.xml"]},
-    {"id": "networkingnerd", "name": "The Networking Nerd (Tom Hollingsworth)", "site": "https://networkingnerd.net/", "kind": "industry", "filter": "all", "urls": ["https://networkingnerd.net/feed/"]},
+    {"id": "networkingnerd", "name": "The Networking Nerd (Tom Hollingsworth)", "site": "https://networkingnerd.net/", "kind": "industry", "filter": "topic", "urls": ["https://networkingnerd.net/feed/"]},
     {"id": "rfc-editor", "name": "RFC Editor: new RFCs", "site": "https://www.rfc-editor.org/", "kind": "standards", "filter": "topic", "urls": ["https://www.rfc-editor.org/rfcrss.xml"]},
     {"id": "ietf-blog", "name": "IETF blog", "site": "https://www.ietf.org/blog/", "kind": "standards", "filter": "topic", "urls": ["https://www.ietf.org/blog/feed/", "https://www.ietf.org/blog/feed.xml"]}
   ]
