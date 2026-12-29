@@ -1,6 +1,6 @@
 {
-  "_about": "The Reading list page (/reading/). Add a link by copying an entry: title, url, desc. A weekly link check (scripts/check-links.mjs) leaves broken links off the page until fixed.",
-  "intro": "Guides, references and tools on other sites that are worth your time: the protocol specs, the free books, the places to look up a prefix, and the labs you can run on a laptop. Every link goes to the original.",
+  "_about": "The essentials on the Peering page (/peering/): links worth keeping, by topic. Add one by copying an entry: title, url, desc. A weekly link check (scripts/check-links.mjs) leaves broken links off the page until fixed. Weekly picks with analysis are the Markdown files in this folder.",
+  "intro": "The essentials: free books, the RFCs worth reading in full, the places to look up a prefix, and labs you can run on a laptop.",
   "sections": [
     {
       "id": "learn",

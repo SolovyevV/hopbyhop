@@ -1,0 +1,44 @@
+# Peering inbox: once a week, collects the candidate articles for the Peering picks with their
+# full text, for the Wednesday check-in to choose from and write up. The text is other people's
+# work, so this runs only in the private copy of this repository (never in the public one) and
+# saves to that copy's private peering-inbox branch.
+name: Peering inbox
+
+on:
+  schedule:
+    - cron: "17 21 * * 2"
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  inbox:
+    if: github.repository != 'SolovyevV/hopbyhop'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - name: Get the news the public site collected
+        run: |
+          mkdir -p data
+          git fetch -q --depth=1 https://github.com/SolovyevV/hopbyhop.git wire-data
+          git show FETCH_HEAD:wire.json > data/wire.json
+      - run: node scripts/peering-inbox.mjs
+      - name: Save to the peering-inbox branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git worktree add -q --detach "$RUNNER_TEMP/inbox"
+          cd "$RUNNER_TEMP/inbox"
+          git checkout -q --orphan peering-inbox
+          git rm -rfq .
+          cp "$GITHUB_WORKSPACE"/data/inbox.json "$GITHUB_WORKSPACE"/data/inbox.md .
+          git add -A
+          git commit -qm "Peering inbox: $(date -u +%Y-%m-%d)"
+          git push -qf origin peering-inbox

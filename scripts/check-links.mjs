@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Checks every link on the Reading list and records the result in data/links.json.
+// Checks every link in the Peering essentials and records the result in data/links.json.
 // The build leaves a link off the page only when it is really gone (404, 410, or the
 // site no longer resolves); a site that blocks robots (403) or is slow stays listed.
 //
@@ -11,8 +11,8 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = process.env.LINKS_STORE || path.join(ROOT, 'data', 'links.json');
 const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'site.config.json'), 'utf8'));
-const list = JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'reading.json'), 'utf8'));
-const UA = `ITNetLab-linkcheck/1.0 (+${cfg.url.replace(/\/$/, '')}/reading/)`;
+const list = JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'peering', 'essentials.json'), 'utf8'));
+const UA = `ITNetLab-linkcheck/1.0 (+${cfg.url.replace(/\/$/, '')}/peering/)`;
 const urls = [...new Set(list.sections.flatMap((s) => s.links.map((l) => l.url)))];
 
 async function check(url) {

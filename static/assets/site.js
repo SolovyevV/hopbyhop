@@ -87,10 +87,10 @@
     if (more) more.addEventListener('click', () => { all = true; run(); });
   }
 
-  // Reading list: text filter over the link cards.
+  // Peering: text filter over the picks and the essentials.
   const rq = document.getElementById('rq');
   if (rq) {
-    const cards = [...document.querySelectorAll('.rcard')];
+    const cards = [...document.querySelectorAll('.rcard, .pick')];
     const secs = [...document.querySelectorAll('.rsec')];
     const out = document.getElementById('rq-count');
     const none = document.getElementById('rq-none');

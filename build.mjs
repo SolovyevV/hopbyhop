@@ -11,6 +11,7 @@ import { Marked } from 'marked';
 import { layout, esc } from './lib/layout.mjs';
 import * as P from './lib/pages.mjs';
 import * as W from './lib/wire.mjs';
+import * as PE from './lib/peering.mjs';
 import { TOOLS, toolBody } from './lib/tools.mjs';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
@@ -173,13 +174,16 @@ const wire = {
   weekCount: wireItems.filter((x) => x.date >= weekAgo).length,
 };
 
-// ---------- Reading list ----------
-// content/reading.json, minus links the weekly check (data/links.json) found gone.
+// ---------- Peering ----------
+// Weekly picks are content/peering/*.md (front matter: title, link, site, author, published, minutes, level, tags, summary).
+// The essentials are content/peering/essentials.json, minus links the weekly check (data/links.json) found gone.
 const linkHealth = readJson(path.join(ROOT, 'data', 'links.json'), {});
-const readingRaw = readJson(path.join(ROOT, 'content', 'reading.json'), { sections: [] });
-const deadLinks = readingRaw.sections.flatMap((s) => s.links).filter((l) => linkHealth[l.url]?.dead);
-if (deadLinks.length) console.warn(`Reading list: leaving out ${deadLinks.length} broken link(s): ${deadLinks.map((l) => l.url).join(', ')}`);
-const reading = { ...readingRaw, sections: readingRaw.sections.map((s) => ({ ...s, links: s.links.filter((l) => !linkHealth[l.url]?.dead) })).filter((s) => s.links.length) };
+const essentialsRaw = readJson(path.join(ROOT, 'content', 'peering', 'essentials.json'), { sections: [] });
+const deadLinks = essentialsRaw.sections.flatMap((s) => s.links).filter((l) => linkHealth[l.url]?.dead);
+if (deadLinks.length) console.warn(`Peering essentials: leaving out ${deadLinks.length} broken link(s): ${deadLinks.map((l) => l.url).join(', ')}`);
+const essentials = { ...essentialsRaw, sections: essentialsRaw.sections.map((s) => ({ ...s, links: s.links.filter((l) => !linkHealth[l.url]?.dead) })).filter((s) => s.links.length) };
+const picks = load('peering', '/peering/').map((p) => ({ ...p, publishedLong: p.published ? dateLong(p.published) : '' }));
+for (const p of picks) if (!p.link) throw new Error(`content/peering/${p.file} has no link: in its front matter.`);
 
 // When is the next article due?
 const pubDay = Math.max(0, DAYS.indexOf(cfg.publishDay || 'Monday'));
@@ -197,7 +201,7 @@ const ctx = {
   cfg, articles, notes, sheets, today,
   todayWeekKey: isoWeek(today).key,
   nextDueLong: `${DAYS[pubDay]}, ${dateLong(nextDue)}`,
-  uptime: parts.join(', '), compiled, wire, reading,
+  uptime: parts.join(', '), compiled, wire, picks, essentials,
 };
 
 // ---------- output ----------
@@ -245,7 +249,13 @@ for (const tool of TOOLS) {
 }
 page('cheatsheets/', { title: 'Cheat sheets', active: 'cheatsheets', body: P.sheetList(ctx) });
 sheets.forEach((s) => page(`cheatsheets/${s.slug}/`, { title: s.title, description: s.summary, active: 'cheatsheets', body: P.sheet(ctx, s) }));
-page('reading/', { title: 'Reading list', description: readingRaw.intro, active: 'reading', body: P.readingPage(ctx) });
+page('peering/', { title: 'Peering', description: 'The best technical writing from other networks: five picks a week with what each covers and our take, plus the essentials worth keeping.', active: 'peering', body: PE.peeringPage(ctx) });
+picks.forEach((p, i) => page(`peering/${p.slug}/`, {
+  title: p.title, description: p.summary, active: 'peering', type: 'article',
+  body: PE.pickPage(ctx, p, picks[i - 1], picks[i + 1]),
+}));
+// The Reading list moved into Peering.
+write('reading/', `<!DOCTYPE html><html lang="en"><meta charset="utf-8"><title>Moved to Peering</title><link rel="canonical" href="${SITE}/peering/"><meta http-equiv="refresh" content="0; url=/peering/"><meta name="robots" content="noindex"><p>The Reading list is now part of <a href="/peering/">Peering</a>.</p></html>`);
 if (pages.about) page('about/', { title: 'About', description: pages.about.summary, active: 'about', body: P.about(ctx, pages.about) });
 write('404.html', layout(ctx, { path: '404.html', title: 'Page not found', body: P.notFound(ctx) }));
 
@@ -308,11 +318,33 @@ ${[
 </rss>
 `);
 
+write('peering/feed.xml', `<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+<title>${esc(cfg.title)}: Peering</title>
+<link>${SITE}/peering/</link>
+<description>The best technical writing from other networks: five picks a week, with what each covers and our take.</description>
+<language>${esc(cfg.locale || 'en')}</language>
+<atom:link href="${SITE}/peering/feed.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
+${picks.slice(0, 40).map((p) => `<item>
+<title>${esc(p.title)}${p.site ? ` (${esc(p.site)})` : ''}</title>
+<link>${SITE}${p.url}</link>
+<guid isPermaLink="true">${SITE}${p.url}</guid>
+<pubDate>${rfc822(p.date)}</pubDate>
+${p.tags.map((tg) => `<category>${esc(tg)}</category>`).join('')}
+<description>${esc(p.summary)}</description>
+<content:encoded>${cdata(`<p><a href="${esc(p.link)}">Read the original on ${esc(p.site || p.link)}</a></p>${absolute(p.html)}`)}</content:encoded>
+</item>`).join('\n')}
+</channel>
+</rss>
+`);
+
 write('sitemap.xml', `<?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${written.filter((p) => p !== '404.html').map((p) => `<url><loc>${SITE}/${p}</loc></url>`).join('\n')}
+${written.filter((p) => p !== '404.html' && p !== 'reading/').map((p) => `<url><loc>${SITE}/${p}</loc></url>`).join('\n')}
 </urlset>
 `);
 write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 
-console.log(`Built ${written.length} pages to dist/ (${articles.length} articles, ${notes.length} notes, ${sheets.length} cheat sheets, ${wireItems.length} wire items, ${roundups.length} roundups)${PREVIEW ? ' in preview mode' : ''}. Next article due ${ctx.nextDueLong}.`);
+console.log(`Built ${written.length} pages to dist/ (${articles.length} articles, ${notes.length} notes, ${sheets.length} cheat sheets, ${wireItems.length} wire items, ${roundups.length} roundups, ${picks.length} peering picks)${PREVIEW ? ' in preview mode' : ''}. Next article due ${ctx.nextDueLong}.`);

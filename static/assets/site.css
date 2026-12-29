@@ -160,10 +160,20 @@ code, kbd, pre { font-family: var(--mono); }
 .rlist { list-style: none; margin: 10px 0 0; padding: 0; }
 .rlist li { padding: 6px 0; }
 
-/* ---------- Reading list ---------- */
+/* ---------- Peering ---------- */
+.lvl { display: inline-block; padding: 3px 7px; border-radius: 5px; font: 600 11px/1.2 var(--mono); letter-spacing: .04em; text-transform: uppercase; vertical-align: 1px; margin-right: 4px; }
+.lvl-intro { background: var(--aqua); color: var(--aqua-ink); }
+.lvl-intermediate { background: var(--sm); color: var(--sm-ink); }
+.lvl-deep { background: var(--ink); color: var(--bg); }
+.post .pm { margin: 6px 0 0; font: 13px/1.6 var(--mono); color: var(--muted); }
+.post .rt a { font-weight: 600; }
+.orig { margin: 18px 0 0; }
+.orig .btn { font-size: 17px; }
+.peering-band { border-top: 1px solid var(--line); }
+.h2b { margin-top: 22px; }
+.rsec-head h3 { font-size: clamp(22px, 2.2vw, 28px); }
 .rsec + .rsec { margin-top: clamp(36px, 5vw, 56px); }
 .rsec-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 18px; padding-bottom: 12px; border-bottom: 2px solid var(--ink); }
-.rsec-head h2 { font-size: clamp(26px, 2.6vw, 32px); }
 .rsec-head p { margin: 0; color: var(--muted); }
 .rcards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 40px; }
 .rcard a { display: grid; align-content: start; gap: 2px; padding: 16px 0; border-bottom: 1px solid var(--line); color: var(--ink); text-decoration: none; height: 100%; }
