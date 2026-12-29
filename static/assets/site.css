@@ -471,6 +471,14 @@ input:focus, select:focus { outline: 3px solid var(--link); outline-offset: 1px;
 .nf { max-width: 760px; }
 
 /* ---------- responsive ---------- */
+/* eight hops on a mid-width screen: smaller routers and labels so the names don't touch */
+@media (min-width: 601px) and (max-width: 1180px) {
+  .node { width: 68px; height: 64px; }
+  .node svg { width: 60px; height: 45px; }
+  .wire { top: 29px; }
+  .hl b { font-size: 16px; }
+  .hl > span { font-size: 12px; }
+}
 @media (max-width: 1000px) {
   .bits.v6 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
