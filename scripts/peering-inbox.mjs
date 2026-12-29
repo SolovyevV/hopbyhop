@@ -11,7 +11,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
-const DAYS = 10;            // how far back to look
+const DAYS = 14;            // how far back to look
 const MAX_FETCH = 40;       // articles fetched per run
 const MIN_WORDS = 500;      // shorter than this is news, not a deep dive
 const MAX_CHARS = 60000;    // text kept per article
