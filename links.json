@@ -1,0 +1,172 @@
+{
+ "https://www.rfc-editor.org/rfc/rfc7432.html": {
+  "status": 200,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://www.rfc-editor.org/rfc/rfc4271.html": {
+  "status": 200,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://hpbn.co/": {
+  "status": 200,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://www.rfc-editor.org/rfc/rfc8365.html": {
+  "status": 200,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://book.systemsapproach.org/": {
+  "status": 200,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://www.rfc-editor.org/rfc/rfc7348.html": {
+  "status": 200,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://www.rfc-editor.org/rfc/rfc1191.html": {
+  "status": 200,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://www.rfc-editor.org/rfc/rfc6811.html": {
+  "status": 200,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://www.rfc-editor.org/rfc/rfc9293.html": {
+  "status": 200,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://www.cloudflare.com/learning/security/glossary/what-is-bgp/": {
+  "status": 403,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://beej.us/guide/bgnet/": {
+  "status": 200,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://www.cloudflare.com/learning/network-layer/what-is-mtu/": {
+  "status": 403,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://www.wireshark.org/docs/dfref/": {
+  "status": 200,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://www.wireshark.org/docs/wsug_html_chunked/": {
+  "status": 200,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://implement-dns.wizardzines.com/": {
+  "status": 200,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://docs.frrouting.org/en/latest/": {
+  "status": 200,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://learn.srlinux.dev/": {
+  "status": 200,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://manrs.org/netops/": {
+  "status": 200,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://blog.ipspace.net/tag/evpn/": {
+  "status": 200,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://containerlab.dev/": {
+  "status": 200,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://www.gns3.com/": {
+  "status": 403,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://netlab.tools/": {
+  "status": 200,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://batfish.org/": {
+  "status": 200,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://manual.mikrotik.com/": {
+  "status": 200,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://bgp.he.net/": {
+  "status": 200,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://github.com/netbox-community/netbox": {
+  "status": 200,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://www.peeringdb.com/": {
+  "status": 200,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://www.eve-ng.net/": {
+  "status": 200,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://stat.ripe.net/": {
+  "status": 200,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://radar.cloudflare.com/": {
+  "status": 403,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://isbgpsafeyet.com/": {
+  "status": 200,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://bgp.tools/": {
+  "status": 200,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://atlas.ripe.net/": {
+  "status": 200,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ },
+ "https://wiki.wireshark.org/SampleCaptures": {
+  "status": 200,
+  "dead": false,
+  "at": "2026-12-28T17:01:44.787Z"
+ }
+}

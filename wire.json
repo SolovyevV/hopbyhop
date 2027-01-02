@@ -1,0 +1,4284 @@
+{
+ "version": 1,
+ "updated": "2027-01-02T18:34:12.985Z",
+ "items": [
+  {
+   "id": "b08e3af0e87a",
+   "title": "GoBGP v4.13.0",
+   "url": "https://github.com/osrg/gobgp/releases/tag/v4.13.0",
+   "source": "gobgp",
+   "sourceName": "GoBGP releases",
+   "kind": "release",
+   "vendors": [
+    "GoBGP"
+   ],
+   "date": "2027-01-01T02:09:23.000Z",
+   "summary": "Changelog 86f814a GoBGP 4.13.0 f9807fc docs: note that treat-as-withdraw is always true 5a24dc7 rpki: send a new Reset Query after No Data Available 59037ad packet/bgp: reject a flowspec NLRI without a component 6672f38 packet/bgp: format the new EVPN route literal 9d9cdff…",
+   "firstSeen": "2027-01-01T07:13:33.064Z"
+  },
+  {
+   "id": "ba80044b766b",
+   "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+   "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+   "source": "securityweek",
+   "sourceName": "SecurityWeek",
+   "kind": "security",
+   "vendors": [
+    "VMware by Broadcom"
+   ],
+   "date": "2026-12-31T10:30:44.000Z",
+   "summary": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek .",
+   "firstSeen": "2026-12-31T19:58:43.651Z"
+  },
+  {
+   "id": "23666e5f1200",
+   "title": "Three of the best: New authors",
+   "url": "https://blog.apnic.net/2026/12/31/three-of-the-best-new-authors/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-30T22:45:00.000Z",
+   "summary": "Every year brings new voices to the APNIC Blog. These three posts were the first their authors published with us, and each one takes a familiar question somewhere unexpected.",
+   "firstSeen": "2026-12-31T06:48:20.536Z"
+  },
+  {
+   "id": "7c15244a15fc",
+   "title": "Ubiquiti patches critical flaws in its UniFi routers, firewalls, and gateways",
+   "url": "https://www.networkworld.com/article/4265768/ubiquiti-patches-critical-flaws-in-its-unifi-routers-firewalls-and-gateways-2.html",
+   "source": "networkworld",
+   "sourceName": "Network World",
+   "kind": "security",
+   "vendors": [
+    "Ubiquiti"
+   ],
+   "date": "2026-12-30T20:34:15.000Z",
+   "summary": "Wireless networking vendor Ubiquiti is celebrating the end of the year by releasing patches for ten bugs in its UniFi OS, ranging in severity from 5.4 (Medium) to 9.6 (Critical). The company said in its advisory that the only fix for any of the flaws is an update to a patched…",
+   "firstSeen": "2026-12-30T23:35:32.435Z"
+  },
+  {
+   "id": "0cf587571373",
+   "title": "Quantum-safe encryption deadlines move to 2027—some as early as March",
+   "url": "https://www.networkworld.com/article/4265725/quantum-safe-encryption-deadlines-move-to-2027-some-as-early-as-march.html",
+   "source": "networkworld",
+   "sourceName": "Network World",
+   "kind": "industry",
+   "vendors": [
+    "Cloudflare"
+   ],
+   "date": "2026-12-30T16:33:20.000Z",
+   "summary": "In the first half of 2026, Google, Microsoft, Cloudflare, and other tech companies moved up their post-quantum encryption timetables, accelerating migration targets from 2030 to 2029 due to advances in quantum computing. That’s all old news. Now the tech giants are moving their…",
+   "firstSeen": "2026-12-30T23:35:32.435Z"
+  },
+  {
+   "id": "521efd296296",
+   "title": "How Merkle Tree Certificates could reduce the network cost of quantum-safe TLS",
+   "url": "https://www.networkworld.com/article/4262750/how-merkle-tree-certificates-could-reduce-the-network-cost-of-quantum-safe-tls.html",
+   "source": "networkworld",
+   "sourceName": "Network World",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-30T14:43:59.000Z",
+   "summary": "Organizations of all sizes are under growing pressure to move to post-quantum cryptography (PQC), following a series of new warnings about the risks to existing cryptographic systems . Supporting PQC isn’t just a simple task of swapping out one encryption for another. The…",
+   "firstSeen": "2026-12-30T23:35:32.435Z"
+  },
+  {
+   "id": "f96dec152dfa",
+   "title": "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
+   "url": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
+   "source": "theregister-networks",
+   "sourceName": "The Register: Networks",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-30T13:11:00.000Z",
+   "summary": "OG rent-a-GPU racket is one of the first neoclouds to embrace Nvidia's co-packaged optical switching tech",
+   "firstSeen": "2026-12-30T23:35:32.435Z"
+  },
+  {
+   "id": "8d9ce7abdb64",
+   "title": "CVE-2026-149566: Broadcom VMware vCenter OS Command Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+   "source": "cisa-kev",
+   "sourceName": "CISA Known Exploited Vulnerabilities",
+   "kind": "exploited",
+   "vendors": [
+    "VMware by Broadcom"
+   ],
+   "date": "2026-12-30T00:00:00.000Z",
+   "summary": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+   "firstSeen": "2026-12-30T23:35:32.435Z"
+  },
+  {
+   "id": "99a270bfdf40",
+   "title": "Containerlab v0.84.0",
+   "url": "https://github.com/srl-labs/containerlab/releases/tag/v0.84.0",
+   "source": "containerlab",
+   "sourceName": "Containerlab releases",
+   "kind": "release",
+   "vendors": [],
+   "date": "2026-12-29T23:18:32.000Z",
+   "summary": "What's Changed Revert \"[SRLinux] propose doc warning about types and licence\" by @sacckth in #3585 chore: update Nix flake by @github-actions[bot] in #3586 build(deps): bump github.com/gopacket/gopacket from 1.7.4 to 1.7.7 by @dependabot [bot] in #3590 build(deps): bump…",
+   "firstSeen": "2026-12-29T23:46:43.763Z"
+  },
+  {
+   "id": "6d7a27a87b31",
+   "title": "Three of the best: Podcasts",
+   "url": "https://blog.apnic.net/2026/12/30/three-of-the-best-podcasts-6/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-29T22:45:00.000Z",
+   "summary": "In 2026, the PING podcast covered a wide range: Students taking their first steps in Internet standards, engineers working out how IP networking could work in deep space, security researchers tracking attacks on networks closer to home, and much more. Here are three episodes…",
+   "firstSeen": "2026-12-29T23:46:43.763Z"
+  },
+  {
+   "id": "ec88e97789ca",
+   "title": "Citrix cloud breach exposes customer data, triggers widespread credential reset warning",
+   "url": "https://www.networkworld.com/article/4265525/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning-3.html",
+   "source": "networkworld",
+   "sourceName": "Network World",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-29T15:03:17.000Z",
+   "summary": "Attackers have breached production environment of Citrix Endpoint Management cloud service and stolen customer data, including potentially sensitive authentication information. Citrix is now urging customers to rotate credentials to mitigate risks. The intrusion occurred on…",
+   "firstSeen": "2026-12-29T15:12:55.754Z"
+  },
+  {
+   "id": "be4d448567e8",
+   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+   "source": "bleepingcomputer",
+   "sourceName": "BleepingComputer",
+   "kind": "security",
+   "vendors": [
+    "SonicWall"
+   ],
+   "date": "2026-12-29T09:16:32.000Z",
+   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+   "firstSeen": "2026-12-29T15:12:55.754Z"
+  },
+  {
+   "id": "d53d43370d65",
+   "title": "Three of the best: Post-quantum cryptography",
+   "url": "https://blog.apnic.net/2026/12/29/three-of-the-best-post-quantum-cryptography/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-28T22:45:00.000Z",
+   "summary": "In 2026, PQC moved closer to real networks and started appearing in DNSSEC, TLS handshakes, and vendor pilots. These three posts examine what that means for operators.",
+   "firstSeen": "2026-12-29T01:59:12.095Z"
+  },
+  {
+   "id": "fe58b6acde62",
+   "title": "CVE-2026-152654: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+   "source": "cisa-kev",
+   "sourceName": "CISA Known Exploited Vulnerabilities",
+   "kind": "exploited",
+   "vendors": [
+    "SonicWall"
+   ],
+   "date": "2026-12-28T00:00:00.000Z",
+   "summary": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify…",
+   "firstSeen": "2026-12-29T01:59:12.095Z"
+  },
+  {
+   "id": "84fbca98dbfc",
+   "title": "Three of the best: RPKI",
+   "url": "https://blog.apnic.net/2026/12/28/three-of-the-best-rpki-7/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-27T22:45:00.000Z",
+   "summary": "RPKI is now old enough to be examined rather than promoted. These three posts look at what it does to the routing system, who keeps it running, and what happens when the weak link is a person rather than a protocol.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "1354e640228a",
+   "title": "Palo Alto Networks to buy Terra Security to add AI-driven attack testing to Cortex",
+   "url": "https://www.networkworld.com/article/4265166/palo-alto-networks-to-buy-terra-security-to-add-ai-driven-attack-testing-to-cortex-2.html",
+   "source": "networkworld",
+   "sourceName": "Network World",
+   "kind": "industry",
+   "vendors": [
+    "Palo Alto Networks"
+   ],
+   "date": "2026-12-24T10:52:26.000Z",
+   "summary": "Palo Alto Networks plans to acquire Terra Security, whose AI agents continuously attack an organization’s own live systems to show which vulnerabilities can be exploited, in a deal that would bring offensive testing into its Cortex security operations platform. The acquisition…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "5678988eaf65",
+   "title": "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)",
+   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0006",
+   "source": "paloalto-psirt",
+   "sourceName": "Palo Alto Networks security advisories",
+   "kind": "security",
+   "vendors": [
+    "Palo Alto Networks"
+   ],
+   "date": "2026-12-24T10:14:00.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "0052d10a6a37",
+   "title": "HPE digs not-so-secret escape tunnel for VMware inmates",
+   "url": "https://www.theregister.com/virtualization/2026/12/24/hpe-digs-not-so-secret-escape-tunnel-for-vmware-inmates/5317345",
+   "source": "theregister-networks",
+   "sourceName": "The Register: Networks",
+   "kind": "industry",
+   "vendors": [
+    "VMware by Broadcom"
+   ],
+   "date": "2026-12-24T09:30:00.000Z",
+   "summary": "Once a side project for peripheral workloads, VME now has 1.8 million cores and a taste for the main course",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "1e74671dc2fc",
+   "title": "DNSSEC with ECDSA P-384",
+   "url": "https://blog.apnic.net/2026/12/24/dnssec-with-ecdsa-p-384/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-23T23:17:48.000Z",
+   "summary": "We conducted tests in parallel of end-user support of DNSSEC using ECDSA P-256 and P-384. The pool of users who use DNS infrastructure that can validate digital signatures signed using ECDSA P-384 is large enough to support DNSSEC signing using this algorithm.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "50972261a166",
+   "title": "Three of the best: Security",
+   "url": "https://blog.apnic.net/2026/12/24/three-of-the-best-security-7/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-23T22:45:00.000Z",
+   "summary": "Security advice is everywhere. Evidence is harder to find. These three posts bring data: One measures attacks against APNIC's own sensors; one finds a new amplification vector; and one shows how far an attacker can get inside a trusted network.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "60a2bb1e5166",
+   "title": "5 architectural priorities for a modern defense posture",
+   "url": "https://www.networkworld.com/article/4265026/5-architectural-priorities-for-a-modern-defense-posture.html",
+   "source": "networkworld",
+   "sourceName": "Network World",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-23T18:38:19.000Z",
+   "summary": "The rapid expansion of hybrid cloud workloads, remote edges, and AI infrastructure has altered how organizations connect users, applications, and data. Managing this footprint with specialized point products introduces a severe operational tax. It creates fragmented consoles,…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "8feaeaf4c1cc",
+   "title": "Worth Reading 122326",
+   "url": "https://rule11.tech/worth-reading-122326/",
+   "source": "rule11",
+   "sourceName": "rule 11 reader (Russ White)",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-23T14:51:51.000Z",
+   "summary": "We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data. I’ve lost count of the AI…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "9037fff5c4f7",
+   "title": "VyOS Project December 2026 Update",
+   "url": "https://blog.vyos.io/vyos-project-december-2026-update",
+   "source": "vyos-blog",
+   "sourceName": "VyOS blog",
+   "kind": "industry",
+   "vendors": [
+    "VyOS"
+   ],
+   "date": "2026-12-23T11:59:59.000Z",
+   "summary": "Hello, Community! The main focus of VyOS development in December was on the recently-published 1.5.1-S2 and 1.4.5-S2 security releases but there are a few new features and a whole bunch of fixes in rolling as well. New features include improved commit performance thanks to…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "c50574d14d75",
+   "title": "Happy Holidays and All the Best in 2027!",
+   "url": "https://blog.ipspace.net/2026/12/wrapup-2026",
+   "source": "ipspace",
+   "sourceName": "ipSpace.net blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-23T10:01:00.000Z",
+   "summary": "Would you believe it: another year has gone by. Try disconnecting from the crazy pace of the networking world, leaving the AI companions alone for a few days, and focusing on your loved ones. OTOH, if you get irresistibly bored, I have a few hands-on challenges for you (still…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "2afe7336fd78",
+   "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
+   "source": "paloalto-psirt",
+   "sourceName": "Palo Alto Networks security advisories",
+   "kind": "security",
+   "vendors": [
+    "Palo Alto Networks"
+   ],
+   "date": "2026-12-23T00:00:00.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "365366c8461e",
+   "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "source": "paloalto-psirt",
+   "sourceName": "Palo Alto Networks security advisories",
+   "kind": "security",
+   "vendors": [
+    "Palo Alto Networks"
+   ],
+   "date": "2026-12-23T00:00:00.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "a5fe9f92e2e1",
+   "title": "Three of the best: ‘How to…’",
+   "url": "https://blog.apnic.net/2026/12/23/three-of-the-best-how-to-9/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-22T22:45:00.000Z",
+   "summary": "Not every post needs to change how you think about the Internet. Some just help you get the job done. These three are practical guides worth keeping close at hand.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "a46d1670c2f0",
+   "title": "Netgate in 2026: A Year of Upstream Work in FreeBSD and VPP",
+   "url": "https://www.netgate.com/blog/netgate-in-2026-a-year-of-upstream-work-in-freebsd-and-vpp",
+   "source": "netgate-blog",
+   "sourceName": "Netgate blog",
+   "kind": "industry",
+   "vendors": [
+    "Netgate"
+   ],
+   "date": "2026-12-22T21:09:37.000Z",
+   "summary": "Every year we put engineers to work on the open source projects underneath our products. pfSense ® software runs on FreeBSD. TNSR ® software runs on VPP, the FD.io Vector Packet Processor, and uses Clixon for its management plane. When we fix a bug or add a feature in one of…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "79405cc53c1a",
+   "title": "How we built UDP flood protection for Cloudflare Realtime",
+   "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+   "source": "cloudflare-blog",
+   "sourceName": "Cloudflare Blog",
+   "kind": "industry",
+   "vendors": [
+    "Cloudflare"
+   ],
+   "date": "2026-12-22T18:28:16.000Z",
+   "summary": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "31cd90a56071",
+   "title": "NetBox v4.7.8 - 2026-12-22",
+   "url": "https://github.com/netbox-community/netbox/releases/tag/v4.7.8",
+   "source": "netbox",
+   "sourceName": "NetBox releases",
+   "kind": "release",
+   "vendors": [],
+   "date": "2026-12-22T16:31:35.000Z",
+   "summary": "Enhancements #23959 - Restyle the browsable REST API to match the NetBox UI and remove its dependency on the outdated Bootstrap and jQuery libraries bundled with Django REST Framework Performance Improvements #23788 - Avoid lock contention among concurrent REST API writes and…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "998f7814a79f",
+   "title": "ITU PP-26: Outcomes for the Internet technical community",
+   "url": "https://blog.apnic.net/2026/12/22/itu-pp-26-outcomes-for-the-internet-technical-community/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-22T07:35:16.000Z",
+   "summary": "PP-26 recognized RIRs and multistakeholder participation more strongly. APNIC helped shape the IPv6 negotiations, keeping current technical roles in place while building closer ties with governments.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "722d9bfdbb27",
+   "title": "Public Videos: NETCONF",
+   "url": "https://blog.ipspace.net/2026/12/netconf-videos",
+   "source": "ipspace",
+   "sourceName": "ipSpace.net blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-22T06:54:00.000Z",
+   "summary": "Santa dropped by a few days early (aka: Ivan is disappearing until January) and brought a weird gift: NETCONF videos are public. I’ll leave it up to you to decide whether that’s a lovely gift or a lump of coal 😇😁. Explore the videos",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "0face1e51f03",
+   "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s",
+   "source": "cisco-psirt",
+   "sourceName": "Cisco PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Cisco",
+    "NGINX"
+   ],
+   "date": "2026-12-21T21:31:42.000Z",
+   "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "1e46250ad7f2",
+   "title": "Linux 7.4 boosts TCP performance and advances network hardware offload",
+   "url": "https://www.networkworld.com/article/4262743/linux-7-4-boosts-tcp-performance-and-advances-network-hardware-offload.html",
+   "source": "networkworld",
+   "sourceName": "Network World",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-21T19:23:48.000Z",
+   "summary": "The final major Linux kernel release of 2026 is now available, delivering one of the largest sets of updates in the open source project’s history. The Linux 7.4 release includes nearly 24,000 commits from approximately 3,500 contributors, more than 1,000 of whom are new to…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "ba722fd91068",
+   "title": "What’s new in AI infrastructure and orchestration in December",
+   "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
+   "source": "google-cloud-networking",
+   "sourceName": "Google Cloud blog: Networking",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-21T17:00:00.000Z",
+   "summary": "In the final weeks of the year, the pace of Google Cloud’s AI infrastructure and orchestration news didn’t slow down one bit. Whether it was launching a million reinforcement learning sandboxes in under 28 seconds, scaling GKE clusters to 5,000 nodes on demand, or tightening…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "887ce79c0daf",
+   "title": "Conflicting network data threatens NetSecOps success",
+   "url": "https://www.networkworld.com/article/4261983/conflicting-network-data-threatens-netsecops-success.html",
+   "source": "networkworld",
+   "sourceName": "Network World",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-21T14:51:46.000Z",
+   "summary": "Enterprise networking and cybersecurity teams are working together more closely, but the two groups often disagree on what constitutes an accurate view of the network, according to new research from Enterprise Management Associates (EMA). EMA surveyed 307 IT and security…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "b1e8935fe690",
+   "title": "Security testing tripped Azure during mid-December Microsoft outages",
+   "url": "https://www.networkworld.com/article/4263820/security-testing-tripped-azure-during-mid-december-microsoft-outages-2.html",
+   "source": "networkworld",
+   "sourceName": "Network World",
+   "kind": "outage",
+   "vendors": [],
+   "date": "2026-12-21T12:26:51.000Z",
+   "summary": "One of Microsoft’s own security scanning activities triggered a latent defect in the Host Agent, a component responsible for managing the health of servers supporting Azure Storage. The resulting failures made some Azure Storage resources unavailable across multiple public cloud…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "9eabdb8bbd05",
+   "title": "Your GPUs are rented in one cloud and your data lives in another",
+   "url": "https://www.networkworld.com/article/4263157/your-gpus-are-rented-in-one-cloud-and-your-data-lives-in-another.html",
+   "source": "networkworld",
+   "sourceName": "Network World",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-21T10:03:13.000Z",
+   "summary": "As enterprises rushed to build AI capabilities, access to high-performance GPUs quickly became a strategic priority. Many secured capacity wherever it was available, often turning to specialized AI clouds and GPU providers rather than relying solely on their existing…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "99a226557fe1",
+   "title": "Your monitoring measures what AI infrastructure consumes, never what it produces",
+   "url": "https://www.networkworld.com/article/4263154/your-monitoring-measures-what-ai-infrastructure-consumes-never-what-it-produces.html",
+   "source": "networkworld",
+   "sourceName": "Network World",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-21T09:00:00.000Z",
+   "summary": "In my H200 tests, GPU utilization stayed near 100% while energy per generated token fell twentyfold as load increased. Earlier this year, our team entered an internal innovation competition with a pitch for routing inference requests across GPU clusters. What stayed with me was…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "2da45a9c5145",
+   "title": "Observing BGP During the November RPKI Incident",
+   "url": "https://manrs.org/2026/12/observing-bgp-during-the-november-rpki-incident/",
+   "source": "manrs",
+   "sourceName": "MANRS",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-21T09:00:00.000Z",
+   "summary": "Thousands of previously Invalid routes suddenly became visible in BGP during the RIPE NCC’s RPKI incident on 18 November. RIPE Labs explores. The post Observing BGP During the November RPKI Incident appeared first on MANRS .",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "52c5968e16a5",
+   "title": "FRRouting Waits a Second Before Processing OSPFv2 External Routes",
+   "url": "https://blog.ipspace.net/2026/12/frr-ospf-external-delay",
+   "source": "ipspace",
+   "sourceName": "ipSpace.net blog",
+   "kind": "industry",
+   "vendors": [
+    "FRRouting"
+   ],
+   "date": "2026-12-21T07:15:00.000Z",
+   "summary": "Here’s another “too crazy to be true” story, this time involving OSPFv2-to-RIPv2 redistribution. It all started innocently enough. While modifying the “import routes into RIP” integration test to check for external OSPF routes in RIP , I thought I could skip the wait period for…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "53fcb92983f0",
+   "title": "OpenWrt v25.12.7",
+   "url": "https://github.com/openwrt/openwrt/releases/tag/v25.12.7",
+   "source": "openwrt",
+   "sourceName": "OpenWrt releases",
+   "kind": "release",
+   "vendors": [],
+   "date": "2026-12-21T02:14:09.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "85ff0c2fc297",
+   "title": "Does your Internet speed depend on who you are?",
+   "url": "https://blog.apnic.net/2026/12/21/does-your-internet-speed-depend-on-who-you-are/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-21T00:01:02.000Z",
+   "summary": "Guest Post: The Internet now underpins how people communicate, work, learn, and access basic services, which is exactly why it matters when broadband quality falls short. Yet most conversations about the digital divide happen at a scale too coarse to be useful.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "133412dfb8fb",
+   "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
+   "source": "paloalto-psirt",
+   "sourceName": "Palo Alto Networks security advisories",
+   "kind": "security",
+   "vendors": [
+    "Palo Alto Networks"
+   ],
+   "date": "2026-12-19T00:20:00.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "e6a88c7fc517",
+   "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
+   "source": "paloalto-psirt",
+   "sourceName": "Palo Alto Networks security advisories",
+   "kind": "security",
+   "vendors": [
+    "Palo Alto Networks"
+   ],
+   "date": "2026-12-19T00:20:00.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "aad74e4e6163",
+   "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "source": "paloalto-psirt",
+   "sourceName": "Palo Alto Networks security advisories",
+   "kind": "security",
+   "vendors": [
+    "Palo Alto Networks"
+   ],
+   "date": "2026-12-19T00:20:00.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "1cd131ae4617",
+   "title": "Peco Foods extends Zero Trust to AWS with Amazon VPC SSE connect and Cisco",
+   "url": "https://aws.amazon.com/blogs/networking-and-content-delivery/peco-foods-extends-zero-trust-to-aws-with-amazon-vpc-sse-connect-and-cisco/",
+   "source": "aws-networking",
+   "sourceName": "AWS Networking & Content Delivery blog",
+   "kind": "industry",
+   "vendors": [
+    "Cisco"
+   ],
+   "date": "2026-12-18T18:38:16.000Z",
+   "summary": "Peco Foods, a multi-site food producer with 23+ SD-WAN sites, extended Zero Trust to its AWS workloads using Amazon VPC SSE connect with Cisco Secure Access. This post describes how Peco evaluated SSE connect to apply one Zero Trust policy across users, branch sites, and AWS…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "8c3a8c7f781d",
+   "title": "Observing BGP during an RPKI outage",
+   "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+   "source": "cloudflare-blog",
+   "sourceName": "Cloudflare Blog",
+   "kind": "outage",
+   "vendors": [],
+   "date": "2026-12-18T16:45:08.000Z",
+   "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "8af94de51ae2",
+   "title": "The RIPE Chair Team Reports - December 2026",
+   "url": "https://labs.ripe.net/author/mirjam_kuhne/the-ripe-chair-team-reports-december-2026/",
+   "source": "ripe-labs",
+   "sourceName": "RIPE Labs",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-18T09:59:18.000Z",
+   "summary": "As an eventful 2026 draws to a close, the RIPE Chair Team shares a few updates on current policy proposals, community activities and preparations for RIPE 94.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "9ab1bfe08fab",
+   "title": "netlab 26.13: EVPN on cRPD, LAG on FortiOS, Better Error Messages",
+   "url": "https://blog.ipspace.net/2026/12/netlab-26-13",
+   "source": "ipspace",
+   "sourceName": "ipSpace.net blog",
+   "kind": "industry",
+   "vendors": [
+    "Fortinet"
+   ],
+   "date": "2026-12-18T07:15:00.000Z",
+   "summary": "A few minutes ago, I pushed out the Baker’s Dozen netlab release (release 26.13). Claude helped me improve so many error messages that it didn’t make sense to wait before releasing them. Before going into those details, here are the more relevant improvements: @ssasso added EVPN…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "7341ff51a0a7",
+   "title": "When does a small GPU cluster need RDMA? RoCE on a single switch",
+   "url": "https://blog.apnic.net/2026/12/18/when-does-a-small-gpu-cluster-need-rdma-roce-on-a-single-switch/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-18T04:41:16.000Z",
+   "summary": "Guest Post: When an AI model outgrows a single GPU server, adding a high-performance network isn’t necessarily the first step. Understanding how the model is split, measuring its performance, and scaling progressively can help you decide when standard Ethernet is enough and when…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "02c88bac5cbe",
+   "title": "ICANN seeks candidates for nine leadership positions in 2027",
+   "url": "https://blog.apnic.net/2026/12/18/icann-seeks-candidates-for-nine-leadership-positions-in-2027/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-18T00:30:00.000Z",
+   "summary": "ICANN's Nominating Committee has opened applications for nine leadership positions in 2027.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "2d69241a790e",
+   "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x",
+   "source": "cisco-psirt",
+   "sourceName": "Cisco PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Cisco"
+   ],
+   "date": "2026-12-17T19:43:20.000Z",
+   "summary": "Multiple vulnerabilities in the remote access SSL VPN feature of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to bypass authentication and obtain a valid…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "c4c63bdfbafc",
+   "title": "N4N072: BGP Path Selection Algorithm Part 2",
+   "url": "https://packetpushers.net/podcasts/n-is-for-networking/n4n072-bgp-path-selection-algorithm-part-2/",
+   "source": "packetpushers",
+   "sourceName": "Packet Pushers",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-17T15:53:17.000Z",
+   "summary": "Today is part 2 of our Border Gateway Protocol (BGP) best path algorithm series. In part 1, Ethan and Holly covered important background concepts about autonomous systems. In Part 2, they hit the nuts and bolts of the algorithm itself. They explore next-hop reachability, weight,…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "1c40cc54a2f8",
+   "title": "Kubernetes 1.38 advances resource optimization and cluster networking",
+   "url": "https://www.networkworld.com/article/4262598/kubernetes-1-38-advances-resource-optimization-and-cluster-networking.html",
+   "source": "networkworld",
+   "sourceName": "Network World",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-17T14:44:09.000Z",
+   "summary": "The open-source Kubernetes project has evolved considerably from its roots as a container orchestration platform. With enterprises increasingly looking to run AI workloads and virtual machines alongside traditional containerized applications, Kubernetes is also changing how it…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "8116624dba7e",
+   "title": "Observing BGP During the November RPKI Incident",
+   "url": "https://labs.ripe.net/author/next-hopself/observing-bgp-during-the-november-rpki-incident/",
+   "source": "ripe-labs",
+   "sourceName": "RIPE Labs",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-17T13:26:47.000Z",
+   "summary": "Thousands of previously Invalid routes suddenly became visible in BGP during the RIPE NCC’s RPKI incident on 18 November. Others disappeared from view altogether. We take a closer look at what this has to tell us about the role of RPKI in the stability of Internet routing.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "00c61767c777",
+   "title": "Why Multi-Cloud Routing and VPN Platforms Break Down",
+   "url": "https://blog.vyos.io/why-multi-cloud-routing-and-vpn-platforms-break-down",
+   "source": "vyos-blog",
+   "sourceName": "VyOS blog",
+   "kind": "industry",
+   "vendors": [
+    "VyOS"
+   ],
+   "date": "2026-12-17T13:00:02.000Z",
+   "summary": "The pilot always works. Two clouds, one tunnel each, a handful of routes, a clean demo for the architecture review. Then the third cloud gets added, then the second region, then a few dozen VPCs and VNets that all need to reach each other, and somewhere in that growth, the…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "f31432baa150",
+   "title": "1.20.6",
+   "url": "https://github.com/cilium/cilium/releases/tag/v1.20.6",
+   "source": "cilium",
+   "sourceName": "Cilium releases",
+   "kind": "release",
+   "vendors": [
+    "Cilium"
+   ],
+   "date": "2026-12-17T11:14:12.000Z",
+   "summary": "Summary of Changes Minor Changes: bpf: differentiate TRACE_REASON_ENCRYPTED for signaling decrypted and encrypted traffic (Backport PR #50253 , Upstream PR #49548 , @smagnani96 ) gateway-api: Use standard Invalid reason for invalid static address status. (Backport PR #50345 ,…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "78319b65a2e9",
+   "title": "1.19.12",
+   "url": "https://github.com/cilium/cilium/releases/tag/v1.19.12",
+   "source": "cilium",
+   "sourceName": "Cilium releases",
+   "kind": "release",
+   "vendors": [
+    "Cilium"
+   ],
+   "date": "2026-12-17T11:12:02.000Z",
+   "summary": "Summary of Changes Minor Changes: clustermesh-apiserver: add http listener timeouts (Backport PR #50769 , Upstream PR #50650 , @brb ) http: Updated HTTP servers with timeouts and header limits. (Backport PR #50554 , Upstream PR #50434 , @nathanjsweet ) Bugfixes: datapath: Fix…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "37084aff2dfe",
+   "title": "1.18.18",
+   "url": "https://github.com/cilium/cilium/releases/tag/v1.18.18",
+   "source": "cilium",
+   "sourceName": "Cilium releases",
+   "kind": "release",
+   "vendors": [
+    "Cilium"
+   ],
+   "date": "2026-12-17T11:11:45.000Z",
+   "summary": "Summary of Changes Bugfixes: envoy: drain proxy completions on cancellation and early errors (Backport PR #50730 , Upstream PR #49489 , @jrajahalme ) Fix bug in identity-management-mode set to operator or both (beta) where the Operator does not allocate identities properly,…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "2393ab3bbc06",
+   "title": "1.20.6",
+   "url": "https://github.com/cilium/cilium/releases/tag/1.20.6",
+   "source": "cilium",
+   "sourceName": "Cilium releases",
+   "kind": "release",
+   "vendors": [
+    "Cilium"
+   ],
+   "date": "2026-12-17T10:25:34.000Z",
+   "summary": "Release v1.20.6",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "7044adb32893",
+   "title": "1.19.12",
+   "url": "https://github.com/cilium/cilium/releases/tag/1.19.12",
+   "source": "cilium",
+   "sourceName": "Cilium releases",
+   "kind": "release",
+   "vendors": [
+    "Cilium"
+   ],
+   "date": "2026-12-17T10:07:53.000Z",
+   "summary": "Release v1.19.12",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "c0d4cf55ba78",
+   "title": "1.18.18",
+   "url": "https://github.com/cilium/cilium/releases/tag/1.18.18",
+   "source": "cilium",
+   "sourceName": "Cilium releases",
+   "kind": "release",
+   "vendors": [
+    "Cilium"
+   ],
+   "date": "2026-12-17T10:05:36.000Z",
+   "summary": "Release v1.18.18",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "b6d3b0ee0962",
+   "title": "New BGP Landing Page",
+   "url": "https://blog.ipspace.net/2026/12/bgp-landing-page",
+   "source": "ipspace",
+   "sourceName": "ipSpace.net blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-17T07:04:00.000Z",
+   "summary": "Over the years, I wrote over ~380 blog posts about BGP. Finding anything in that pile of content was Mission Impossible (OK, you could have asked AI these days what blog.ipspace.net says about X). I knew I’d have to organize them one day, but kept postponing it for years until…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "e6f9d68a7ca5",
+   "title": "Prioritizing MASQUE flows with client-relay cooperation",
+   "url": "https://blog.apnic.net/2026/12/17/prioritizing-masque-flows-with-client-relay-cooperation/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-17T04:03:56.000Z",
+   "summary": "Guest Post: MASQUE can do more than tunnel. Researchers show how client-relay cooperation brings QUIC features to tunnelled traffic.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "063161f98520",
+   "title": "Wireshark v4.6.11",
+   "url": "https://github.com/wireshark/wireshark/releases/tag/v4.6.11",
+   "source": "wireshark",
+   "sourceName": "Wireshark releases",
+   "kind": "release",
+   "vendors": [],
+   "date": "2026-12-16T18:52:54.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "12de0395af06",
+   "title": "Wireshark ssv1.0.1",
+   "url": "https://github.com/wireshark/wireshark/releases/tag/ssv1.0.1",
+   "source": "wireshark",
+   "sourceName": "Wireshark releases",
+   "kind": "release",
+   "vendors": [],
+   "date": "2026-12-16T18:52:19.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "5cf79decbc01",
+   "title": "Wireshark v5.0.1",
+   "url": "https://github.com/wireshark/wireshark/releases/tag/v5.0.1",
+   "source": "wireshark",
+   "sourceName": "Wireshark releases",
+   "kind": "release",
+   "vendors": [],
+   "date": "2026-12-16T18:51:58.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "249c596b1229",
+   "title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z",
+   "source": "cisco-psirt",
+   "sourceName": "Cisco PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Cisco"
+   ],
+   "date": "2026-12-16T16:44:54.000Z",
+   "summary": "On November 17, 2026, Oracle announced the availability of fixes for a vulnerability in OpenJDK that could lead to remote code execution identified by CVE-2026-114938. The vulnerability affects OpenJDK Java 17.0.6 and later on x86-64 platforms when processing Base64 encoded…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "18b771d68515",
+   "title": "Boston-based Towardex takes internet connectivity to the streets",
+   "url": "https://www.networkworld.com/article/4250997/boston-based-towardex-takes-internet-connectivity-to-the-streets.html",
+   "source": "networkworld",
+   "sourceName": "Network World",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-16T16:34:43.000Z",
+   "summary": "If you live in the Boston area, the only time you seem to hear about manholes is when one of them explodes , a frightening occurrence triggered by faults in aging underground electrical equipment. Towardex is offering a different narrative. The network infrastructure company is…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "84c9272b43b4",
+   "title": "Cisco Advance Notification for Publication of December 16, 2026, Security Advisories",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH",
+   "source": "cisco-psirt",
+   "sourceName": "Cisco PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Cisco"
+   ],
+   "date": "2026-12-16T16:00:53.000Z",
+   "summary": "On December 16, 2026, the Cisco Product Security Incident Response Team (PSIRT) published the following advisories: Cisco Security Advisory CVE ID Security Impact Rating CVSS Base Score Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "3da195cc2bb2",
+   "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
+   "source": "cisco-psirt",
+   "sourceName": "Cisco PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Cisco"
+   ],
+   "date": "2026-12-16T16:00:00.000Z",
+   "summary": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. This vulnerability…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "385e351bcc13",
+   "title": "How Safe Are Our Organisations from US Sanctions?",
+   "url": "https://labs.ripe.net/author/timo-hilbrink/how-safe-are-our-organisations-from-us-sanctions/",
+   "source": "ripe-labs",
+   "sourceName": "RIPE Labs",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-16T14:52:52.000Z",
+   "summary": "In August, US sanctions against an Italian service provider took autistici.org out of the DNS. At RIPE 93, I asked whether those of us who depend on domains like .org and .net are prepared for something like this.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "f3e7cc147e11",
+   "title": "Open vSwitch v4.0.1",
+   "url": "https://github.com/openvswitch/ovs/releases/tag/v4.0.1",
+   "source": "ovs",
+   "sourceName": "Open vSwitch releases",
+   "kind": "release",
+   "vendors": [
+    "Open vSwitch"
+   ],
+   "date": "2026-12-16T12:15:20.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "582e573d7ad1",
+   "title": "Open vSwitch v3.7.2",
+   "url": "https://github.com/openvswitch/ovs/releases/tag/v3.7.2",
+   "source": "ovs",
+   "sourceName": "Open vSwitch releases",
+   "kind": "release",
+   "vendors": [
+    "Open vSwitch"
+   ],
+   "date": "2026-12-16T12:15:19.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "bfac856faf55",
+   "title": "Open vSwitch v3.6.4",
+   "url": "https://github.com/openvswitch/ovs/releases/tag/v3.6.4",
+   "source": "ovs",
+   "sourceName": "Open vSwitch releases",
+   "kind": "release",
+   "vendors": [
+    "Open vSwitch"
+   ],
+   "date": "2026-12-16T12:15:19.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "d88c5f348203",
+   "title": "Open vSwitch v3.5.5",
+   "url": "https://github.com/openvswitch/ovs/releases/tag/v3.5.5",
+   "source": "ovs",
+   "sourceName": "Open vSwitch releases",
+   "kind": "release",
+   "vendors": [
+    "Open vSwitch"
+   ],
+   "date": "2026-12-16T12:15:18.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "2af273f07adf",
+   "title": "Open vSwitch v3.4.7",
+   "url": "https://github.com/openvswitch/ovs/releases/tag/v3.4.7",
+   "source": "ovs",
+   "sourceName": "Open vSwitch releases",
+   "kind": "release",
+   "vendors": [
+    "Open vSwitch"
+   ],
+   "date": "2026-12-16T12:15:17.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "46270fc4b0f9",
+   "title": "Open vSwitch v3.3.10",
+   "url": "https://github.com/openvswitch/ovs/releases/tag/v3.3.10",
+   "source": "ovs",
+   "sourceName": "Open vSwitch releases",
+   "kind": "release",
+   "vendors": [
+    "Open vSwitch"
+   ],
+   "date": "2026-12-16T12:15:10.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "e30410ef1775",
+   "title": "VyOS 1.5.1-S2 and 1.4.5-S2: NoisyTCP and IPv6 firewall bypass fixes",
+   "url": "https://blog.vyos.io/vyos-1.5.1-s2-and-1.4.5-s2-security-releases",
+   "source": "vyos-blog",
+   "sourceName": "VyOS blog",
+   "kind": "release",
+   "vendors": [
+    "VyOS"
+   ],
+   "date": "2026-12-16T12:00:01.000Z",
+   "summary": "Hello, Community! VyOS 1.5.1-S2 and VyOS 1.4.5-S2 are available, and subscribers can download images from the Support Portal. They replace 1.5.1-S1 and 1.4.5-S1 and include everything those releases fixed. The main change is an update of the Linux kernel to 6.6.163, which fixes…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "d692adc0d678",
+   "title": "Five Years of Strategy, Change and Trust",
+   "url": "https://labs.ripe.net/author/hisham_ibrahim/five-years-of-strategy-change-and-trust/",
+   "source": "ripe-labs",
+   "sourceName": "RIPE Labs",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-16T08:25:18.000Z",
+   "summary": "As the RIPE NCC 2022–2026 strategy draws to a close, the experience of External Engagement and Community shows how evidence, regional partnerships and capable teams can turn a shared direction into practical change.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "5395fe66f367",
+   "title": "Redistributing OSPFv3 External Routes into RIPng on Cisco IOS",
+   "url": "https://blog.ipspace.net/2026/12/cisco-ios-xe-ripng-ospf-externals",
+   "source": "ipspace",
+   "sourceName": "ipSpace.net blog",
+   "kind": "industry",
+   "vendors": [
+    "Cisco"
+   ],
+   "date": "2026-12-16T07:33:00.000Z",
+   "summary": "It seems like every time I test a slightly unusual combination of device features, some implementation quirk (I should have known about in retrospect) inevitably trips me up. This time, Cisco IOS failed to redistribute OSPFv3 external routes into RIPng. The Background While I…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "6a299b07c710",
+   "title": "CVE-2026-41225: F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
+   "source": "cisa-kev",
+   "sourceName": "CISA Known Exploited Vulnerabilities",
+   "kind": "exploited",
+   "vendors": [
+    "F5"
+   ],
+   "date": "2026-12-16T00:00:00.000Z",
+   "summary": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "a530433f1d74",
+   "title": "CVE-2022-0342: Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
+   "source": "cisa-kev",
+   "sourceName": "CISA Known Exploited Vulnerabilities",
+   "kind": "exploited",
+   "vendors": [
+    "Zyxel"
+   ],
+   "date": "2026-12-16T00:00:00.000Z",
+   "summary": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "acb8aa587192",
+   "title": "CVE-2026-142383: Fortinet FortiWeb Path Traversal Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+   "source": "cisa-kev",
+   "sourceName": "CISA Known Exploited Vulnerabilities",
+   "kind": "exploited",
+   "vendors": [
+    "Fortinet"
+   ],
+   "date": "2026-12-16T00:00:00.000Z",
+   "summary": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "d4855f4b064e",
+   "title": "CVE-2026-131524: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+   "source": "cisa-kev",
+   "sourceName": "CISA Known Exploited Vulnerabilities",
+   "kind": "exploited",
+   "vendors": [
+    "Cisco"
+   ],
+   "date": "2026-12-16T00:00:00.000Z",
+   "summary": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "282ce0310b14",
+   "title": "RFC 10101: Virtual Private Network (VPN) Prefix Outbound Route Filter (ORF) for BGP-4",
+   "url": "https://www.rfc-editor.org/info/rfc10101/",
+   "source": "rfc-editor",
+   "sourceName": "RFC Editor: new RFCs",
+   "kind": "standards",
+   "vendors": [],
+   "date": "2026-12-16T00:00:00.000Z",
+   "summary": "This document defines an experimental specification for a new type of Outbound Route Filter (ORF), known as the Virtual Private Network (VPN) Prefix ORF. The VPN Prefix ORF mechanism is applicable when VPN routes from different VPN Routing and Forwarding (VRF) instances are…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "2fe9372f5c80",
+   "title": "RFC 10093: BGP Next Hop-Dependent Characteristics Attribute",
+   "url": "https://www.rfc-editor.org/info/rfc10093/",
+   "source": "rfc-editor",
+   "sourceName": "RFC Editor: new RFCs",
+   "kind": "standards",
+   "vendors": [],
+   "date": "2026-12-16T00:00:00.000Z",
+   "summary": "RFC 5492 allows a BGP speaker to advertise its capabilities to a peer. When a route is propagated beyond the immediate peer, it is useful to allow certain characteristics to be conveyed further. In particular, it is useful to advertise forwarding-plane features. This…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "019ee4d7f515",
+   "title": "RFC 10085: BGP Flow Specification Redirect-to-IP Action",
+   "url": "https://www.rfc-editor.org/info/rfc10085/",
+   "source": "rfc-editor",
+   "sourceName": "RFC Editor: new RFCs",
+   "kind": "standards",
+   "vendors": [],
+   "date": "2026-12-16T00:00:00.000Z",
+   "summary": "RFC 8955 defines an extension to BGP that allows for the dissemination of traffic Flow Specifications. The primary application for many network operators is the distribution of traffic filtering actions for Distributed Denial-of-Service (DDoS) mitigation. RFC 8955 also defines a…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "8cb90716c264",
+   "title": "CVE-2026-0337 Idira PAM Self-Hosted - PSM: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0337",
+   "source": "paloalto-psirt",
+   "sourceName": "Palo Alto Networks security advisories",
+   "kind": "security",
+   "vendors": [
+    "Palo Alto Networks"
+   ],
+   "date": "2026-12-15T22:45:00.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "f99b02204bc8",
+   "title": "Seventy AS 0 ASPA objects and the networks behind them",
+   "url": "https://blog.apnic.net/2026/12/16/seventy-as-0-aspa-objects-and-the-networks-behind-them/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-15T22:41:11.000Z",
+   "summary": "Guest Post: ASPA counts show how widely it's adopted, not how much each object matters. A closer look at 70 AS 0 ASPAs shows why a network’s position in the AS graph can matter far more than the number of objects published.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "91ac9ee918a7",
+   "title": "Cloudflare lets enterprises run Workers on their own servers",
+   "url": "https://www.networkworld.com/article/4261250/cloudflare-lets-enterprises-run-workers-on-their-own-servers.html",
+   "source": "networkworld",
+   "sourceName": "Network World",
+   "kind": "industry",
+   "vendors": [
+    "Cloudflare"
+   ],
+   "date": "2026-12-15T20:04:27.000Z",
+   "summary": "Cloudflare has unveiled Cloudflare Everywhere, an offering that will let select enterprises and sovereign entities run its serverless platform in their own data centers, extending its services beyond its global network for the first time. “Companies will be able to run the…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "fd8095059bd0",
+   "title": "A security platform doesn’t have to come from one vendor",
+   "url": "https://www.networkworld.com/article/4261146/a-security-platform-doesnt-have-to-come-from-one-vendor.html",
+   "source": "networkworld",
+   "sourceName": "Network World",
+   "kind": "industry",
+   "vendors": [
+    "Palo Alto Networks"
+   ],
+   "date": "2026-12-15T20:01:18.000Z",
+   "summary": "Earlier this month, I wrote that CrowdStrike’s $43.9 billion agreement to acquire Zscaler supports the concept of security platformization . I have long believed in security platforms, and the combination should create another credible alternative to Palo Alto Networks. Buying…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "6d0c9e4934a3",
+   "title": "Introducing AWS Cloud WAN Dry Run",
+   "url": "https://aws.amazon.com/blogs/networking-and-content-delivery/introducing-aws-cloud-wan-dry-run/",
+   "source": "aws-networking",
+   "sourceName": "AWS Networking & Content Delivery blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-15T19:00:44.000Z",
+   "summary": "With AWS Cloud WAN Dry Run, you can preview how a core network policy change affects routing before it goes live. This post explains how Dry Run works and walks through two scenarios: catching route leaks when you connect an AWS Transit Gateway network, and controlling where…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "32bce600cc28",
+   "title": "Introducing source-based NAT rules: Deterministic egress on one managed gateway",
+   "url": "https://cloud.google.com/blog/products/networking/introducing-source-based-nat-rules/",
+   "source": "google-cloud-networking",
+   "sourceName": "Google Cloud blog: Networking",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-15T17:00:00.000Z",
+   "summary": "Inside a Virtual Private Cloud (VPC), enterprise architectures have grown increasingly modular, isolating microservices, multi-tenant platforms, and GPU/TPU workloads behind strict governance boundaries. Yet at the egress boundary, that internal context disappears. Cloud NAT can…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "08073dbdb1b4",
+   "title": "HW095: Parallel Reality Architecture: Wi-Fi Design Beyond LCMI",
+   "url": "https://packetpushers.net/podcasts/heavy-wireless/hw095-parallel-reality-architecture-wi-fi-design-beyond-lcmi/",
+   "source": "packetpushers",
+   "sourceName": "Packet Pushers",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-15T15:38:58.000Z",
+   "summary": "For about 20 years, many Wi-Fi designs have centered on the Least Capable, Most Important (LCMI) client device. Troy Martin joins Keith Parsons to explain why he thinks today’s networks need more than one design target, and to introduce Parallel Reality Architecture (PRA), his…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "c440f696e4d5",
+   "title": "How to Use Claude Code as a Network Engineer",
+   "url": "https://blog.ipspace.net/2026/12/worth-reading-using-claude-code-network-engineer",
+   "source": "ipspace",
+   "sourceName": "ipSpace.net blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-15T06:47:00.000Z",
+   "summary": "Garrett Masters published a great article describing how he uses Claude Code in his networking labs . I’m pretty sure you can find tons of similar articles 1 , but I liked this one 2 because it’s not a hyperventilated pile of hype. The blog post includes the guardrails Garrett…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "f8df10fcfcd1",
+   "title": "RootViz source code and daily datasets now available",
+   "url": "https://blog.apnic.net/2026/12/15/rootviz-source-code-and-daily-datasets-now-available/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-15T03:31:31.000Z",
+   "summary": "Guest Post: SIDN Labs has released the RootViz source code and daily datasets, giving researchers and network operators new ways to analyse DNS root server reachability and latency. The release also includes API access to aggregated measurement results.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "1c470825d512",
+   "title": "Cisco and Cloudflare’s exit from Belgium exposes the fragility of DNS dependencies",
+   "url": "https://www.networkworld.com/article/4260724/cisco-and-cloudflares-exit-from-belgium-exposes-the-fragility-of-dns-dependencies.html",
+   "source": "networkworld",
+   "sourceName": "Network World",
+   "kind": "industry",
+   "vendors": [
+    "Cisco",
+    "Cloudflare"
+   ],
+   "date": "2026-12-15T02:17:17.000Z",
+   "summary": "Following Cloudflare’s lead, Cisco will soon stop offering DNS services in Belgium. As of December 16, Cisco’s OpenDNS service will no longer be available in the country, after a Belgian court ordered the company to block access to copyright infringing websites. Reacting to that…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "135baa98ecaf",
+   "title": "CVE-2026-123903: Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+   "source": "cisa-kev",
+   "sourceName": "CISA Known Exploited Vulnerabilities",
+   "kind": "exploited",
+   "vendors": [
+    "VMware by Broadcom"
+   ],
+   "date": "2026-12-15T00:00:00.000Z",
+   "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "b6a048f53783",
+   "title": "Introducing Amazon VPC SSE connect for AWS Transit Gateway and AWS Cloud WAN",
+   "url": "https://aws.amazon.com/blogs/networking-and-content-delivery/introducing-amazon-vpc-sse-connect-for-aws-transit-gateway-and-aws-cloud-wan/",
+   "source": "aws-networking",
+   "sourceName": "AWS Networking & Content Delivery blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-14T20:22:43.000Z",
+   "summary": "Amazon VPC SSE connect integrates your preferred Security Service Edge (SSE) provider with your AWS network through a single attachment on AWS Transit Gateway or AWS Cloud WAN. Authorized remote users, branches, and VPC workloads reach applications through your SSE provider, so…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "4eb8107b2181",
+   "title": "NB604: Cryptographers Want Claude Back; HashiCorp Halts Terraform",
+   "url": "https://packetpushers.net/podcasts/network-break/nb604-cryptographers-want-claude-back-hashicorp-halts-terraform/",
+   "source": "packetpushers",
+   "sourceName": "Packet Pushers",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-14T19:25:40.000Z",
+   "summary": "Take a Network Break! Our Red Alert covers two critical vulnerabilities in Dell’s ObjectScale storage system. In the news, cryptography researchers protest Anthropic’s restriction of Claude for probing cryptographic systems, Verizon spends billions for fiber and spectrum, and…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "84cbc312d5a7",
+   "title": "GKE granular NAT: Predictable egress IPs for every namespace, with no proxy fleets",
+   "url": "https://cloud.google.com/blog/products/networking/gke-granular-nat/",
+   "source": "google-cloud-networking",
+   "sourceName": "Google Cloud blog: Networking",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-14T17:00:00.000Z",
+   "summary": "When applications running in Google Kubernetes Engine (GKE) connect to external partner APIs, payment processors, or regulated on-premises databases, the receiving firewall almost always requires a predictable source IP address on its allowlist. Currently, Cloud NAT handles…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "9184fd8dc927",
+   "title": "Internet Operator: Network Planning as Strategy Game",
+   "url": "https://labs.ripe.net/author/alptekin-sunnetci/internet-operator-network-planning-as-strategy-game/",
+   "source": "ripe-labs",
+   "sourceName": "RIPE Labs",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-14T14:42:33.000Z",
+   "summary": "Ever wondered what it's like to run your own ISP? As a network planner, I realised that many of the decisions I make at work would make for a pretty good strategy game. So I built one for fellow network operators and Internet enthusiasts alike.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "f8fa86859db5",
+   "title": "Programmable Flow Protection is now generally available",
+   "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+   "source": "cloudflare-blog",
+   "sourceName": "Cloudflare Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-14T14:00:00.000Z",
+   "summary": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "464113f4fc66",
+   "title": "Ruteo seguro para México: conversación con los Embajadores de MANRS",
+   "url": "https://manrs.org/2026/12/ruteo-seguro-para-mexico/",
+   "source": "manrs",
+   "sourceName": "MANRS",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-14T12:00:00.000Z",
+   "summary": "[This post is also available in English.] El enrutamiento seguro es cada vez más urgente, a medida que México se consolida como un centro regional de centros de datos, plataformas en la nube e interconexión. En esta entrevista, Emmanuel Serrano Piña, uno de los primeros…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "b93f26304711",
+   "title": "Secure Routing for Mexico: A Conversation with the MANRS Ambassadors",
+   "url": "https://manrs.org/2026/12/secure-routing-for-mexico/",
+   "source": "manrs",
+   "sourceName": "MANRS",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-14T12:00:00.000Z",
+   "summary": "[Esta publicación también está disponible en español.] The secure routing needs of Mexico are growing as the country becomes a regional hub for data centers, cloud platforms, and interconnection. In this interview, Emmanuel Serrano Piña, the first MANRS Ambassador in Mexico, and…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "372bb5023abf",
+   "title": "Azure outage hits MongoDB, Snowflake, and others as cloud redundancy falls short",
+   "url": "https://www.networkworld.com/article/4260337/azure-outage-hits-mongodb-snowflake-and-others-as-cloud-redundancy-falls-short.html",
+   "source": "networkworld",
+   "sourceName": "Network World",
+   "kind": "outage",
+   "vendors": [],
+   "date": "2026-12-14T11:23:10.000Z",
+   "summary": "Microsoft’s latest Azure outage has exposed a critical weakness in cloud redundancy, as a software failure spanning multiple regions disrupted India’s largest airline and major data platforms, raising questions about whether enterprises can rely on geographic separation to…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "f316d3077ece",
+   "title": "On Redistributing External OSPF Routes",
+   "url": "https://blog.ipspace.net/2026/12/ospf-redistribute-external",
+   "source": "ipspace",
+   "sourceName": "ipSpace.net blog",
+   "kind": "industry",
+   "vendors": [
+    "Cisco"
+   ],
+   "date": "2026-12-14T07:09:00.000Z",
+   "summary": "There must be dozens of CCIE prep documents out there explaining the nitty-gritty details of two-way route redistribution. The easiest way to get it done right with OSPF is to redistribute only internal OSPF routes into another routing protocol, as the routes originally coming…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "45ed3ff191e9",
+   "title": "SSHole password authentication bypass (CVE-2026-123158)",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-297",
+   "source": "fortinet-psirt",
+   "sourceName": "Fortinet PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Fortinet"
+   ],
+   "date": "2026-12-14T07:00:00.000Z",
+   "summary": "CVSSv3 Score: 8.1 CVE-2026-123158sshd in OpenSSH before 10.6p2 on Linux, when musl libc is used without PAM, lacks a workaround for a password authentication bypass (related to misinterpretation of whether a string is intended to be a password hash). For some configurations of…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "770ff4cd3f68",
+   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+   "source": "paloalto-psirt",
+   "sourceName": "Palo Alto Networks security advisories",
+   "kind": "security",
+   "vendors": [
+    "Palo Alto Networks"
+   ],
+   "date": "2026-12-14T04:45:00.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "fa94d3f75ba7",
+   "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
+   "source": "paloalto-psirt",
+   "sourceName": "Palo Alto Networks security advisories",
+   "kind": "security",
+   "vendors": [
+    "Palo Alto Networks"
+   ],
+   "date": "2026-12-14T04:45:00.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "898b35081b30",
+   "title": "Big, dumb networking",
+   "url": "https://blog.apnic.net/2026/12/14/big-dumb-networking/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-14T04:27:24.000Z",
+   "summary": "AI training networks are pushing the limits of speed and reliability by moving complexity out of network switches and into connected devices. Building big, dumb networks may work for AI training but does it suit other applications?",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "e616ce214ac9",
+   "title": "HN854: How HPE Networking Is Extending Agentic AI Across Its Portfolio (Sponsored)",
+   "url": "https://packetpushers.net/podcasts/heavy-networking/hn854-how-hpe-networking-is-extending-agentic-ai-across-its-portfolio-sponsored/",
+   "source": "packetpushers",
+   "sourceName": "Packet Pushers",
+   "kind": "industry",
+   "vendors": [
+    "HPE Aruba"
+   ],
+   "date": "2026-12-11T18:33:16.000Z",
+   "summary": "In this sponsored episode, Sunalini Sankhavaram, VP of Product Management for Agentic AIOps at HPE, joins Ethan and Drew to explore how self-driving networks and AI autonomy operate across wireless, wired, and WAN infrastructures. Sunalini discusses the transition from…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "786cc413259c",
+   "title": "Practical steps to harden your cloud against machine-speed account takeover",
+   "url": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/",
+   "source": "google-cloud-networking",
+   "sourceName": "Google Cloud blog: Networking",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-11T18:20:00.000Z",
+   "summary": "Autonomous systems are changing threat economics and reshaping cloud defense. Nowhere is that shift clearer today than in the account takeover (ATO) events happening to enterprises across their cloud and SaaS environments. Adversaries are increasingly targeting enterprise…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "f62e486889e4",
+   "title": "TNO081: Realities of Modern Data Center Development",
+   "url": "https://packetpushers.net/podcasts/total-network-operations/tno081-realities-of-modern-data-center-development/",
+   "source": "packetpushers",
+   "sourceName": "Packet Pushers",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-11T17:26:08.000Z",
+   "summary": "Scott Robohn and guest Dan Golding explore the complex realities of modern data center development. They cover critical infrastructure challenges, including the massive demand for reliable power and non-single point of failure fiber routes. They also examine the role of small…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "a44a5e19d799",
+   "title": "Worth Reading 121126",
+   "url": "https://rule11.tech/worth-reading-121126/",
+   "source": "rule11",
+   "sourceName": "rule 11 reader (Russ White)",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-11T14:54:25.000Z",
+   "summary": "ROV turned your validator into a forwarding policy source. The registries have strengthened their side of the RPKI, but the chain from repository to router runs on your infrastructure. When that chain breaks, it often breaks silently. What looks like an organic exchange of AI…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "a33fd9696dc0",
+   "title": "Recap: Partial or Full Internet Routing Table",
+   "url": "https://blog.ipspace.net/2026/12/recap-partial-full-internet-routing",
+   "source": "ipspace",
+   "sourceName": "ipSpace.net blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-11T07:13:00.000Z",
+   "summary": "The Default Routes or Full BGP Table for Internet Access? blog post resulted in several highly relevant comments on LinkedIn and my blog , so I decided to summarize them (with links to original comments): As is often the case, the optimal answer depends on your hardware. If you…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "5bc46c2016e4",
+   "title": "Almost 30 years since Tonga’s first ping",
+   "url": "https://blog.apnic.net/2026/12/11/almost-30-years-since-tongas-first-ping/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-11T03:15:13.000Z",
+   "summary": "In January 1997, Tonga sent its first successful ping over a newly commissioned 64kbps VSAT link. Eric Gullicshen recalls the deployment and the networking landscape that surrounded this milestone in Tonga’s Internet history.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "4285d8b00dfd",
+   "title": "Cisco IOS and IOS XE Software SNMPv3 Configuration Restriction Vulnerability",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snmpv3-qKEYvzsy",
+   "source": "cisco-psirt",
+   "sourceName": "Cisco PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Cisco"
+   ],
+   "date": "2026-12-10T22:30:25.000Z",
+   "summary": "A vulnerability in the implementation of the Simple Network Management Protocol Version 3 (SNMPv3) feature of Cisco IOS Software and Cisco IOS XE Software could allow an authenticated, remote attacker to poll an affected device using SNMP, even if the device is configured to…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "d6f3692f98dc",
+   "title": "Out-of-bound write",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-281",
+   "source": "fortinet-psirt",
+   "sourceName": "Fortinet PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Fortinet"
+   ],
+   "date": "2026-12-10T07:00:00.000Z",
+   "summary": "CVSSv3 Score: 7.7 An Out-of-bounds Write vulnerability [CWE-787] in FortiMail, FortiVoice, FortiRecorder and FortiNDR may allow an unauthenticated attacker to execute arbitrary code or command via crafted HTTP requests. Revised on 2026-12-10 00:00:00",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "86e0c9e935d8",
+   "title": "Worth Reading: Spanning Tree Deep Dives",
+   "url": "https://blog.ipspace.net/2026/12/worth-reading-stp-deep-dive",
+   "source": "ipspace",
+   "sourceName": "ipSpace.net blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-10T06:58:00.000Z",
+   "summary": "Tony Mattke wrote a wonderful (and super-long 🤷🏻‍♂️) blog post describing the intricacies of the Spanning Tree Protocol (STP) , followed by another deep dive into MSTP and PVST+ . I always tried to stay as far away from bridging and STP as possible, but for the few times I had…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "457c9a5f7b71",
+   "title": "[Podcast] Rolling the root key: What happened",
+   "url": "https://blog.apnic.net/2026/12/10/podcast-rolling-the-root-key-what-happened/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-10T05:36:24.000Z",
+   "summary": "Geoff Huston discusses what actually happened in the October KSK roll, as seen by the APNIC Labs measurement system.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "d74d9cea15ba",
+   "title": "CVE-2026-147577: Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+   "source": "cisa-kev",
+   "sourceName": "CISA Known Exploited Vulnerabilities",
+   "kind": "exploited",
+   "vendors": [
+    "Fortinet"
+   ],
+   "date": "2026-12-10T00:00:00.000Z",
+   "summary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "d24d50b1cd53",
+   "title": "CVE-2026-0342: Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+   "source": "cisa-kev",
+   "sourceName": "CISA Known Exploited Vulnerabilities",
+   "kind": "exploited",
+   "vendors": [
+    "Palo Alto Networks"
+   ],
+   "date": "2026-12-10T00:00:00.000Z",
+   "summary": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "f6214121aee5",
+   "title": "Understanding Quantum Risk and the Role of PQC in the WAN",
+   "url": "https://blogs.cisco.com/networking/understanding-quantum-risk-and-the-role-of-pqc-in-the-wan/",
+   "source": "cisco-blogs",
+   "sourceName": "Cisco Blogs: Networking",
+   "kind": "industry",
+   "vendors": [
+    "Cisco"
+   ],
+   "date": "2026-12-09T23:30:54.000Z",
+   "summary": "Secure your WAN against quantum threats via awareness, prioritization, and crypto-agility. Cisco provides the tools and hybrid cryptography needed to transition to PQC-safe algorithms without disrupting network availability.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "734743633312",
+   "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
+   "source": "paloalto-psirt",
+   "sourceName": "Palo Alto Networks security advisories",
+   "kind": "security",
+   "vendors": [
+    "Palo Alto Networks"
+   ],
+   "date": "2026-12-09T22:20:00.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "24e4dcc2de14",
+   "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
+   "source": "paloalto-psirt",
+   "sourceName": "Palo Alto Networks security advisories",
+   "kind": "security",
+   "vendors": [
+    "Palo Alto Networks"
+   ],
+   "date": "2026-12-09T22:20:00.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "1fef4b1b00e5",
+   "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0335",
+   "source": "paloalto-psirt",
+   "sourceName": "Palo Alto Networks security advisories",
+   "kind": "security",
+   "vendors": [
+    "Palo Alto Networks"
+   ],
+   "date": "2026-12-09T22:20:00.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "c0c9c279869b",
+   "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
+   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
+   "source": "paloalto-psirt",
+   "sourceName": "Palo Alto Networks security advisories",
+   "kind": "security",
+   "vendors": [
+    "Palo Alto Networks"
+   ],
+   "date": "2026-12-09T22:20:00.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "94453dbc1dae",
+   "title": "CVE-2026-0341 Idira Secrets Manager: Improper Check for Unusual or Exceptional Conditions Vulnerability (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0341",
+   "source": "paloalto-psirt",
+   "sourceName": "Palo Alto Networks security advisories",
+   "kind": "security",
+   "vendors": [
+    "Palo Alto Networks"
+   ],
+   "date": "2026-12-09T22:20:00.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "c2d749be6b7b",
+   "title": "CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0336",
+   "source": "paloalto-psirt",
+   "sourceName": "Palo Alto Networks security advisories",
+   "kind": "security",
+   "vendors": [
+    "Palo Alto Networks"
+   ],
+   "date": "2026-12-09T22:20:00.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "7b8205a70b83",
+   "title": "Introducing AI Smart Search: From incident report to footage, faster",
+   "url": "https://blogs.cisco.com/networking/introducing-ai-smart-search-from-incident-report-to-footage-faster/",
+   "source": "cisco-blogs",
+   "sourceName": "Cisco Blogs: Networking",
+   "kind": "outage",
+   "vendors": [
+    "Cisco"
+   ],
+   "date": "2026-12-09T19:40:12.000Z",
+   "summary": "With new AI Smart Search capabilities for Cisco Smart Cameras, help security teams locate footage faster by using simple, plain-English descriptions based on initial reports and bypassing manual filter configurations.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "8882cce48156",
+   "title": "Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u",
+   "source": "cisco-psirt",
+   "sourceName": "Cisco PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Cisco"
+   ],
+   "date": "2026-12-09T18:24:24.000Z",
+   "summary": "On October 21, 2026, Node.js announced the availability of fixes for multiple vulnerabilities across the following supported release lines: 22.x, 24.x, and 26.x. These vulnerabilities impact critical operations such as the Brotli decoder, DNS resolution, and TLS certificate…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "e54f434c4ce7",
+   "title": "NAN141: Open Data Center Network Automation Framework",
+   "url": "https://packetpushers.net/podcasts/network-automation-nerds/nan141-open-data-center-network-automation-framework/",
+   "source": "packetpushers",
+   "sourceName": "Packet Pushers",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-09T17:15:24.000Z",
+   "summary": "Mark Prosser joins Eric Chou to share his transition from traditional network operations to automation and the principles behind the “Digital Plumber” mindset. They discuss open network automation frameworks, how modern data center architectures are changing to support HPC and…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "8de6e07cf14b",
+   "title": "NGINX release-1.30.9",
+   "url": "https://github.com/nginx/nginx/releases/tag/release-1.30.9",
+   "source": "nginx",
+   "sourceName": "NGINX releases",
+   "kind": "release",
+   "vendors": [
+    "NGINX"
+   ],
+   "date": "2026-12-09T16:17:17.000Z",
+   "summary": "nginx-1.30.9 stable version has been released, with vulnerability fixes for use-after-free when discarding request body ( CVE-2026-137663 ), segmentation fault in TLS 1.3 keepalive connections ( CVE-2026-141128 ), buffer overflow when using underscores_in_headers (…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "d932e0761882",
+   "title": "NGINX release-1.31.11",
+   "url": "https://github.com/nginx/nginx/releases/tag/release-1.31.11",
+   "source": "nginx",
+   "sourceName": "NGINX releases",
+   "kind": "release",
+   "vendors": [
+    "NGINX"
+   ],
+   "date": "2026-12-09T16:13:43.000Z",
+   "summary": "nginx-1.31.11 mainline version has been released, with vulnerability fixes for use-after-free when discarding request body ( CVE-2026-137663 ), segmentation fault in TLS 1.3 keepalive connections ( CVE-2026-141128 ), buffer overflow when using underscores_in_headers (…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "0fd77dbf1b86",
+   "title": "Cisco Secure Email Gateway Code Injection Vulnerability",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+   "source": "cisco-psirt",
+   "sourceName": "Cisco PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Cisco"
+   ],
+   "date": "2026-12-09T16:00:00.000Z",
+   "summary": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "d791ee6ed0ed",
+   "title": "Engineering for Continuity in RPKI Certification",
+   "url": "https://labs.ripe.net/author/job/engineering-for-continuity-in-rpki-certification/",
+   "source": "ripe-labs",
+   "sourceName": "RIPE Labs",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-09T14:00:37.000Z",
+   "summary": "On 18 November 2026 the RIPE NCC published a renewed RPKI Trust Anchor certificate before the start of its usability period. Some validators fell back to a previously fetched, still-valid certificate. Others rejected the entire RIPE NCC RPKI hierarchy. We describe what happened…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "6144358d3692",
+   "title": "RouterOS 7.25.3 [stable]",
+   "url": "https://mikrotik.com/download?v=7.25.3",
+   "source": "mikrotik-routeros",
+   "sourceName": "MikroTik RouterOS",
+   "kind": "release",
+   "vendors": [
+    "MikroTik"
+   ],
+   "date": "2026-12-09T11:04:08.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "e10c06205a5c",
+   "title": "CVE-2026-0338 Idira PAM Self-Hosted - PVWA: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-0338",
+   "source": "paloalto-psirt",
+   "sourceName": "Palo Alto Networks security advisories",
+   "kind": "security",
+   "vendors": [
+    "Palo Alto Networks"
+   ],
+   "date": "2026-12-09T10:20:00.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "6ab77489b873",
+   "title": "Path confusion vulnerability in GUI",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-280",
+   "source": "fortinet-psirt",
+   "sourceName": "Fortinet PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Fortinet"
+   ],
+   "date": "2026-12-09T07:00:00.000Z",
+   "summary": "CVSSv3 Score: 9.8 An Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') [CWE-22] in the GUI may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.This vulnerability is currently under…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "cfdb18960db6",
+   "title": "Concurrent execution using shared resource with improper synchronization in httpd",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-292",
+   "source": "fortinet-psirt",
+   "sourceName": "Fortinet PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Fortinet"
+   ],
+   "date": "2026-12-09T07:00:00.000Z",
+   "summary": "CVSSv3 Score: 7.5 A Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') vulnerability [CWE-362] in FortiAnalyzer, FortiAnalyzer Cloud, FortiManager, FortiManager Cloud may allow an unauthenticated remote attacker to corrupt Apache worker…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "60718beab278",
+   "title": "Incorrect comparison in clusterd",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-293",
+   "source": "fortinet-psirt",
+   "sourceName": "Fortinet PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Fortinet"
+   ],
+   "date": "2026-12-09T07:00:00.000Z",
+   "summary": "CVSSv3 Score: 8.2 An Incorrect Comparison vulnerability [CWE-697] in FortiManager, FortiAnalyzer, FortiManager Cloud, FortiAnalyzer Cloud may allow an unauthenticated remote attacker to perform a denial of service attack via http requests.Note that FortiManager and FortiManager…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "52d2cb6a1e86",
+   "title": "Missing release of memory after effective lifetime in iked",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-291",
+   "source": "fortinet-psirt",
+   "sourceName": "Fortinet PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Fortinet"
+   ],
+   "date": "2026-12-09T07:00:00.000Z",
+   "summary": "CVSSv3 Score: 7.5 A Missing Release of Memory after Effective Lifetime[CWE-401] vulnerability in FortiOS may allow an unauthenticated attacker to cause a denial-of-service (DoS) via tcp requests, if IKE-over-TLS is enabled (disabled by default) Revised on 2026-12-10 00:00:00",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "1969382d5681",
+   "title": "Authentication bypass in administrative interface",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290",
+   "source": "fortinet-psirt",
+   "sourceName": "Fortinet PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Fortinet"
+   ],
+   "date": "2026-12-09T07:00:00.000Z",
+   "summary": "CVSSv3 Score: 9.6 An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.This vulnerability was found being exploited in the wild on…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "8055bce9897d",
+   "title": "Denial of service in the SSLVPN",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-288",
+   "source": "fortinet-psirt",
+   "sourceName": "Fortinet PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Fortinet"
+   ],
+   "date": "2026-12-09T07:00:00.000Z",
+   "summary": "CVSSv3 Score: 5.9 An excessive iteration vulnerability [CWE-834] in the FortiOS SSL VPN FTP proxy response parsing may allow a remote unauthenticated attacker to cause a Denial of Service via a malicious FTP response. This requires the victim to visit a malicious attacker owned…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "5266e8024f8d",
+   "title": "Improper authentication in OFTP",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-294",
+   "source": "fortinet-psirt",
+   "sourceName": "Fortinet PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Fortinet"
+   ],
+   "date": "2026-12-09T07:00:00.000Z",
+   "summary": "CVSSv3 Score: 8.3 An improper authentication vulnerability [CWE-287] in FortiManager, FortiAnalyzer may allow an unauthenticated attacker to authenticate to the oftp port via crafted oftp requests. Revised on 2026-12-09 00:00:00",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "6015e112c490",
+   "title": "Improper input validation in Windows Agent Templates",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-286",
+   "source": "fortinet-psirt",
+   "sourceName": "Fortinet PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Fortinet"
+   ],
+   "date": "2026-12-09T07:00:00.000Z",
+   "summary": "CVSSv3 Score: 2.2 An improper input validation vulnerability [CWE-20] in FortiSIEM Windows Agent templates may allow an authenticated attacker to submit invalid parameters via proxied requests. Revised on 2026-12-09 00:00:00",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "eeb118b4b495",
+   "title": "Improper limitation of a pathname to a restricted directory in clusterd",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-295",
+   "source": "fortinet-psirt",
+   "sourceName": "Fortinet PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Fortinet"
+   ],
+   "date": "2026-12-09T07:00:00.000Z",
+   "summary": "CVSSv3 Score: 9.8 An Improper Limitation of a Pathname to a Restricted Directory [CWE-22] in FortiManager, FortiAnalyzer, FortiManager Cloud and FortiAnalyzer Cloud may allow an unauthenticated attacker to execute arbitrary code or commands via specially crafted packets. Revised…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "57a52b16008e",
+   "title": "Multiple Improper Access Control vulnerabilities inside API endpoints",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-283",
+   "source": "fortinet-psirt",
+   "sourceName": "Fortinet PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Fortinet"
+   ],
+   "date": "2026-12-09T07:00:00.000Z",
+   "summary": "CVSSv3 Score: 7.5 Improper Access Control vulnerabilities [CWE-284] in FortiSIEM may allow an attacker to disclose confidential information via crafted requests. Revised on 2026-12-09 00:00:00",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "0f8506433244",
+   "title": "OS command injection in SNMP Trap",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-284",
+   "source": "fortinet-psirt",
+   "sourceName": "Fortinet PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Fortinet"
+   ],
+   "date": "2026-12-09T07:00:00.000Z",
+   "summary": "CVSSv3 Score: 8.2 An Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability [CWE-78] in FortiSIEM may allow an authenticated attacker to execute unauthorized code on the underlying system via crafted HTTP requests. Revised on…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "3cdbd21f9587",
+   "title": "Out of Bound Write in capwap",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-289",
+   "source": "fortinet-psirt",
+   "sourceName": "Fortinet PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Fortinet"
+   ],
+   "date": "2026-12-09T07:00:00.000Z",
+   "summary": "CVSSv3 Score: 5.0 Multiple Out-of-Bound Write vulnerabilities [CWE-787] in FortiOS may allow an unauthenticated attacker to crash the CAPWAP daemon via crafted UDP packets. Revised on 2026-12-09 00:00:00",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "ce4838f968fa",
+   "title": "Session Hijacking via Global Scope Override in SSLVPN Portal JavaScript",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-287",
+   "source": "fortinet-psirt",
+   "sourceName": "Fortinet PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Fortinet"
+   ],
+   "date": "2026-12-09T07:00:00.000Z",
+   "summary": "CVSSv3 Score: 4.9 Improperly Implemented Security Check for Standard vulnerability [CWE-358] in FortiOS Web-Mode SSLVPN may allow a remote unauthenticated attacker to hijack a user session via a Global Scope Override in the SSL VPN Portal JavaScript. This requires the victim to…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "fcb411ddecd6",
+   "title": "Stored XSS in administrative interface",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-285",
+   "source": "fortinet-psirt",
+   "sourceName": "Fortinet PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Fortinet"
+   ],
+   "date": "2026-12-09T07:00:00.000Z",
+   "summary": "CVSSv3 Score: 4.2 An improper neutralization of script-related HTML tags in a web page vulnerability [CWE-80] in FortiSIEM may allow a privileged attacker to perform an XSS attack via crafted HTTP or HTTPS requests. Revised on 2026-12-09 00:00:00",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "5125513acaef",
+   "title": "Unauthenticated resource exhaustion in GUI",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-282",
+   "source": "fortinet-psirt",
+   "sourceName": "Fortinet PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Fortinet"
+   ],
+   "date": "2026-12-09T07:00:00.000Z",
+   "summary": "CVSSv3 Score: 7.3 An Excessive Platform Resource Consumption within a Loop vulnerability [CWE-1050] in FortiMail, FortiVoice, FortiRecorder and FortiNDR may allow an unauthenticated attacker to perform a DoS attack via crafted HTTP requests. Revised on 2026-12-09 00:00:00",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "bf9def9fade1",
+   "title": "Weak password recovery mechanism for forgotten password",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-296",
+   "source": "fortinet-psirt",
+   "sourceName": "Fortinet PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Fortinet"
+   ],
+   "date": "2026-12-09T07:00:00.000Z",
+   "summary": "CVSSv3 Score: 9.1 A Weak Password Recovery Mechanism for Forgotten Password [CWE-640] vulnerability may allow an unauthenticated attacker to gain unauthorized access to user accounts. Revised on 2026-12-09 00:00:00",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "2e85ade44de3",
+   "title": "Why Is EVPN-over-EBGP Slow to Converge on Cisco IOS/XE?",
+   "url": "https://blog.ipspace.net/2026/12/cisco-ios-xe-evpn-ebgp",
+   "source": "ipspace",
+   "sourceName": "ipSpace.net blog",
+   "kind": "industry",
+   "vendors": [
+    "Cisco"
+   ],
+   "date": "2026-12-09T06:49:00.000Z",
+   "summary": "TL&DR: If you use a feature in a way it wasn’t designed to be used, you get the results you deserve. Cleaning up netlab error processing involved modifying the EVPN code, and while everything else worked, the EVPN-over-EBGP integration test failed on the Catalyst 8000v VM (but…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "33760d494624",
+   "title": "What South Korea’s PQC pilots could teach Asia Pacific operators about QUIC",
+   "url": "https://blog.apnic.net/2026/12/09/what-south-koreas-pqc-pilots-could-teach-asia-pacific-operators-about-quic/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-09T03:34:01.000Z",
+   "summary": "Guest Post: South Korea is testing post-quantum cryptography on live infrastructure, offering valuable lessons for network operators across the Asia Pacific region. For QUIC deployments, larger post-quantum handshakes could expose problems with load balancers, firewalls, and…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "871b42cefa77",
+   "title": "CVE-2026-145717: F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+   "source": "cisa-kev",
+   "sourceName": "CISA Known Exploited Vulnerabilities",
+   "kind": "exploited",
+   "vendors": [
+    "F5"
+   ],
+   "date": "2026-12-09T00:00:00.000Z",
+   "summary": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "d79d9076e64a",
+   "title": "CVE-2026-144435: F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+   "source": "cisa-kev",
+   "sourceName": "CISA Known Exploited Vulnerabilities",
+   "kind": "exploited",
+   "vendors": [
+    "F5"
+   ],
+   "date": "2026-12-09T00:00:00.000Z",
+   "summary": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "1069bca95b93",
+   "title": "CVE-2026-131530: Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+   "source": "cisa-kev",
+   "sourceName": "CISA Known Exploited Vulnerabilities",
+   "kind": "exploited",
+   "vendors": [
+    "Cisco"
+   ],
+   "date": "2026-12-09T00:00:00.000Z",
+   "summary": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "8ff1fc8e03cf",
+   "title": "RFC 10096: A YANG Data Model for the Virtual Router Redundancy Protocol (VRRP)",
+   "url": "https://www.rfc-editor.org/info/rfc10096/",
+   "source": "rfc-editor",
+   "sourceName": "RFC Editor: new RFCs",
+   "kind": "standards",
+   "vendors": [],
+   "date": "2026-12-09T00:00:00.000Z",
+   "summary": "This document specifies a YANG data model for the Virtual Router Redundancy Protocol (VRRP). Both versions 2 and 3 of VRRP are covered. The VRRP terminology has been updated to conform to inclusive language guidelines for IETF technologies. This document obsoletes RFC 8347.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "14c1bbbeaa8b",
+   "title": "Drive NetOps efficiency with the Cisco Agentic Workflows ecosystem",
+   "url": "https://blogs.cisco.com/networking/drive-netops-efficiency-with-the-cisco-agentic-workflows-ecosystem/",
+   "source": "cisco-blogs",
+   "sourceName": "Cisco Blogs: Networking",
+   "kind": "industry",
+   "vendors": [
+    "Cisco"
+   ],
+   "date": "2026-12-08T23:29:03.000Z",
+   "summary": "Shift from manual network operations tasks to outcome-based automation with Cisco Agentic Workflows. Discover verified partner workflows in the Cisco App Marketplace to securely accelerate your infrastructure goals and simplify complex IT tasks.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "d8e439d0a5a4",
+   "title": "NetBox v4.7.7 - 2026-12-08",
+   "url": "https://github.com/netbox-community/netbox/releases/tag/v4.7.7",
+   "source": "netbox",
+   "sourceName": "NetBox releases",
+   "kind": "release",
+   "vendors": [],
+   "date": "2026-12-08T22:18:08.000Z",
+   "summary": "Warning Related objects referenced by attributes (e.g. {\"site\": {\"slug\": \"dc1\"}} in a REST API serializer, or a site.slug column in a CSV import form) are now resolved with the view permissions of the requesting user. Custom scripts, plugins, and other code (e.g. management…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "b6ce96142feb",
+   "title": "How Showpad simplified multi-account networking with Amazon VPC Lattice",
+   "url": "https://aws.amazon.com/blogs/networking-and-content-delivery/how-showpad-simplified-multi-account-networking-with-amazon-vpc-lattice/",
+   "source": "aws-networking",
+   "sourceName": "AWS Networking & Content Delivery blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-08T21:44:38.000Z",
+   "summary": "Showpad replaced a complex multi-account networking setup built on AWS Transit Gateway, Network Load Balancers, and VPC endpoints with Amazon VPC Lattice. Learn how they standardized service-to-service authentication on AWS SigV4, reduced infrastructure costs, and built isolated…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "cd7482d07944",
+   "title": "PP138: News Roundup – PQC Now, UK Says Don’t Pay Ransoms, Token Canaries, and More",
+   "url": "https://packetpushers.net/podcasts/packet-protector/pp138-news-roundup-pqc-now-uk-says-dont-pay-ransoms-token-canaries-and-more/",
+   "source": "packetpushers",
+   "sourceName": "Packet Pushers",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-08T19:17:13.000Z",
+   "summary": "Today is our final Packet Protector news roundup for 2026. We’ll talk about accelerating to post-quantum cryptography, a serious Linux firewall flaw, Crowdstrike buying Zscaler, new details on what caused the FAA groundstop, a new open-source project for emergency patching with…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "dfeb293fac99",
+   "title": "Cisco is a 2026 Gartner® Peer Insights™ Customers’ Choice for Enterprise Wired and Wireless LAN",
+   "url": "https://blogs.cisco.com/networking/cisco-named-2026-gartner-peer-insights-customers-choice-for-enterprise-wired-and-wireless-lan/",
+   "source": "cisco-blogs",
+   "sourceName": "Cisco Blogs: Networking",
+   "kind": "industry",
+   "vendors": [
+    "Cisco"
+   ],
+   "date": "2026-12-08T16:25:10.000Z",
+   "summary": "Honored to be a 2026 Gartner® Peer Insights™ Customers’ Choice and a Leader in the 2026 Gartner® Magic Quadrant™ for Enterprise Wired & Wireless LAN. These recognitions validate our focus on simple, secure, and scalable network operations.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "750d210bfab2",
+   "title": "Dangling DNS in DMARC: An Expired Reporting Endpoint for 80 Dutch Organisations",
+   "url": "https://labs.ripe.net/author/alex-shakhov/dangling-dns-in-dmarc-an-expired-reporting-endpoint-for-80-dutch-organisations/",
+   "source": "ripe-labs",
+   "sourceName": "RIPE Labs",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-08T11:11:02.000Z",
+   "summary": "While scanning Dutch domains, we found 80 DMARC records pointing to the same reporting address on an expired domain. We registered the domain and began receiving reports. Here’s what they revealed.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "c05263534f79",
+   "title": "OPNsense 26.7.11",
+   "url": "https://github.com/opnsense/core/releases/tag/26.7.11",
+   "source": "opnsense",
+   "sourceName": "OPNsense releases",
+   "kind": "release",
+   "vendors": [
+    "OPNsense"
+   ],
+   "date": "2026-12-08T09:12:06.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "36fade302acc",
+   "title": "The Unimaginable Inefficiency of Coding with Generative AI",
+   "url": "https://blog.ipspace.net/2026/12/worth-reading-inefficiency-generative-ai-coding",
+   "source": "ipspace",
+   "sourceName": "ipSpace.net blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-08T07:30:00.000Z",
+   "summary": "Gerben Wierda decided to test how well coding with AI works. He let AI create a pretty complex application (while controlling its architecture and design decisions), and documented the process in a long sequence of blog posts (links at the end of this one ). As he concluded the…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "4c23aaa24504",
+   "title": "Simplifying network operations with AWS Ops Agent for networking",
+   "url": "https://aws.amazon.com/blogs/networking-and-content-delivery/simplifying-network-operations-with-aws-ops-agent-for-networking/",
+   "source": "aws-networking",
+   "sourceName": "AWS Networking & Content Delivery blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-08T01:03:08.000Z",
+   "summary": "AWS Ops Agent for networking is now in preview. Add a Networking specialist to AWS Ops Agent to operate your network across the accounts and Regions you choose: understand how it is connected, keep it secure and resilient, and find the cause when something goes wrong. This post…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "882785026221",
+   "title": "Network Time at IETF 127",
+   "url": "https://blog.apnic.net/2026/12/08/network-time-at-ietf-127/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-07T23:56:14.000Z",
+   "summary": "Some Network Time Protocol (NTP) highlights from IETF 127, ranging from bootstrapping problems and the last call for NTPv5, to the 2036 rollover and time in deep space.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "357d6aae16d6",
+   "title": "Introducing public DNS fallback for Amazon Route 53 private hosted zones",
+   "url": "https://aws.amazon.com/blogs/networking-and-content-delivery/introducing-public-dns-fallback-for-amazon-route-53-private-hosted-zones/",
+   "source": "aws-networking",
+   "sourceName": "AWS Networking & Content Delivery blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-07T21:11:46.000Z",
+   "summary": "Amazon Route 53 private hosted zones now support public DNS fallback. Keep only your private records in the zone and let every other name in the domain resolve from public DNS instead of returning NXDOMAIN. This post explains how it works with VPC Resolver and Resolver DNS…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "59636a174c8b",
+   "title": "Tech Bytes: Inside Aria Networks’ Co-design Solutions for AI Training and Inference (Sponsored)",
+   "url": "https://packetpushers.net/podcasts/tech-bytes/tech-bytes-inside-aria-networks-co-design-solutions-for-ai-training-and-inference-sponsored/",
+   "source": "packetpushers",
+   "sourceName": "Packet Pushers",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-07T20:17:46.000Z",
+   "summary": "The Tech Bytes podcast welcomes sponsor Aria Networks, a startup building Ethernet switches purpose built for AI clusters and inferencing. We talk with DJ Spry, Head of Product at Aria Networks, about how Aria Networks differentiates from competitors through software and…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "60a2a47ef810",
+   "title": "NB603: Post-Quantum Preppers; GPUs Headed for Orbit",
+   "url": "https://packetpushers.net/podcasts/network-break/nb603-post-quantum-preppers-gpus-headed-for-orbit/",
+   "source": "packetpushers",
+   "sourceName": "Packet Pushers",
+   "kind": "industry",
+   "vendors": [
+    "HPE Juniper",
+    "HPE Aruba"
+   ],
+   "date": "2026-12-07T19:55:48.000Z",
+   "summary": "Take a Network Break! Our Red Alert goes to HPE for its HPE Networking Central on Premises (Networking COP) for a round dozen critical CVEs plus 9 more sub-critical. In the news, the NSA advises an immediate transition to post-quantum cryptography, Antonio Neri defends the HPE…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "3f5c4ec6b037",
+   "title": "Introducing Amazon EC2 at the edge: High-performance networking for packet-intensive workloads (Gated Preview)",
+   "url": "https://aws.amazon.com/blogs/networking-and-content-delivery/introducing-amazon-ec2-at-the-edge-high-performance-networking-for-packet-intensive-workloads-gated-preview/",
+   "source": "aws-networking",
+   "sourceName": "AWS Networking & Content Delivery blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-07T16:30:24.000Z",
+   "summary": "Amazon EC2 at the Edge is now in gated preview. Run EC2 instances in AWS edge locations, one hop from the internet's transit providers, and build packet-intensive workloads on purpose-built M8iden-edge instances with up to 100 million packets per second and 100 Gbps of…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "371b29bf25f1",
+   "title": "Introducing Registry Check: A Simpler Way to Keep Registry Information Accurate",
+   "url": "https://labs.ripe.net/author/smahena-amakran/introducing-registry-check-a-simpler-way-to-keep-registry-information-accurate/",
+   "source": "ripe-labs",
+   "sourceName": "RIPE Labs",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-07T13:49:10.000Z",
+   "summary": "Registry Check, now available in the LIR Portal, lets invited RIPE NCC members review and confirm their details in their own time. The goal: less time arranging checks, an easier process for members, and a RIPE Registry that stays accurate and up to date.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "db83b41fef17",
+   "title": "netlab 26.12: Improved Documentation, Better Error Messages",
+   "url": "https://blog.ipspace.net/2026/12/netlab-26-12",
+   "source": "ipspace",
+   "sourceName": "ipSpace.net blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-07T06:50:00.000Z",
+   "summary": "The 26.12 release is primarily a cleanup release: Most error messages include a link to the relevant documentation Platform support tables are generated from device features, guaranteeing consistency between implementation and documentation netlab reports more errors when you…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "3e6ec373b796",
+   "title": "What would it really mean if RSA and ECC were ‘broken’",
+   "url": "https://blog.apnic.net/2026/12/07/what-would-it-really-mean-if-rsa-and-ecc-were-broken/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-07T05:00:00.000Z",
+   "summary": "RSA underpins the security of the modern Internet and a lot of non-Internet technology systems. What happens if it breaks?",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "7714222ace17",
+   "title": "APNIC EC appoints Bertrand Cherrier to NRO NC and Seluvaia Kauvaka to IANA RC",
+   "url": "https://blog.apnic.net/2026/12/07/apnic-ec-appoints-bertrand-cherrier-to-nro-nc-and-seluvaia-kauvaka-to-iana-rc/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-07T01:44:17.000Z",
+   "summary": "The APNIC Executive Council has appointed Bertrand Cherrier to the NRO NC for 2027 and Seluvaia Kauvaka to the IANA RC for 2027–2028. Both will represent the APNIC region in their respective roles.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "f26d5f7dbe01",
+   "title": "Worth Reading 120626",
+   "url": "https://rule11.tech/worth-reading-120626/",
+   "source": "rule11",
+   "sourceName": "rule 11 reader (Russ White)",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-06T20:24:41.000Z",
+   "summary": "On February 5, 2026, OpenAI introduced GPT-5.3-Codex and wrote in its release notes that early versions of the model were “instrumental in creating itself,” helping to debug training runs, manage deployment, and diagnose evaluation failures. AI companies won the argument about…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "c9ef42a9f95e",
+   "title": "Map the cryptography in your Cisco network: A PQC field guide",
+   "url": "https://blogs.cisco.com/networking/map-the-cryptography-in-your-cisco-network-a-pqc-field-guide/",
+   "source": "cisco-blogs",
+   "sourceName": "Cisco Blogs: Networking",
+   "kind": "industry",
+   "vendors": [
+    "Cisco"
+   ],
+   "date": "2026-12-05T00:59:43.000Z",
+   "summary": "To effectively assess quantum exposure, network teams need to identify how each connection establishes keys, authenticates devices, and protects software.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "5933c8facb5a",
+   "title": "Hit fast-forward on Wi Fi security for the quantum era",
+   "url": "https://blogs.cisco.com/networking/hit-fast-forward-on-wi-fi-security-for-the-quantum-era/",
+   "source": "cisco-blogs",
+   "sourceName": "Cisco Blogs: Networking",
+   "kind": "industry",
+   "vendors": [
+    "Cisco"
+   ],
+   "date": "2026-12-04T23:49:44.000Z",
+   "summary": "Accelerate the transition to post-quantum cryptography for wireless infrastructure to counter emerging quantum threats. See how integrated quantum-resilient secure boot, PQC over the air, and Auto MACsec help secure the entire wireless environment.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "e6a64a8800ec",
+   "title": "Hedge 326: Big Outages",
+   "url": "https://rule11.tech/hedge-326/",
+   "source": "rule11",
+   "sourceName": "rule 11 reader (Russ White)",
+   "kind": "outage",
+   "vendors": [],
+   "date": "2026-12-04T23:03:58.000Z",
+   "summary": "The IT world has been overwhelmed with big--HUGE--outages over the last few weeks. Join Tom and Russ as we look at a few of these big outages, and try to understand what might be going on.",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "989b0007f8ec",
+   "title": "Cisco Informational for Emergency Distrust of eMudhra Root and Intermediate Certificate Authorities",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-emudhra-info-ScS22A1r",
+   "source": "cisco-psirt",
+   "sourceName": "Cisco PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Cisco"
+   ],
+   "date": "2026-12-04T21:28:40.000Z",
+   "summary": "Between October 17 and October 20, 2026, a critical security compromise involving Certificate Authorities that are managed by eMudhra was uncovered. A security researcher demonstrated that the private keys for eight eMudhra intermediate certificates were fundamentally broken due…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "a6b1ad78c1d6",
+   "title": "ClamAV Vulnerabilities Affecting Cisco Products: November 2026",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-clamav-multi-e93M3vdA",
+   "source": "cisco-psirt",
+   "sourceName": "Cisco PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Cisco"
+   ],
+   "date": "2026-12-04T17:26:50.000Z",
+   "summary": "Multiple vulnerabilities in ClamAV could allow a remote attacker to bypass configured file and scan time limits and cause a denial of service (DoS) condition, interrupting scanning operations. For more information about these vulnerabilities, see the Details section of this…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "06698695bdbd",
+   "title": "Public: ExpertExpress Case Studies",
+   "url": "https://blog.ipspace.net/2026/12/public-case-studies",
+   "source": "ipspace",
+   "sourceName": "ipSpace.net blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-04T07:04:00.000Z",
+   "summary": "I ran online consulting sessions (ExpertExpress) years ago and compiled common scenarios into a (baker’s) dozen case studies . These case studies are now free to download with zero hassle; I hope you’ll find them useful. Explore the case studies Read more …",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "84d789c28254",
+   "title": "Moving to post-quantum cryptography: How enterprises can prepare now",
+   "url": "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/",
+   "source": "google-cloud-networking",
+   "sourceName": "Google Cloud blog: Networking",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-03T23:55:00.000Z",
+   "summary": "On December 2, the National Security Agency (NSA) issued new cybersecurity guidance urging organizations to speed up their transition to post-quantum cryptography (PQC). While there is no immediate crisis, recent progress in human and agentic cryptanalysis underscores that…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "fc43b0be7681",
+   "title": "Why SPF or DKIM can pass while DMARC fails",
+   "url": "https://blog.apnic.net/2026/12/04/why-spf-or-dkim-can-pass-while-dmarc-fails/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-03T23:41:22.000Z",
+   "summary": "Guest Post: SPF and DKIM can both pass while DMARC fails because authentication alone is not enough. Here's how to troubleshoot the failure.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "e104f942d73d",
+   "title": "N4N071: BGP Path Selection Algorithm Part 1",
+   "url": "https://packetpushers.net/podcasts/n-is-for-networking/n4n071-bgp-path-selection-algorithm-part-1/",
+   "source": "packetpushers",
+   "sourceName": "Packet Pushers",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-03T20:37:29.000Z",
+   "summary": "Previous episodes have covered how Open Shortest Path First (OSPF) computes the fastest path. Today the focus is on Border Gateway Protocol (BGP) path selection. Ethan and Holly break down how BGP decides which path is the best one including autonomous systems, iBGP and eBGP,…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "d1a961d86855",
+   "title": "IPB213: Navigating IETF 127 and IPv6 Standards",
+   "url": "https://packetpushers.net/podcasts/ipv6-buzz/ipb213-navigating-ietf-127-and-ipv6-standards/",
+   "source": "packetpushers",
+   "sourceName": "Packet Pushers",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-03T19:50:54.000Z",
+   "summary": "Ed, Nick, and Tom recap key updates and operational insights from IETF 127 as well as other essential IPv6 updates. They cover SLAAC notifications, DHCPv6 configurations for CLAT, app testing standards, and more. Packet Pushers by Meter Episode Links: Watch this episode on…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "780dbddb7287",
+   "title": "PP137: Taming Rogue AI Agents; Check Point on Enterprise AI & Why Red Teaming Matters (Sponsored)",
+   "url": "https://packetpushers.net/podcasts/packet-protector/pp137-taming-rogue-ai-agents-check-point-on-enterprise-ai-why-red-teaming-matters-sponsored/",
+   "source": "packetpushers",
+   "sourceName": "Packet Pushers",
+   "kind": "industry",
+   "vendors": [
+    "Check Point"
+   ],
+   "date": "2026-12-03T19:32:35.000Z",
+   "summary": "Traditional firewalls inspect deterministic ports, packets, and protocols, which leave them blind to AI traffic, where malicious intent hides inside natural language or obfuscated text disguised as standard HTTPS. In this episode, hosts Jennifer Jabusch and Drew Conry-Murray…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "6938b80f5158",
+   "title": "Cisco Finesse Server-Side Request Forgery Vulnerability",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-finesse-ssrf-mmSuyugS",
+   "source": "cisco-psirt",
+   "sourceName": "Cisco PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Cisco"
+   ],
+   "date": "2026-12-03T13:30:20.000Z",
+   "summary": "A vulnerability in the web-based management interface of Cisco Finesse could allow an unauthenticated, remote attacker to conduct server-side request forgery (SSRF) attacks through an affected device. This vulnerability is due to improper input validation for specific HTTP…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "4b53c59a5c13",
+   "title": "VyOS 1.5 Achieves Nutanix Ready Validation on AHV-SR-IOV High-Performance Networking",
+   "url": "https://blog.vyos.io/vyos-1.5-achieves-nutanix-ready-validation-ahv-sr-iov",
+   "source": "vyos-blog",
+   "sourceName": "VyOS blog",
+   "kind": "industry",
+   "vendors": [
+    "VyOS"
+   ],
+   "date": "2026-12-03T11:54:59.000Z",
+   "summary": "VyOS 1.5.1 LTS is now validated through the Nutanix Ready program on Nutanix AHV 11.2 and AOS 7.6.0.6, including Flow Virtual Networking and SR-IOV-backed high-performance interfaces.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "15ea3bbd8bc6",
+   "title": "What the RETN Order Exposes",
+   "url": "https://labs.ripe.net/author/remco-van-mook/what-the-retn-order-exposes/",
+   "source": "ripe-labs",
+   "sourceName": "RIPE Labs",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-03T09:38:12.000Z",
+   "summary": "On 27 November the US Department of Commerce filed an order that bars RETN (AS9002) from providing transit, peering, exchange access and BGP routing in the US or to US persons from 1 January 2027. I want to look at what follows from it and what it shows about how exposed the…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "6382471bb968",
+   "title": "Default Routes or Full BGP Table for Internet Access?",
+   "url": "https://blog.ipspace.net/2026/12/partial-or-full-internet-routing",
+   "source": "ipspace",
+   "sourceName": "ipSpace.net blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-03T07:32:00.000Z",
+   "summary": "TL&DR: Searching for information has never been easier; LLMs made the Internet search usable again. What they’ll find in search results and who’ll write the new content is a more interesting question, though 🤷🏻‍♂️ I got the following question from one of my readers (edited and…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "74cd86f83ec8",
+   "title": "APNIC and NNIX launch RPKI repository mirror and local training environment in China",
+   "url": "https://blog.apnic.net/2026/12/03/apnic-and-nnix-launch-rpki-repository-mirror-and-local-training-environment-in-china/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-03T01:46:40.000Z",
+   "summary": "APNIC and NNIX launched a new RPKI repository mirror and demonstrated a locally hosted APNIC Academy training environment in Hangzhou, China. The initiatives aim to improve access to RPKI data and practical technical training for network engineers to deploy IPv6 and RPKI.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "111bb933c34e",
+   "title": "RFC 10099: YANG Metadata Annotation for the Immutable Flag",
+   "url": "https://www.rfc-editor.org/info/rfc10099/",
+   "source": "rfc-editor",
+   "sourceName": "RFC Editor: new RFCs",
+   "kind": "standards",
+   "vendors": [],
+   "date": "2026-12-03T00:00:00.000Z",
+   "summary": "This document defines a mechanism to formally document an existing behavior, implemented by servers of YANG-driven network management protocols (e.g., the Network Configuration Protocol (NETCONF) and RESTCONF), on the immutability of some system-provided nodes, using a YANG…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "4a4432d496c6",
+   "title": "Wireshark ssv1.0.0",
+   "url": "https://github.com/wireshark/wireshark/releases/tag/ssv1.0.0",
+   "source": "wireshark",
+   "sourceName": "Wireshark releases",
+   "kind": "release",
+   "vendors": [],
+   "date": "2026-12-02T18:05:14.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "f5dbf796fa6c",
+   "title": "Wireshark v5.0.0",
+   "url": "https://github.com/wireshark/wireshark/releases/tag/v5.0.0",
+   "source": "wireshark",
+   "sourceName": "Wireshark releases",
+   "kind": "release",
+   "vendors": [],
+   "date": "2026-12-02T18:05:02.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "e2e4c1f1e634",
+   "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
+   "url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/",
+   "source": "meta-networking",
+   "sourceName": "Engineering at Meta: Networking",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-02T18:00:15.000Z",
+   "summary": "We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went further into the cipher than earlier published work, and they needed only a tiny…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "316a4b018475",
+   "title": "Built for enterprise reliability: Inside Google's self-healing global network for the AI era",
+   "url": "https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/",
+   "source": "google-cloud-networking",
+   "sourceName": "Google Cloud blog: Networking",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-02T17:00:00.000Z",
+   "summary": "At Google, we like to describe our network backbone as self-healing: In the event of an outage or performance degradation, there are several layers of the network stack that all contribute to righting the ship. But for enterprise architects migrating mission-critical workloads,…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "1f52d9d6e7cf",
+   "title": "Highlights from the Second MANRS Community Meeting of 2026",
+   "url": "https://manrs.org/2026/12/highlights-from-the-second-manrs-community-meeting-of-2026/",
+   "source": "manrs",
+   "sourceName": "MANRS",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-02T15:48:07.000Z",
+   "summary": "On 18 November, the MANRS community met for its second meeting of the year, held in two sessions to facilitate global participation. Di Ma (ZDNS) chaired the East Session, and Tony Tauber (Comcast), Chair of the MANRS Steering Committee, chaired the West Session. Both followed…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "bcaddb0014f6",
+   "title": "HAProxy v3.5.0",
+   "url": "https://github.com/haproxy/haproxy/releases/tag/v3.5.0",
+   "source": "haproxy",
+   "sourceName": "HAProxy releases",
+   "kind": "release",
+   "vendors": [
+    "HAProxy"
+   ],
+   "date": "2026-12-02T15:18:55.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "4e3b6d01feb2",
+   "title": "Building a High Availability Border Router with VyOS",
+   "url": "https://blog.vyos.io/building-a-high-availability-border-router-with-vyos",
+   "source": "vyos-blog",
+   "sourceName": "VyOS blog",
+   "kind": "industry",
+   "vendors": [
+    "VyOS"
+   ],
+   "date": "2026-12-02T12:44:59.000Z",
+   "summary": "The dual-router, dual-provider border is a well-established high availability architecture used by large enterprises, service providers, and ISPs to deliver resilient Internet and WAN connectivity. By eliminating single points of failure across routers, upstream providers, and…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "baf4240625a3",
+   "title": "Changing Responsibility for IoT and Device Security",
+   "url": "https://labs.ripe.net/author/kathleen_moriarty/changing-responsibility-for-iot-and-device-security/",
+   "source": "ripe-labs",
+   "sourceName": "RIPE Labs",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-02T12:36:55.000Z",
+   "summary": "A shop owner buying a new fridge shouldn’t need to be an expert in Internet security. After a series of attacks on supermarket refrigeration systems in Europe, Kathleen Moriarty looks at what manufacturers can do to make connected devices secure by default.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "9708bfb53d36",
+   "title": "A Meshtastic–MeshCore Bridge at RIPE 93: What I Built, What It Measured, and What It Didn’t",
+   "url": "https://labs.ripe.net/author/fernandodpr/a-meshtasticmeshcore-bridge-at-ripe-93-what-i-built-what-it-measured-and-what-it-didnt/",
+   "source": "ripe-labs",
+   "sourceName": "RIPE Labs",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-02T10:54:41.000Z",
+   "summary": "There’s something in the air at RIPE Meetings. A small experiment in Sofia set out to connect two radio chat networks and ended up giving us a snapshot of the traffic one radio could hear from the meeting venue.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "24f6d03be32b",
+   "title": "Amazing: Running Linux in Your Browser",
+   "url": "https://blog.ipspace.net/2026/12/worth-reading-linux-in-browser",
+   "source": "ipspace",
+   "sourceName": "ipSpace.net blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-02T07:01:00.000Z",
+   "summary": "Julien Dhaille pointed me to an awesome project: A real Linux kernel, compiled to WebAssembly , so it can run in a web browser. Open unkernel.dev and you’ll have a running Linux desktop in a few seconds. It’s obviously “a bit” slow, but it was responsive enough for small…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "19029acd1bed",
+   "title": "Changing responsibility for IoT and device security",
+   "url": "https://blog.apnic.net/2026/12/02/changing-responsibility-for-iot-and-device-security/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-02T05:44:38.000Z",
+   "summary": "Guest Post: Insecure IoT devices can expose businesses and critical systems to attack. Clearer vendor guidance and visible built-in protections can help shift responsibility from buyers to vendors and promote security by design and by default.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "b8e119c2458c",
+   "title": "CVE-2026-114938 Portfolio Status: Impact of Java Vulnerability (CVE-2026-114938) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-114938",
+   "source": "paloalto-psirt",
+   "sourceName": "Palo Alto Networks security advisories",
+   "kind": "security",
+   "vendors": [
+    "Palo Alto Networks"
+   ],
+   "date": "2026-12-01T22:30:00.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "6521c8cf3909",
+   "title": "Bridge app-to-network diagnostics with Network Services Monitoring",
+   "url": "https://cloud.google.com/blog/products/networking/network-services-monitoring-gke-network-diagnostics/",
+   "source": "google-cloud-networking",
+   "sourceName": "Google Cloud blog: Networking",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-01T17:00:00.000Z",
+   "summary": "When a Google Kubernetes Engine (GKE) service drops connections or hits timeouts, triage often bounces between application owners and network admins. And as workloads evolve from static microservices to sidecarless service meshes and AI agents, correlating application signals…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "125036326487",
+   "title": "HW094: Real Wi-Fi Field Work From Your Phone With WLAN Commander",
+   "url": "https://packetpushers.net/podcasts/heavy-wireless/hw094-real-wi-fi-field-work-from-your-phone-with-wlan-commander/",
+   "source": "packetpushers",
+   "sourceName": "Packet Pushers",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-01T16:53:49.000Z",
+   "summary": "Can a phone and a small sensor with a good Wi-Fi card do real field work? Kevin Franzen joins Keith Parsons to talk about WLAN Commander, the mobile app and sensor image he built on his own time. Kevin explains how the app began as a Passpoint scanner proof of concept that sends…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "6307244eb165",
+   "title": "Vulnerability in PHP Affecting Cisco Products: November 2026",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-phpaftershell-nov-2026-kT9pL4Xe",
+   "source": "cisco-psirt",
+   "sourceName": "Cisco PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Cisco"
+   ],
+   "date": "2026-12-01T16:11:16.000Z",
+   "summary": "On November 19, 2026, the PHP Foundation announced the availability of security fixes that address a critical vulnerability that could lead to remote code execution. This vulnerability is identified by CVE-2026-126714. For information about this vulnerability, see the advisory…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "edeeb223f9ff",
+   "title": "GoBGP v4.12.0",
+   "url": "https://github.com/osrg/gobgp/releases/tag/v4.12.0",
+   "source": "gobgp",
+   "sourceName": "GoBGP releases",
+   "kind": "release",
+   "vendors": [
+    "GoBGP"
+   ],
+   "date": "2026-12-01T13:20:02.000Z",
+   "summary": "Changelog e78a9d0 GoBGP 4.12.0 4add989 table: strip peer-supplied route targets on VRF ToGlobal b049b07 test: ignore existing goroutines in leak checks f572adc server: show every ADD-PATH path in an adj-out listing a6562af table, server: keep LOCAL_PREF on a confederation…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "da9cdf6d85dc",
+   "title": "GM October 2026: A Look at Voter Turnout",
+   "url": "https://labs.ripe.net/author/ilke-ilhan/gm-october-2026-a-look-at-voter-turnout/",
+   "source": "ripe-labs",
+   "sourceName": "RIPE Labs",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-01T13:16:50.000Z",
+   "summary": "A change to the Articles of Association, the cost of renewing our infrastructure and a vote on what to do with the surplus all featured at the October RIPE NCC General Meeting. So what did voter turnout look like?",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "22547090c0a3",
+   "title": "Caring About Your Work in the Age of LLMs",
+   "url": "https://blog.ipspace.net/2026/12/worth-reading-caring-about-your-work",
+   "source": "ipspace",
+   "sourceName": "ipSpace.net blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-01T07:06:00.000Z",
+   "summary": "Leo Fleskes wrote a wonderful article arguing why we should still care about our work regardless of what tools we use to produce it. An absolute must-read in these crazy times. You should also read the No AI Slop Manifesto if you’re looking for something more actionable.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "ed55a977327e",
+   "title": "Towards scalable and trusted time-sensitive networks",
+   "url": "https://blog.apnic.net/2026/12/01/towards-scalable-and-trusted-time-sensitive-networks/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-12-01T04:20:23.000Z",
+   "summary": "Guest Post: Time-sensitive networks are widely used in safety-critical applications with stringent timing requirements. DNaaS aims to bridge the trust gap between DetNet service requesters and providers, allowing deterministic communication services without direct trust.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "41d79351ad18",
+   "title": "VyOS Stream 2026.11 is available for download",
+   "url": "https://blog.vyos.io/vyos-stream-2026-11-release",
+   "source": "vyos-blog",
+   "sourceName": "VyOS blog",
+   "kind": "release",
+   "vendors": [
+    "VyOS"
+   ],
+   "date": "2026-11-30T18:48:23.000Z",
+   "summary": "Hello, Community! VyOS Stream 2026.11 and its corresponding source tarball are now available for download . It's the first VyOS Stream built from the new branch that will eventually become VyOS 1.6 (Scutum). For a good part of this year, we were busy with post-release support…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "0d8b18cc99f2",
+   "title": "Secure innovation in financial services: Building lasting trust in the AI era",
+   "url": "https://blogs.cisco.com/networking/secure-innovation-in-financial-services-building-lasting-trust-in-the-ai-era/",
+   "source": "cisco-blogs",
+   "sourceName": "Cisco Blogs: Networking",
+   "kind": "industry",
+   "vendors": [
+    "Cisco"
+   ],
+   "date": "2026-11-30T17:00:07.000Z",
+   "summary": "AI improves efficiency and relationships in finance but carries security and compliance risks. Learn how network visibility and built-in guardrails help mitigate these risks and preserve customer trust.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "7541481c19c6",
+   "title": "AI Answers Are Easy. Trusted Action Is Hard.",
+   "url": "https://blogs.cisco.com/networking/ai-answers-are-easy-trusted-action-is-hard/",
+   "source": "cisco-blogs",
+   "sourceName": "Cisco Blogs: Networking",
+   "kind": "industry",
+   "vendors": [
+    "Cisco"
+   ],
+   "date": "2026-11-30T17:00:00.000Z",
+   "summary": "An answer is only the beginning. Trusted operations require sensing, diagnosing, remediating, validating, and deploying. AI answers are easy. Trusted action is hard.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "1ead9ef20f2b",
+   "title": "Govern AI agents on GKE: a deep dive into Gemini platform agent governance",
+   "url": "https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway/",
+   "source": "google-cloud-networking",
+   "sourceName": "Google Cloud blog: Networking",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-30T17:00:00.000Z",
+   "summary": "As organizations move from AI prototypes to running fleets of agents in production, many are choosing Google Kubernetes Engine (GKE) to build and run their own AI agents and Model Context Protocol (MCP) servers. GKE gives AI engineering teams the flexibility to scale open-source…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "96d5a29333c2",
+   "title": "BIRD v3.4.1",
+   "url": "https://github.com/CZ-NIC/bird/releases/tag/v3.4.1",
+   "source": "bird",
+   "sourceName": "BIRD releases",
+   "kind": "release",
+   "vendors": [
+    "BIRD"
+   ],
+   "date": "2026-11-30T15:26:30.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "3c212e557ee9",
+   "title": "BIRD v3.3.4",
+   "url": "https://github.com/CZ-NIC/bird/releases/tag/v3.3.4",
+   "source": "bird",
+   "sourceName": "BIRD releases",
+   "kind": "release",
+   "vendors": [
+    "BIRD"
+   ],
+   "date": "2026-11-30T15:26:29.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "815c8bf71ce0",
+   "title": "BIRD v3.2.5",
+   "url": "https://github.com/CZ-NIC/bird/releases/tag/v3.2.5",
+   "source": "bird",
+   "sourceName": "BIRD releases",
+   "kind": "release",
+   "vendors": [
+    "BIRD"
+   ],
+   "date": "2026-11-30T15:26:29.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "5c468bebe0f2",
+   "title": "BIRD v3.1.10",
+   "url": "https://github.com/CZ-NIC/bird/releases/tag/v3.1.10",
+   "source": "bird",
+   "sourceName": "BIRD releases",
+   "kind": "release",
+   "vendors": [
+    "BIRD"
+   ],
+   "date": "2026-11-30T15:26:29.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "00c13f461a70",
+   "title": "BIRD v2.20.1",
+   "url": "https://github.com/CZ-NIC/bird/releases/tag/v2.20.1",
+   "source": "bird",
+   "sourceName": "BIRD releases",
+   "kind": "release",
+   "vendors": [
+    "BIRD"
+   ],
+   "date": "2026-11-30T15:26:29.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "9a7e38e90120",
+   "title": "BIRD v2.19.4",
+   "url": "https://github.com/CZ-NIC/bird/releases/tag/v2.19.4",
+   "source": "bird",
+   "sourceName": "BIRD releases",
+   "kind": "release",
+   "vendors": [
+    "BIRD"
+   ],
+   "date": "2026-11-30T15:26:28.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "38a67074cf43",
+   "title": "BIRD v2.18.5",
+   "url": "https://github.com/CZ-NIC/bird/releases/tag/v2.18.5",
+   "source": "bird",
+   "sourceName": "BIRD releases",
+   "kind": "release",
+   "vendors": [
+    "BIRD"
+   ],
+   "date": "2026-11-30T15:26:28.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "c8f286df3575",
+   "title": "BIRD v2.17.8",
+   "url": "https://github.com/CZ-NIC/bird/releases/tag/v2.17.8",
+   "source": "bird",
+   "sourceName": "BIRD releases",
+   "kind": "release",
+   "vendors": [
+    "BIRD"
+   ],
+   "date": "2026-11-30T15:25:10.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "492c0b13ee06",
+   "title": "netlab: Static Routes on Host Nodes",
+   "url": "https://blog.ipspace.net/2026/11/netlab-host-static-routes",
+   "source": "ipspace",
+   "sourceName": "ipSpace.net blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-30T06:18:00.000Z",
+   "summary": "Ievgen Bondarenko published an interesting conundrum in a GitHub discussion: netlab does not configure the required static routes on Linux containers if you use custom IP prefixes. Here’s the gist of his lab topology ( read this first if you can’t figure out why the following…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "83e4289db813",
+   "title": "RFC 10102: Guidance to Avoid Carrying Resource Public Key Infrastructure (RPKI) Validation States in BGP Path Attributes",
+   "url": "https://www.rfc-editor.org/info/rfc10102/",
+   "source": "rfc-editor",
+   "sourceName": "RFC Editor: new RFCs",
+   "kind": "standards",
+   "vendors": [],
+   "date": "2026-11-30T00:00:00.000Z",
+   "summary": "This document provides guidance to avoid carrying validation states derived from the Resource Public Key Infrastructure (RPKI) in Border Gateway Protocol (BGP) Path Attributes whose change triggers a BGP UPDATE being sent across External BGP (EBGP) sessions. Annotating routes…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "2cc612b6e9c5",
+   "title": "RFC 10086: Adaptive Subscription to YANG Notifications",
+   "url": "https://www.rfc-editor.org/info/rfc10086/",
+   "source": "rfc-editor",
+   "sourceName": "RFC Editor: new RFCs",
+   "kind": "standards",
+   "vendors": [],
+   "date": "2026-11-30T00:00:00.000Z",
+   "summary": "This document defines an experimental mechanism and its companion YANG data model to enable adaptive subscriptions to YANG notifications. The publisher can dynamically adjust the periodic update interval based on the evaluation of preconfigured conditions (e.g., thresholds or…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "7a390d488f12",
+   "title": "RFC 10076: Prioritizing Known-Local IPv6 ULAs Through Address Selection Policy",
+   "url": "https://www.rfc-editor.org/info/rfc10076/",
+   "source": "rfc-editor",
+   "sourceName": "RFC Editor: new RFCs",
+   "kind": "standards",
+   "vendors": [],
+   "date": "2026-11-30T00:00:00.000Z",
+   "summary": "This document updates the default address selection algorithm for Internet Protocol Version 6 (IPv6), originally specified in RFC 6724, based on accumulated operational experience. It introduces the concept of \"known-local\" Unique Local Address (ULA) prefixes within the fd00::/8…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "ca091c0ac3a1",
+   "title": "RFC 10068: Path Computation Element Communication Protocol (PCEP) extensions for Circuit Style Policies",
+   "url": "https://www.rfc-editor.org/info/rfc10068/",
+   "source": "rfc-editor",
+   "sourceName": "RFC Editor: new RFCs",
+   "kind": "standards",
+   "vendors": [],
+   "date": "2026-11-30T00:00:00.000Z",
+   "summary": "Segment Routing (SR) enables a node to steer packet flows along a specified path without the need for intermediate per-path states, due to the utilization of source routing. An SR Policy can consist of one candidate path or a set of candidate paths, where each candidate path is…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "5b62429dbf3d",
+   "title": "How To Diagnose WAN Edge Congestion in Hybrid Cloud Networks",
+   "url": "https://blog.vyos.io/how-to-diagnose-wan-edge-congestion-in-hybrid-cloud-networks",
+   "source": "vyos-blog",
+   "sourceName": "VyOS blog",
+   "kind": "industry",
+   "vendors": [
+    "VyOS"
+   ],
+   "date": "2026-11-27T12:30:00.000Z",
+   "summary": "The ticket almost never says \"congestion.\" It says the VPN to the data center is slow today, or the backup job that used to finish overnight is still running at 9 a.m., or a specific application feels fine on the office WiFi but sluggish over the site-to-site tunnel. By the time…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "0dc293a373fd",
+   "title": "Unofficial AutoCon 6 Workshop Guide",
+   "url": "https://blog.ipspace.net/2026/11/worth-reading-autocon-6-workshop",
+   "source": "ipspace",
+   "sourceName": "ipSpace.net blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-27T07:41:00.000Z",
+   "summary": "When it rains, it pours. A few days ago, I published a link to Roman Dodin’s Conference Digests website. In the meantime, Steinn Örvar published an Unofficial AutoCon 6 Workshop Guide with links to workshop instructions, related GitHub repos, slide decks, and lab instructions……",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "3de24ee9b7a6",
+   "title": "Five things I learned in five years of attending APNIC conferences",
+   "url": "https://blog.apnic.net/2026/11/27/five-things-i-learned-in-five-years-of-attending-apnic-conferences/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-26T23:16:52.000Z",
+   "summary": "Guest Post: Tsung-Yi condenses five years of learning into five simple lessons that show how the Internet really works.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "06272548cc56",
+   "title": "VyOS Project November 2026 Update",
+   "url": "https://blog.vyos.io/vyos-project-november-2026-update",
+   "source": "vyos-blog",
+   "sourceName": "VyOS blog",
+   "kind": "industry",
+   "vendors": [
+    "VyOS"
+   ],
+   "date": "2026-11-26T12:45:00.000Z",
+   "summary": "Hello, Community! VyOS development in November was focused on producing 1.4.5-S1 and 1.5.1-S1 security releases, but there are lots of changes in the rolling release as well, including the long-awaited fully predictable network interface naming mechanism that eliminates the need…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "7b0e0578e064",
+   "title": "Please Help Me Find More Introduction-to-netlab Content",
+   "url": "https://blog.ipspace.net/2026/11/netlab-intro-content",
+   "source": "ipspace",
+   "sourceName": "ipSpace.net blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-26T07:06:00.000Z",
+   "summary": "I was chatting with a seasoned traditional networking engineer with little Linux experience, and he mentioned he had challenges setting up netlab: I’m also struggling to use the netlab tools or the netlab-ui, are there any videos for it or is it all written in the webinars and…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "fbdce3d3da54",
+   "title": "DNS topics at IETF 127",
+   "url": "https://blog.apnic.net/2026/11/26/dns-topics-at-ietf-127/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-26T07:03:21.000Z",
+   "summary": "DNS highlights from IETF 127, ranging from a reserved private-use domain and post-quantum DNSSEC, to proposals to stop answering RRSIG and ANY queries and to revive resolverless DNS.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "e4e54bb494f7",
+   "title": "2027 Activity Plan published",
+   "url": "https://blog.apnic.net/2026/11/26/2027-activity-plan-published/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-26T06:38:59.000Z",
+   "summary": "The 2027 APNIC Activity Plan is now available.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "efa7eedb65cc",
+   "title": "[Podcast] The APNIC Honeynet in 2026",
+   "url": "https://blog.apnic.net/2026/11/26/podcast-the-apnic-honeynet-in-2026/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-25T23:41:04.000Z",
+   "summary": "APNIC Senior Internet Security Specialist Adli Wahid returns to PING to discuss what the APNIC Honeynet is seeing in 2026 and how this data contributes to APNIC’s threat intelligence.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "2b9589fb238d",
+   "title": "Cisco UCS and UCS-Based Appliances UEFI Shell Secure Boot Bypass Vulnerability",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ucs-uefi-sb-bypass-eb6xC5GW",
+   "source": "cisco-psirt",
+   "sourceName": "Cisco PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Cisco"
+   ],
+   "date": "2026-11-25T18:29:45.000Z",
+   "summary": "A vulnerability in the Unified Extensible Firmware Interface (UEFI) Shell implementation of Cisco UCS Servers and UCS-based appliances could allow an authenticated attacker with valid credentials for a user account with the role of user or admin or an unauthenticated attacker…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "b2444db8cb00",
+   "title": "The model inside the server: Network design for inference on a few GPU nodes",
+   "url": "https://blog.apnic.net/2026/11/25/the-model-inside-the-server-network-design-for-inference-on-a-few-gpu-nodes/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-25T06:11:44.000Z",
+   "summary": "Small AI inference deployments do not necessarily need the expensive network architecture of a large training cluster. When a model fits within each GPU server, existing data centre networks can often handle the workload with careful attention to uplinks, reverse proxies, model…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "331bfcb2926d",
+   "title": "BFD on IBGP Sessions? Why Exactly?",
+   "url": "https://blog.ipspace.net/2026/11/bfd-ibgp",
+   "source": "ipspace",
+   "sourceName": "ipSpace.net blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-25T05:14:00.000Z",
+   "summary": "A friend of mine sent me an email with a weird observation: In the last year, I’ve seen a number of networks configure BFD on their iBGP sessions with very aggressive timers, including a network with 300 msec BFD timers (900 msec holddown). There might be reasons to run BFD on…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "0cd6539d3c8e",
+   "title": "For want of a nail: Supply chain dynamics for techies",
+   "url": "https://blog.apnic.net/2026/11/25/for-want-of-a-nail-supply-chain-dynamics-for-techies/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-25T01:19:41.000Z",
+   "summary": "How the community is at risk of losing some of the inter-dependencies amongst us, due to their informality and our age.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "375390acfceb",
+   "title": "CVE-2026-103406: Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103406",
+   "source": "cisa-kev",
+   "sourceName": "CISA Known Exploited Vulnerabilities",
+   "kind": "exploited",
+   "vendors": [
+    "HPE Juniper"
+   ],
+   "date": "2026-11-25T00:00:00.000Z",
+   "summary": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability that could allow a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "af9d59596871",
+   "title": "CVE-2026-123633 Portfolio Status: Impact of NGINX Vulnerabilities (CVE-2026-123633, CVE-2026-123007) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "url": "https://security.paloaltonetworks.com/CVE-2026-123633",
+   "source": "paloalto-psirt",
+   "sourceName": "Palo Alto Networks security advisories",
+   "kind": "security",
+   "vendors": [
+    "Palo Alto Networks",
+    "NGINX"
+   ],
+   "date": "2026-11-24T23:10:00.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "cbf6a14bae67",
+   "title": "PAN-SA-2026-0015 Security Bulletin: OSS CVEs Fixed in PAN-OS (Severity: INFORMATIONAL)",
+   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0015",
+   "source": "paloalto-psirt",
+   "sourceName": "Palo Alto Networks security advisories",
+   "kind": "security",
+   "vendors": [
+    "Palo Alto Networks"
+   ],
+   "date": "2026-11-24T23:10:00.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "23b83fbd5709",
+   "title": "PAN-SA-2026-0005 Informational Bulletin: Precautionary Fixes for Non-Exploitable OSS CVEs in PAN-OS (Severity: INFORMATIONAL)",
+   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0005",
+   "source": "paloalto-psirt",
+   "sourceName": "Palo Alto Networks security advisories",
+   "kind": "security",
+   "vendors": [
+    "Palo Alto Networks"
+   ],
+   "date": "2026-11-24T19:00:00.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "c98cbff34567",
+   "title": "NetBox v4.7.6 - 2026-11-24",
+   "url": "https://github.com/netbox-community/netbox/releases/tag/v4.7.6",
+   "source": "netbox",
+   "sourceName": "NetBox releases",
+   "kind": "release",
+   "vendors": [],
+   "date": "2026-11-24T18:44:51.000Z",
+   "summary": "Note The fixes for #21960 and #23490 don't update cable paths which have already been recorded: these remain marked as split until one of their cables is saved again. To retrace them, run manage.py trace_paths --force after upgrading. On large installations, you can instead…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "93ccc28030e9",
+   "title": "The intelligent workplace is taking shape. We’re building it ourselves.",
+   "url": "https://blogs.cisco.com/networking/the-intelligent-workplace-is-taking-shape-were-building-it-ourselves/",
+   "source": "cisco-blogs",
+   "sourceName": "Cisco Blogs: Networking",
+   "kind": "industry",
+   "vendors": [
+    "Cisco"
+   ],
+   "date": "2026-11-24T17:47:35.000Z",
+   "summary": "Cisco’s Intelligent Workplace Experience: bringing collaboration, secure connectivity, and workplace intelligence together to help organizations create more connected, adaptable workplaces.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "7d932739c1cb",
+   "title": "Edge Routing Software for CSPs: Beyond the Feature Checklist",
+   "url": "https://blog.vyos.io/edge-routing-software-for-csps-beyond-the-feature-checklist",
+   "source": "vyos-blog",
+   "sourceName": "VyOS blog",
+   "kind": "industry",
+   "vendors": [
+    "VyOS"
+   ],
+   "date": "2026-11-24T12:45:00.000Z",
+   "summary": "Every edge routing vendor's datasheet says the same thing: full BGP and MPLS support, carrier-grade reliability, flexible deployment. Read ten of these datasheets back-to-back, and you cannot tell the products apart. Then you deploy one at scale, against real subscriber traffic…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "6f840c915775",
+   "title": "MUST Bookmark: Conference Digests",
+   "url": "https://blog.ipspace.net/2026/11/worth-reading-netdevops-conference-digests",
+   "source": "ipspace",
+   "sourceName": "ipSpace.net blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-24T06:42:00.000Z",
+   "summary": "Roman Dodin launched a phenomenal website summarizing networking-, cloud-, and AI- related conferences ( list of tracked conferences ). Every Monday, his minions AI agents scan the conference webpages and create event digests ( behind-the-scenes details ), resulting in per-event…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "a6344300f942",
+   "title": "A new APNIC Academy experience is coming on 30 November 2026",
+   "url": "https://blog.apnic.net/2026/11/24/a-new-apnic-academy-experience-is-coming-on-30-november-2026/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-24T04:00:00.000Z",
+   "summary": "On 30 November 2026, APNIC Academy 3.0 will launch with an improved learning experience shaped by learner feedback, making it easier to find training, access resources, and develop skills in core Internet technologies.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "667fc3472e29",
+   "title": "Solar PV for Internet resilience (Part 3): Installing and operating your system",
+   "url": "https://blog.apnic.net/2026/11/24/solar-pv-for-internet-resilience-part-3-installing-and-operating-your-system/",
+   "source": "apnic-blog",
+   "sourceName": "APNIC Blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-23T22:51:47.000Z",
+   "summary": "Guest Post: Installation is only the beginning of a successful solar PV project. Careful commissioning, ongoing monitoring, and learning how your system behaves are essential to achieving long-term reliability and resilience.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "94da7abf766b",
+   "title": "How Amazon CloudFront helped deliver Grand Theft Auto VI to players",
+   "url": "https://aws.amazon.com/blogs/networking-and-content-delivery/how-amazon-cloudfront-helped-deliver-grand-theft-auto-vi-to-players/",
+   "source": "aws-networking",
+   "sourceName": "AWS Networking & Content Delivery blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-23T22:18:56.000Z",
+   "summary": "Some launches are big. After 13 years of anticipation, Grand Theft Auto VI (GTA VI) was one of the biggest ever, and Amazon CloudFront helped deliver it. When the game unlocked at midnight on November 19, 2026, in Auckland, New Zealand, it ended one of the longest waits in…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "2d91b6845092",
+   "title": "Tech Bytes: Beyond Ports and Protocols: How to Secure AI Models, Agents, and Data Centers (Sponsored)",
+   "url": "https://packetpushers.net/podcasts/tech-bytes/tech-bytes-beyond-ports-and-protocols-how-to-secure-ai-models-agents-and-data-centers-sponsored/",
+   "source": "packetpushers",
+   "sourceName": "Packet Pushers",
+   "kind": "industry",
+   "vendors": [
+    "Check Point"
+   ],
+   "date": "2026-11-23T18:13:30.000Z",
+   "summary": "In today’s Tech Bytes podcast, Drew Conry-Murray sits down with Check Point’s Steve Giguere and Dave Gronner to break down how security teams can govern the use of public AI tools in the enterprise, as well as private models across data centers and “AI factories.” They discuss…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "f9e2cf346582",
+   "title": "OPNsense 26.7.10",
+   "url": "https://github.com/opnsense/core/releases/tag/26.7.10",
+   "source": "opnsense",
+   "sourceName": "OPNsense releases",
+   "kind": "release",
+   "vendors": [
+    "OPNsense"
+   ],
+   "date": "2026-11-23T16:06:44.000Z",
+   "summary": "",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "6c47137da7cd",
+   "title": "Cisco Expressway Series Remote Code Execution Vulnerability",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vcs-static-cred-hr7EWZ8t",
+   "source": "cisco-psirt",
+   "sourceName": "Cisco PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Cisco"
+   ],
+   "date": "2026-11-23T15:51:28.000Z",
+   "summary": "A vulnerability in the database service feature of Cisco Expressway Series could allow an unauthenticated, remote attacker with network access to a Cisco Expressway device to execute arbitrary operating system commands as root . This vulnerability is due to the use of persistent…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "1608e4d969d4",
+   "title": "NGINX release-1.31.10",
+   "url": "https://github.com/nginx/nginx/releases/tag/release-1.31.10",
+   "source": "nginx",
+   "sourceName": "NGINX releases",
+   "kind": "release",
+   "vendors": [
+    "NGINX"
+   ],
+   "date": "2026-11-23T15:39:30.000Z",
+   "summary": "nginx-1.31.10 mainline version has been released, with a fix for excessive CPU usage vulnerability when using ssl_early_data ( CVE-2026-132779 ). What's Changed Version bump by @pluknet in #2003 Full Changelog : release-1.31.9...release-1.31.10",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "c76726880b75",
+   "title": "NGINX release-1.30.8",
+   "url": "https://github.com/nginx/nginx/releases/tag/release-1.30.8",
+   "source": "nginx",
+   "sourceName": "NGINX releases",
+   "kind": "release",
+   "vendors": [
+    "NGINX"
+   ],
+   "date": "2026-11-23T15:37:37.000Z",
+   "summary": "nginx-1.30.8 stable version has been released, with a fix for excessive CPU usage vulnerability when using ssl_early_data ( CVE-2026-132779 ). Full Changelog : release-1.30.7...release-1.30.8",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "cae25aa55d97",
+   "title": "Would You Have Noticed? A Blind Test of BGP Anomaly Detection",
+   "url": "https://labs.ripe.net/author/shadi-motaali/would-you-have-noticed-a-blind-test-of-bgp-anomaly-detection/",
+   "source": "ripe-labs",
+   "sourceName": "RIPE Labs",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-23T09:29:10.000Z",
+   "summary": "We built a BGP anomaly detector on public RIPE RIS data and tested it on the 2025 Iberian blackout and in a blind test with a network's operations team. It holds up within one network, but not across networks of different shapes. We describe the results and ask for operator…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "1222c37e7365",
+   "title": "netlab 26.11: More Platforms, Less Ansible",
+   "url": "https://blog.ipspace.net/2026/11/netlab-26-11",
+   "source": "ipspace",
+   "sourceName": "ipSpace.net blog",
+   "kind": "industry",
+   "vendors": [
+    "Cisco",
+    "Arista",
+    "FRRouting",
+    "IP Infusion"
+   ],
+   "date": "2026-11-23T07:22:00.000Z",
+   "summary": "netlab release 26.11 adds two new platforms: IP Infusion OcNOS by @victorkhgith , partially based on previous work by @roc-ops Extreme VOSS by @sdargoeuves Other major features include: The new netlab node command to start, stop, pause, or restart containers (by @Muddyblack )…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "341bd7b97bc4",
+   "title": "NautoCon @ AutoCon",
+   "url": "https://networktocode.com/nautocon-autocon-2/",
+   "source": "networktocode",
+   "sourceName": "Network to Code blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-21T04:30:00.000Z",
+   "summary": "Location: Tucson, AZ The post NautoCon @ AutoCon appeared first on Network to Code .",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "501532296a39",
+   "title": "AutoCon 6",
+   "url": "https://networktocode.com/autocon-6/",
+   "source": "networktocode",
+   "sourceName": "Network to Code blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-21T04:15:00.000Z",
+   "summary": "Location: Tucson, AZ The post AutoCon 6 appeared first on Network to Code .",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "b40dcd64aabf",
+   "title": "SuperCompute26",
+   "url": "https://networktocode.com/supercompute26/",
+   "source": "networktocode",
+   "sourceName": "Network to Code blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-21T04:00:00.000Z",
+   "summary": "Location: Chicago, IL The post SuperCompute26 appeared first on Network to Code .",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "5cd0292723d3",
+   "title": "Writing AWS WAF policy for WebBotAuth bots registered with AWS Agent Registry",
+   "url": "https://aws.amazon.com/blogs/networking-and-content-delivery/writing-aws-waf-policy-for-webbotauth-bots-registered-with-aws-agent-registry/",
+   "source": "aws-networking",
+   "sourceName": "AWS Networking & Content Delivery blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-21T01:13:17.000Z",
+   "summary": "AI bots and crawlers are a growing share of your traffic, and an authentic signature is not the same as a trusted operator. See how AWS WAF Bot Control labels WebBotAuth bots registered with AWS Agent Registry, and how to write Web ACL rules that allow, block, or rate-limit a…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "d5d4a69a615c",
+   "title": "Introducing ambient networking for GKE",
+   "url": "https://cloud.google.com/blog/products/networking/ambient-networking-for-gke-sidecarless-service-mesh/",
+   "source": "google-cloud-networking",
+   "sourceName": "Google Cloud blog: Networking",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-20T17:00:00.000Z",
+   "summary": "Network sidecars have a deserved reputation for excessive resource consumption and increased management overhead, especially in a service mesh environment. Today, we are announcing the general availability of ambient networking for Google Kubernetes Engine (GKE). This milestone…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "c6995fce5210",
+   "title": "Hint: Grab the vJunos Images If You Need Them",
+   "url": "https://blog.ipspace.net/2026/11/grab-junos-images",
+   "source": "ipspace",
+   "sourceName": "ipSpace.net blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-20T07:29:00.000Z",
+   "summary": "HPE Marketing (I’m guessing ;) decided to redirect the juniper.net domain to hpe.com . No big deal if done right. It wasn’t. The first sign of trouble was the broken community.juniper.net website, where all pages redirected to the first page of community.networking.hpe.com .…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "8c171e133dd7",
+   "title": "NGINX vulnerabilities",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-279",
+   "source": "fortinet-psirt",
+   "sourceName": "Fortinet PSIRT",
+   "kind": "security",
+   "vendors": [
+    "Fortinet",
+    "NGINX"
+   ],
+   "date": "2026-11-20T07:00:00.000Z",
+   "summary": "CVSSv3 Score: 8.1 CVE-2026-123007 (high)This vulnerability affects NGINX OSS versions 1.31.0 - 1.31.8, 1.9.5 - 1.30.6.CVE-2026-123633 (high)This vulnerability affects NGINX OSS versions 1.31.0 - 1.31.8, 1.19.7 - 1.30.6.CVE-2026-121810 (high)This vulnerability affects NGINX OSS…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "5c82ea4b1c9d",
+   "title": "CVE-2026-123890: VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123890",
+   "source": "cisa-kev",
+   "sourceName": "CISA Known Exploited Vulnerabilities",
+   "kind": "exploited",
+   "vendors": [
+    "VMware by Broadcom"
+   ],
+   "date": "2026-11-20T00:00:00.000Z",
+   "summary": "Broadcom VMware vCenter contains an authentication bypass using an alternate path or channel vulnerability in the VMware Directory Service that allows an unauthenticated attacker with network access to vCenter to bypass authentication and gain unauthorized access to the system.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "5eeea3c7e1ab",
+   "title": "CVE-2026-76466: Cisco Expressway Series Use of Hard-coded Credentials Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76466",
+   "source": "cisa-kev",
+   "sourceName": "CISA Known Exploited Vulnerabilities",
+   "kind": "exploited",
+   "vendors": [
+    "Cisco"
+   ],
+   "date": "2026-11-20T00:00:00.000Z",
+   "summary": "Cisco Expressway Series contains a use of hard-coded credentials vulnerability that allows an unauthenticated, remote attacker with persistent cookies and network access to execute commands as root on a clustered device via the database service.",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "233f91200f01",
+   "title": "Introducing mTLS for Network Load Balancer",
+   "url": "https://aws.amazon.com/blogs/networking-and-content-delivery/introducing-mtls-for-network-load-balancer/",
+   "source": "aws-networking",
+   "sourceName": "AWS Networking & Content Delivery blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-19T22:45:08.000Z",
+   "summary": "Network Load Balancer now offloads mutual TLS for you. Learn how to attach a trust store, validate client certificates against your revocation lists, restrict access by CN, OU, or SPIFFE ID with client certificate filtering, and monitor connections with access logs and Amazon…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "8ca1edc89287",
+   "title": "Netgate Releases pfSense Plus 26.07.2 and pfSense CE 2.9.2: Two Releases in Three Days",
+   "url": "https://www.netgate.com/blog/netgate-releases-pfsense-plus-26.07.2-and-pfsense-ce-2.9.2",
+   "source": "netgate-blog",
+   "sourceName": "Netgate blog",
+   "kind": "release",
+   "vendors": [
+    "Netgate"
+   ],
+   "date": "2026-11-19T21:56:23.000Z",
+   "summary": "pfSense ® Plus and pfSense CE software, the world's leading firewall, router, and VPN solution, deliver secure network edge and cloud networking capabilities for millions of deployments worldwide. Today, Netgate ® is releasing pfSense Plus software version 26.07.2 and pfSense CE…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "053b281397be",
+   "title": "Introducing policy-based routing for AWS Transit Gateway",
+   "url": "https://aws.amazon.com/blogs/networking-and-content-delivery/introducing-policy-based-routing-for-aws-transit-gateway/",
+   "source": "aws-networking",
+   "sourceName": "AWS Networking & Content Delivery blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-19T21:06:11.000Z",
+   "summary": "Policy-based routing (PBR) for AWS Transit Gateway matches traffic on its 5-tuple (source and destination IP, source and destination port, and protocol) and sends each class to a different route table. This post explains how PBR works and walks through a reference architecture,…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "3b4831b2e8f7",
+   "title": "AWS Network Firewall proxy and native NAT Gateway integration",
+   "url": "https://aws.amazon.com/blogs/networking-and-content-delivery/aws-network-firewall-proxy-and-native-nat-gateway-integration/",
+   "source": "aws-networking",
+   "sourceName": "AWS Networking & Content Delivery blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-19T20:49:47.000Z",
+   "summary": "With this launch you can use your AWS Network Firewall to filter HTTP and HTTPS traffic as an explicit proxy, inspect all other traffic as a routed firewall, and centralize egress from overlapping and non-overlapping source VPC through a NAT Gateway that Network Firewall manages…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "9732e49e8569",
+   "title": "Fast failover with Amazon Route 53 Private Endpoint Health Checks",
+   "url": "https://aws.amazon.com/blogs/networking-and-content-delivery/fast-failover-with-amazon-route-53-private-endpoint-health-checks/",
+   "source": "aws-networking",
+   "sourceName": "AWS Networking & Content Delivery blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-19T20:21:15.000Z",
+   "summary": "Amazon Route 53 Private Endpoint Health Checks bring native, fast DNS failover to private endpoints inside your VPC, without a custom CloudWatch and Lambda control loop. Learn how the feature works, how to set up a private health check and failover routing step by step, and the…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "dee89bd7b313",
+   "title": "Introducing resource context for firewall policies with AWS Transit Gateway",
+   "url": "https://aws.amazon.com/blogs/networking-and-content-delivery/introducing-resource-context-for-firewall-policies-with-aws-transit-gateway/",
+   "source": "aws-networking",
+   "sourceName": "AWS Networking & Content Delivery blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-19T18:41:56.000Z",
+   "summary": "AWS Transit Gateway now shares AWS resource context (VPCs, subnets, security groups, and attachments) with third-party firewalls, so you can write firewall policies based on how resources are organized instead of IP addresses. This post shows how to create a Gateway Load…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "daec5a0faa9f",
+   "title": "Connect business units with AWS Cloud WAN and Amazon VPC Lattice",
+   "url": "https://aws.amazon.com/blogs/networking-and-content-delivery/connect-business-units-with-aws-cloud-wan-and-amazon-vpc-lattice/",
+   "source": "aws-networking",
+   "sourceName": "AWS Networking & Content Delivery blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-19T18:15:35.000Z",
+   "summary": "Enterprises connecting workloads across subsidiaries, divisions, and acquired business units face overlapping IP ranges, firewall rule sprawl, and tightly coupled routing. This post explains how AWS Cloud WAN and Amazon VPC Lattice work together, and presents three design…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "13030d4f70c5",
+   "title": "Introducing in-place migration to GKE Dataplane V2",
+   "url": "https://cloud.google.com/blog/products/networking/gke-dataplane-v2-in-place-migration/",
+   "source": "google-cloud-networking",
+   "sourceName": "Google Cloud blog: Networking",
+   "kind": "industry",
+   "vendors": [
+    "Cilium"
+   ],
+   "date": "2026-11-19T17:00:00.000Z",
+   "summary": "GKE Dataplane V2 is Google Cloud’s next-generation networking dataplane for Google Kubernetes Engine (GKE), built on extended Berkeley Packet Filter ( eBPF ) and open-source Cilium to replace traditional iptables routing and kube-proxy . We built GKE Dataplane V2 to meet the…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "05676ae8b52f",
+   "title": "Is It the Network or the Website?",
+   "url": "https://labs.ripe.net/author/ciprian-lucanu/is-it-the-network-or-the-website/",
+   "source": "ripe-labs",
+   "sourceName": "RIPE Labs",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-19T09:57:50.000Z",
+   "summary": "Some visitors couldn't open a US school's website. Packet captures showed a mobile carrier forging TLS replies and a VPN refusing DNS lookups, both because the domain was on a reputation blocklist. With a credit grant from RIPE Atlas, we checked DNS and TLS from 45 probes inside…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "ad0cf690938a",
+   "title": "Cisco IOS XE 'configure replace' Breaks on 'crypto pki' Commands",
+   "url": "https://blog.ipspace.net/2026/11/cisco-ios-crypto-replace",
+   "source": "ipspace",
+   "sourceName": "ipSpace.net blog",
+   "kind": "industry",
+   "vendors": [
+    "Cisco"
+   ],
+   "date": "2026-11-19T07:08:00.000Z",
+   "summary": "In February 2007, I published a (long gone) article describing the drawbacks of the Cisco IOS configure replace command. It was pretty bad at the time, but has improved significantly since. Alas, after 20 years, it still can’t cope with simple stuff that routers generate on…",
+   "firstSeen": "2026-12-28T17:01:35.725Z"
+  },
+  {
+   "id": "bcc4b9069800",
+   "title": "New Site-to-Site VPN connections will default to recommended cryptography",
+   "url": "https://aws.amazon.com/blogs/networking-and-content-delivery/new-site-to-site-vpn-connections-will-default-to-recommended-cryptography/",
+   "source": "aws-networking",
+   "sourceName": "AWS Networking & Content Delivery blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-18T21:10:11.000Z",
+   "summary": "Starting March 1, 2027, new AWS Site-to-Site VPN connections will default to only the recommended cryptographic algorithms (IKEv2, AES256-GCM-16, SHA2-384, and Diffie-Hellman group 20). Existing connections are unaffected. Learn what changes, how to check whether you are…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "d39c6c02d049",
+   "title": "Introducing network calls in Amazon CloudFront Functions",
+   "url": "https://aws.amazon.com/blogs/networking-and-content-delivery/introducing-network-calls-in-amazon-cloudfront-functions/",
+   "source": "aws-networking",
+   "sourceName": "AWS Networking & Content Delivery blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-18T20:16:51.000Z",
+   "summary": "Amazon CloudFront lets you securely deliver static and dynamic content with low latency and high transfer speeds. With CloudFront Functions, you can run business logic such as redirecting requests, selectively routing to alternate origin, or modifying headers at every CloudFront…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  },
+  {
+   "id": "75b06c39017a",
+   "title": "Choosing the right network architecture for Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/networking-and-content-delivery/choosing-the-right-network-architecture-for-amazon-bedrock-agentcore/",
+   "source": "aws-networking",
+   "sourceName": "AWS Networking & Content Delivery blog",
+   "kind": "industry",
+   "vendors": [],
+   "date": "2026-11-18T19:50:20.000Z",
+   "summary": "As enterprises move AI agents from pilot to production, networking often decides whether a deployment scales. This post compares two Amazon Bedrock AgentCore options for reaching private resources in your VPCs: AgentCore runtime VPC support and AgentCore Gateway with VPC…",
+   "firstSeen": "2026-12-29T20:18:58.782Z"
+  }
+ ],
+ "health": {
+  "cisco-psirt": {
+   "name": "Cisco PSIRT",
+   "site": "https://sec.cloudapps.cisco.com/security/center/publicationListing.x",
+   "kind": "security",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml",
+   "fetched": 50,
+   "kept": 14
+  },
+  "paloalto-psirt": {
+   "name": "Palo Alto Networks security advisories",
+   "site": "https://security.paloaltonetworks.com/",
+   "kind": "security",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://security.paloaltonetworks.com/rss.xml",
+   "fetched": 25,
+   "kept": 20
+  },
+  "fortinet-psirt": {
+   "name": "Fortinet PSIRT",
+   "site": "https://www.fortiguard.com/psirt",
+   "kind": "security",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://filestore.fortinet.com/fortiguard/rss/ir.xml",
+   "fetched": 50,
+   "kept": 19
+  },
+  "huawei-psirt": {
+   "name": "Huawei PSIRT",
+   "site": "https://www.huawei.com/en/psirt",
+   "kind": "security",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://www.huawei.com/en/rss-feeds/psirt/rss",
+   "fetched": 20,
+   "kept": 0
+  },
+  "cisa-kev": {
+   "name": "CISA Known Exploited Vulnerabilities",
+   "site": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "kind": "exploited",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+   "fetched": 1883,
+   "kept": 15
+  },
+  "cisa-advisories": {
+   "name": "CISA advisories",
+   "site": "https://www.cisa.gov/news-events/cybersecurity-advisories",
+   "kind": "security",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+   "fetched": 30,
+   "kept": 0
+  },
+  "bleepingcomputer": {
+   "name": "BleepingComputer",
+   "site": "https://www.bleepingcomputer.com/",
+   "kind": "security",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://www.bleepingcomputer.com/feed/",
+   "fetched": 15,
+   "kept": 0
+  },
+  "securityweek": {
+   "name": "SecurityWeek",
+   "site": "https://www.securityweek.com/",
+   "kind": "security",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://www.securityweek.com/feed/",
+   "fetched": 10,
+   "kept": 1
+  },
+  "mikrotik-routeros": {
+   "name": "MikroTik RouterOS",
+   "site": "https://mikrotik.com/download/changelogs",
+   "kind": "release",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://mikrotik.com/current.rss",
+   "finalUrl": "https://cdn.mikrotik.com/routeros/latest-stable.rss",
+   "fetched": 1,
+   "kept": 1
+  },
+  "frr": {
+   "name": "FRRouting releases",
+   "site": "https://github.com/FRRouting/frr/releases",
+   "kind": "release",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://github.com/FRRouting/frr/releases.atom",
+   "fetched": 10,
+   "kept": 0
+  },
+  "openwrt": {
+   "name": "OpenWrt releases",
+   "site": "https://openwrt.org/releases/start",
+   "kind": "release",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://github.com/openwrt/openwrt/tags.atom",
+   "fetched": 10,
+   "kept": 1
+  },
+  "gobgp": {
+   "name": "GoBGP releases",
+   "site": "https://github.com/osrg/gobgp/releases",
+   "kind": "release",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://github.com/osrg/gobgp/releases.atom",
+   "fetched": 10,
+   "kept": 2
+  },
+  "bird": {
+   "name": "BIRD releases",
+   "site": "https://bird.network.cz/",
+   "kind": "release",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://github.com/CZ-NIC/bird/tags.atom",
+   "fetched": 10,
+   "kept": 8
+  },
+  "ovs": {
+   "name": "Open vSwitch releases",
+   "site": "https://www.openvswitch.org/",
+   "kind": "release",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://github.com/openvswitch/ovs/tags.atom",
+   "fetched": 10,
+   "kept": 6
+  },
+  "opnsense": {
+   "name": "OPNsense releases",
+   "site": "https://opnsense.org/",
+   "kind": "release",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://github.com/opnsense/core/tags.atom",
+   "fetched": 10,
+   "kept": 2
+  },
+  "vyos-blog": {
+   "name": "VyOS blog",
+   "site": "https://blog.vyos.io/",
+   "kind": "industry",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://blog.vyos.io/rss.xml",
+   "fetched": 50,
+   "kept": 9
+  },
+  "netgate-blog": {
+   "name": "Netgate blog",
+   "site": "https://www.netgate.com/blog",
+   "kind": "industry",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://www.netgate.com/blog/rss.xml",
+   "fetched": 10,
+   "kept": 2
+  },
+  "sonic": {
+   "name": "SONiC releases",
+   "site": "https://sonicfoundation.dev/",
+   "kind": "release",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://github.com/sonic-net/sonic-buildimage/releases.atom",
+   "fetched": 10,
+   "kept": 0
+  },
+  "cilium": {
+   "name": "Cilium releases",
+   "site": "https://github.com/cilium/cilium/releases",
+   "kind": "release",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://github.com/cilium/cilium/releases.atom",
+   "fetched": 10,
+   "kept": 6
+  },
+  "calico": {
+   "name": "Calico releases",
+   "site": "https://github.com/projectcalico/calico/releases",
+   "kind": "release",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://github.com/projectcalico/calico/releases.atom",
+   "fetched": 10,
+   "kept": 0
+  },
+  "envoy": {
+   "name": "Envoy releases",
+   "site": "https://github.com/envoyproxy/envoy/releases",
+   "kind": "release",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://github.com/envoyproxy/envoy/releases.atom",
+   "fetched": 10,
+   "kept": 0
+  },
+  "haproxy": {
+   "name": "HAProxy releases",
+   "site": "https://www.haproxy.org/",
+   "kind": "release",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://github.com/haproxy/haproxy/tags.atom",
+   "fetched": 10,
+   "kept": 1
+  },
+  "nginx": {
+   "name": "NGINX releases",
+   "site": "https://nginx.org/",
+   "kind": "release",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://github.com/nginx/nginx/releases.atom",
+   "fetched": 10,
+   "kept": 4
+  },
+  "containerlab": {
+   "name": "Containerlab releases",
+   "site": "https://containerlab.dev/",
+   "kind": "release",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://github.com/srl-labs/containerlab/releases.atom",
+   "fetched": 10,
+   "kept": 1
+  },
+  "netbox": {
+   "name": "NetBox releases",
+   "site": "https://netboxlabs.com/",
+   "kind": "release",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://github.com/netbox-community/netbox/releases.atom",
+   "fetched": 10,
+   "kept": 3
+  },
+  "wireshark": {
+   "name": "Wireshark releases",
+   "site": "https://www.wireshark.org/",
+   "kind": "release",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://github.com/wireshark/wireshark/tags.atom",
+   "fetched": 10,
+   "kept": 5
+  },
+  "apnic-blog": {
+   "name": "APNIC Blog",
+   "site": "https://blog.apnic.net/",
+   "kind": "industry",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://blog.apnic.net/feed/",
+   "fetched": 30,
+   "kept": 30
+  },
+  "ripe-labs": {
+   "name": "RIPE Labs",
+   "site": "https://labs.ripe.net/",
+   "kind": "industry",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://labs.ripe.net/feed.xml",
+   "fetched": 15,
+   "kept": 14
+  },
+  "cloudflare-blog": {
+   "name": "Cloudflare Blog",
+   "site": "https://blog.cloudflare.com/",
+   "kind": "industry",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://blog.cloudflare.com/rss/",
+   "fetched": 20,
+   "kept": 3
+  },
+  "ipspace": {
+   "name": "ipSpace.net blog",
+   "site": "https://blog.ipspace.net/",
+   "kind": "industry",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://blog.ipspace.net/atom.xml",
+   "fetched": 1024,
+   "kept": 25
+  },
+  "packetpushers": {
+   "name": "Packet Pushers",
+   "site": "https://packetpushers.net/",
+   "kind": "industry",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://packetpushers.net/feed/",
+   "finalUrl": "https://feeds.packetpushers.net/packetpushersfullfeed/",
+   "fetched": 1881,
+   "kept": 14
+  },
+  "cisco-blogs": {
+   "name": "Cisco Blogs: Networking",
+   "site": "https://blogs.cisco.com/networking",
+   "kind": "industry",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://blogs.cisco.com/networking/feed",
+   "fetched": 9,
+   "kept": 9
+  },
+  "arista-blog": {
+   "name": "Arista blog",
+   "site": "https://blogs.arista.com/",
+   "kind": "industry",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://blogs.arista.com/blog/rss.xml",
+   "fetched": 10,
+   "kept": 0
+  },
+  "vmware-network": {
+   "name": "VMware networking and security blog",
+   "site": "https://blogs.vmware.com/networkvirtualization/",
+   "kind": "industry",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://blogs.vmware.com/networkvirtualization/feed",
+   "finalUrl": "https://blogs.vmware.com/networkvirtualization/feed/",
+   "fetched": 10,
+   "kept": 0
+  },
+  "theregister-networks": {
+   "name": "The Register: Networks",
+   "site": "https://www.theregister.com/networks/",
+   "kind": "industry",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T06:44:51.836Z",
+   "ok": false,
+   "error": "https://www.theregister.com/networks/headlines.atom: not a feed (text/html)",
+   "fetched": 0,
+   "kept": 0
+  },
+  "networkworld": {
+   "name": "Network World",
+   "site": "https://www.networkworld.com/",
+   "kind": "industry",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://www.networkworld.com/feed/",
+   "fetched": 20,
+   "kept": 15
+  },
+  "manrs": {
+   "name": "MANRS",
+   "site": "https://manrs.org/",
+   "kind": "industry",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://manrs.org/feed/",
+   "fetched": 10,
+   "kept": 4
+  },
+  "isoc": {
+   "name": "Internet Society",
+   "site": "https://www.internetsociety.org/",
+   "kind": "industry",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://www.internetsociety.org/feed/",
+   "fetched": 20,
+   "kept": 0
+  },
+  "rfc-editor": {
+   "name": "RFC Editor: new RFCs",
+   "site": "https://www.rfc-editor.org/",
+   "kind": "standards",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://www.rfc-editor.org/rfcrss.xml",
+   "fetched": 15,
+   "kept": 7
+  },
+  "ietf-blog": {
+   "name": "IETF blog",
+   "site": "https://www.ietf.org/blog/",
+   "kind": "standards",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://www.ietf.org/blog/feed/",
+   "fetched": 613,
+   "kept": 0
+  },
+  "aws-networking": {
+   "name": "AWS Networking & Content Delivery blog",
+   "site": "https://aws.amazon.com/blogs/networking-and-content-delivery/",
+   "kind": "industry",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://aws.amazon.com/blogs/networking-and-content-delivery/feed/",
+   "fetched": 20,
+   "kept": 18
+  },
+  "google-cloud-networking": {
+   "name": "Google Cloud blog: Networking",
+   "site": "https://cloud.google.com/blog/products/networking",
+   "kind": "industry",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://cloudblog.withgoogle.com/products/networking/rss/",
+   "fetched": 20,
+   "kept": 10
+  },
+  "meta-networking": {
+   "name": "Engineering at Meta: Networking",
+   "site": "https://engineering.fb.com/category/networking-traffic/",
+   "kind": "industry",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://engineering.fb.com/category/networking-traffic/feed/",
+   "fetched": 9,
+   "kept": 1
+  },
+  "rule11": {
+   "name": "rule 11 reader (Russ White)",
+   "site": "https://rule11.tech/",
+   "kind": "industry",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://rule11.tech/feed/",
+   "fetched": 50,
+   "kept": 4
+  },
+  "lostintransit": {
+   "name": "Lost in Transit (Daniel Dib)",
+   "site": "https://lostintransit.se/",
+   "kind": "industry",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://lostintransit.se/feed/",
+   "fetched": 10,
+   "kept": 0
+  },
+  "networktocode": {
+   "name": "Network to Code blog",
+   "site": "https://blog.networktocode.com/",
+   "kind": "industry",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://blog.networktocode.com/feed/",
+   "fetched": 10,
+   "kept": 3
+  },
+  "srlinux-learn": {
+   "name": "SR Linux learn: blog",
+   "site": "https://learn.srlinux.dev/blog/",
+   "kind": "industry",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://learn.srlinux.dev/feed_rss_created.xml",
+   "fetched": 20,
+   "kept": 0
+  },
+  "jvns": {
+   "name": "Julia Evans",
+   "site": "https://jvns.ca/",
+   "kind": "industry",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://jvns.ca/atom.xml",
+   "fetched": 20,
+   "kept": 0
+  },
+  "networkingnerd": {
+   "name": "The Networking Nerd (Tom Hollingsworth)",
+   "site": "https://networkingnerd.net/",
+   "kind": "industry",
+   "at": "2027-01-02T18:34:12.985Z",
+   "lastOk": "2027-01-02T18:34:12.985Z",
+   "ok": true,
+   "url": "https://networkingnerd.net/feed/",
+   "fetched": 10,
+   "kept": 0
+  }
+ }
+}
